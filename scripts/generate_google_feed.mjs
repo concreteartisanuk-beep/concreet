@@ -87,20 +87,37 @@ for (const [id, item] of allProductMap.entries()) {
   const gCategory = getGoogleCategory(item.category, name);
   const pType = getProductType(item.category, name);
   const shippingFee = Number(price) >= 40 ? '0.00' : '4.95';
+  
+  // Format price & sale_price
+  let priceTags = `<g:price>${price} GBP</g:price>`;
+  if (item.regularPrice && Number(item.regularPrice) > Number(price)) {
+    priceTags = `<g:price>${Number(item.regularPrice).toFixed(2)} GBP</g:price>
+      <g:sale_price>${price} GBP</g:sale_price>`;
+  }
+
+  // Enhanced Holiday Shopping Titles for High Search Intent
+  let enhancedTitle = name;
+  if (!enhancedTitle.toLowerCase().includes('concreet')) {
+    enhancedTitle += ' | Concreet UK';
+  }
 
   itemsXml.push(`    <item>
       <g:id>${escapeXml(id)}</g:id>
-      <g:title>${escapeXml(name)}</g:title>
+      <g:title>${escapeXml(enhancedTitle)}</g:title>
       <g:description>${escapeXml(desc)}</g:description>
       <g:link>${escapeXml(link)}</g:link>
       <g:image_link>${escapeXml(absoluteImgUrl)}</g:image_link>
-      <g:price>${price} GBP</g:price>
+      ${priceTags}
       <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Concreet</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>${gCategory}</g:google_product_category>
       <g:product_type>${pType}</g:product_type>
+      <g:promotion_id>CYBER_WEEKEND_2026</g:promotion_id>
+      <g:custom_label_0>Holiday Gift Set 2026</g:custom_label_0>
+      <g:custom_label_1>Guaranteed Christmas Delivery</g:custom_label_1>
+      <g:custom_label_2>Handmade in County Durham</g:custom_label_2>
       <g:shipping>
         <g:country>GB</g:country>
         <g:service>Tracked UK Courier</g:service>

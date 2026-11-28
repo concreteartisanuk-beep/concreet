@@ -13,6 +13,39 @@ var SITE_DATA = {
     },
     products: [
       {
+        id: "bundle-nordic-zen",
+        name: "Nordic Zen Luxury Gift Box (Volcanic Diffuser + Concrete Candle)",
+        price: 59.00,
+        category: "bundles",
+        badge: "Holiday Star · Save £21",
+        badgeType: "sale",
+        image: "images/bonsai-crimson-diffuser.webp",
+        size: "Natural Basalt Diffuser + 45h Soy Candle + 10ml Essential Oil",
+        description: "Our signature luxury holiday gift set. Raw volcanic basalt stone aromatherapy diffuser with pure organic botanical essential oil, paired with a 45+ hour burn hand-cast concrete soy candle. Handcrafted in County Durham with guaranteed UK Christmas delivery."
+      },
+      {
+        id: "bundle-shelf-duo",
+        name: "Microcement Floating Shelf Duo (2× 60cm)",
+        price: 119.00,
+        category: "shelves",
+        badge: "Cyber Weekend · Save £19",
+        badgeType: "sale",
+        image: "images/floating-shelf-smooth-minimal.webp",
+        size: "Two 60cm Floating Shelves (18cm Deep, 5cm Thick)",
+        description: "Pair of handcrafted 60cm architectural microcement floating shelves. Velvety smooth stone texture, triple-sealed against moisture and stains. Includes two full sets of heavy-duty concealed floating wall brackets."
+      },
+      {
+        id: "bundle-stocking-filler",
+        name: "The Artisan Stocking Filler Duo (Volcanic Candle + Botanical Soap)",
+        price: 22.00,
+        category: "bundles",
+        badge: "Save £7 · Holiday Gift",
+        badgeType: "sale",
+        image: "images/concrete-candle-artisan.webp",
+        size: "Small Volcanic Candle (140g) + Cold-Pressed Botanical Soap",
+        description: "The quintessential handcrafted British stocking filler. Best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar in luxury gift wrap."
+      },
+      {
         id: "shelf-smooth-60",
         name: "Microcement Floating Shelf — Smooth Minimal (60cm)",
         price: 69.00,
