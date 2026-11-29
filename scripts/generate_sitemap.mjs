@@ -90,7 +90,12 @@ for (const [id, item] of allProductMap.entries()) {
       <image:loc>${escapeXml(absoluteImgUrl)}</image:loc>
       <image:title>${escapeXml(name)} | Concreet UK</image:title>
       <image:caption>${escapeXml(desc.substring(0, 200))}</image:caption>
-    </image:image>
+    </image:image>${item.secondaryImage ? `
+    <image:image>
+      <image:loc>https://concreet.co.uk/${item.secondaryImage.startsWith('/') ? item.secondaryImage.substring(1) : item.secondaryImage}</image:loc>
+      <image:title>${escapeXml(name)} | Concreet UK</image:title>
+      <image:caption>${escapeXml(desc.substring(0, 200))}</image:caption>
+    </image:image>` : ''}
   </url>`);
 }
 

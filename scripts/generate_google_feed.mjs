@@ -107,7 +107,7 @@ for (const [id, item] of allProductMap.entries()) {
       <g:description>${escapeXml(desc)}</g:description>
       <g:link>${escapeXml(link)}</g:link>
       <g:image_link>${escapeXml(absoluteImgUrl)}</g:image_link>
-      ${priceTags}
+      ${item.secondaryImage ? `<g:additional_image_link>https://concreet.co.uk/${item.secondaryImage.startsWith('/') ? item.secondaryImage.substring(1) : item.secondaryImage}</g:additional_image_link>\n      ` : ''}${priceTags}
       <g:availability>in_stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Concreet</g:brand>

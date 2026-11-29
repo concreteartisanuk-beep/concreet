@@ -514,7 +514,8 @@ var SITE_DATA = {
         category: "furniture",
         badge: "No Corners",
         badgeType: "new",
-        image: "images/round-concrete-coffee-table-colourful-rug.webp",
+        image: "images/round-concrete-drum-coffee-table-living-room.jpg",
+        secondaryImage: "images/round-concrete-coffee-table-colourful-rug.webp",
         size: "90cm Dia × 35cm H | ~55kg",
         description: "Seamless cylindrical concrete coffee table with zero sharp edges—ideal for high-traffic rooms and family homes."
       },
@@ -757,7 +758,8 @@ var SITE_DATA = {
         price: 895.00,
         badge: "No Corners",
         badgeType: "new",
-        image: "images/round-concrete-coffee-table-colourful-rug.webp",
+        image: "images/round-concrete-drum-coffee-table-living-room.jpg",
+        secondaryImage: "images/round-concrete-coffee-table-colourful-rug.webp",
         description: "One continuous cylinder — no legs, no frame, no edges. In a bay window or a narrow through-lounge, losing the corners changes how the room feels to walk through, and with small children it's the one we recommend without hesitation. 90cm across, 35cm high as shown."
       },
       {
