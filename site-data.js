@@ -628,6 +628,18 @@ var SITE_DATA = {
         image: "images/concrete-dining-table-industrial-kitchen.jpg",
         size: "200cm L × 100cm W × 76cm H (Seats 8-10) | ~95kg",
         description: "Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching."
+      },
+      {
+        id: "sculptural-pedestal-round",
+        name: "The Sculptural Pedestal Round Coffee Table",
+        price: 995.00,
+        category: "furniture",
+        badge: "Live Rock Edge",
+        badgeType: "new",
+        image: "images/pedestal-rock-edge-coffee-table.jpg",
+        secondaryImage: "images/pedestal-coffee-table-timber-top.jpg",
+        size: "110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg",
+        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal impervious to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top."
       }
     ],
     bundle: {
@@ -855,6 +867,16 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/concrete-dining-table-industrial-kitchen.jpg",
         description: "Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching. 200×100×76cm (Seats 8-10). 6–8 weeks."
+      },
+      {
+        id: "sculptural-pedestal-round",
+        name: "The Sculptural Pedestal Round Coffee Table",
+        price: 995.00,
+        badge: "Live Rock Edge",
+        badgeType: "new",
+        image: "images/pedestal-rock-edge-coffee-table.jpg",
+        secondaryImage: "images/pedestal-coffee-table-timber-top.jpg",
+        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core (~54kg). Features a stain and spill-proof polyurethane shield. Also available with an optional live-edge rustic solid burl timber top. 110cm diameter × 42cm height. 3–4 weeks."
       }
     ]
   }

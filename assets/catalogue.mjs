@@ -519,6 +519,34 @@ export const CATALOGUE = {
     size: '85cm Dia × 38cm H | ~48kg',
     description: 'A seamless circular drum coffee table finished in smooth, low-texture concrete with soft chalky undertones for airy, modern rooms.',
   },
+  'sculptural-pedestal-round': {
+    name: 'The Sculptural Pedestal Round Coffee Table',
+    price: 995.00,
+    category: 'furniture',
+    badge: 'Live Rock Edge',
+    badgeType: 'new',
+    image: 'images/pedestal-rock-edge-coffee-table.jpg',
+    gallery: [
+      'images/pedestal-rock-edge-coffee-table.jpg',
+      'images/pedestal-coffee-table-timber-top.jpg'
+    ],
+    size: '110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg',
+    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal impervious to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
+  },
+  'pedestal-rock-round': {
+    name: 'The Sculptural Pedestal Round Coffee Table',
+    price: 995.00,
+    category: 'furniture',
+    badge: 'Live Rock Edge',
+    badgeType: 'new',
+    image: 'images/pedestal-rock-edge-coffee-table.jpg',
+    gallery: [
+      'images/pedestal-rock-edge-coffee-table.jpg',
+      'images/pedestal-coffee-table-timber-top.jpg'
+    ],
+    size: '110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg',
+    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal impervious to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
+  },
   // ---- Microcement Floating Shelves (Smooth Minimal & Rough Chiseled) ----
   'shelf-smooth-40': {
     name: 'Microcement Floating Shelf — Smooth Minimal (40cm)',
