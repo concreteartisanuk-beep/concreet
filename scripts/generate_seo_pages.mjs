@@ -374,11 +374,15 @@ ${JSON.stringify(schemaJson, null, 2)}
           🛒 Add to Basket
         </button>
 
+        <a class="btn-ask-custom" href="https://wa.me/447494867646?text=${encodeURIComponent(`Hi Ian, I have a question about custom dimensions or options for the ${name} on concreet.co.uk`)}" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;width:100%;background:transparent;color:var(--accent);font-weight:600;font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;padding:0.9rem;border-radius:4px;border:1px solid rgba(197,169,117,0.4);text-decoration:none;transition:all 0.2s">
+          💬 Need Custom Dimensions? Ask Ian
+        </a>
+
         <div class="buy-guarantees">
           <div class="g-item">✓ 100% Handcrafted in UK</div>
-          <div class="g-item">✓ Plastic-free Packaging</div>
-          <div class="g-item">✓ 30-Day Easy Returns</div>
-          <div class="g-item">✓ Secure Stripe Checkout</div>
+          <div class="g-item">✓ 100% Stain &amp; Spill Proof</div>
+          <div class="g-item">✓ White-Glove Room Delivery / Tracked</div>
+          <div class="g-item">✓ 256-Bit Stripe Checkout</div>
         </div>
       </div>
 

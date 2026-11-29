@@ -155,7 +155,7 @@ function renderCart() {
     return
   }
 
-  el.innerHTML = ids
+  const itemsHtml = ids
     .map((id) => {
       const p = CATALOGUE[id]
       const qty = basket[id]
@@ -173,6 +173,89 @@ function renderCart() {
       )
     })
     .join('')
+
+  const upsells = getUpsellRecommendations()
+  let upsellsHtml = ''
+  if (upsells.length > 0) {
+    upsellsHtml = `
+      <div class="cart-upsell-section">
+        <div class="cart-upsell-header">Complete the Look · Studio Pairings</div>
+        ${upsells
+          .map((u) => {
+            const item = CATALOGUE[u.id]
+            if (!item) return ''
+            return `
+              <div class="cart-upsell-card">
+                <img src="${cdnImg(item.image, 96)}" alt="" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="cart-upsell-name">${escapeHtml(item.name)}</div>
+                  <div class="cart-upsell-tag">${escapeHtml(u.tag)}</div>
+                  <div class="cart-upsell-price">£${item.price.toFixed(2)}</div>
+                </div>
+                <button type="button" class="btn-quick-add" onclick="addToCart('${u.id}')">+ Add</button>
+              </div>
+            `
+          })
+          .join('')}
+      </div>
+    `
+  }
+
+  el.innerHTML = itemsHtml + upsellsHtml
+}
+
+function getUpsellRecommendations() {
+  const idsInCart = Object.keys(basket)
+  const hasFurniture = idsInCart.some((id) => {
+    const p = CATALOGUE[id]
+    return p && (p.category === 'furniture' || id.startsWith('coffee-') || id === 'dining-table')
+  })
+
+  const candidates = []
+
+  if (hasFurniture && !basket['sample-box'] && CATALOGUE['sample-box']) {
+    candidates.push({
+      id: 'sample-box',
+      tag: '100% credited against your table',
+    })
+  }
+
+  if (!basket['bundle-stocking-filler'] && CATALOGUE['bundle-stocking-filler']) {
+    candidates.push({
+      id: 'bundle-stocking-filler',
+      tag: 'Stocking Filler Duo · Save £7',
+    })
+  }
+
+  if (!basket['sml-candle'] && CATALOGUE['sml-candle']) {
+    candidates.push({
+      id: 'sml-candle',
+      tag: '45h soy wax · Hand-cast vessel',
+    })
+  }
+
+  if (!basket['diffuser'] && CATALOGUE['diffuser']) {
+    candidates.push({
+      id: 'diffuser',
+      tag: 'Lasts up to 3 months',
+    })
+  }
+
+  if (!basket['concertina-bowl'] && CATALOGUE['concertina-bowl']) {
+    candidates.push({
+      id: 'concertina-bowl',
+      tag: 'Architectural fluted centerpiece',
+    })
+  }
+
+  if (!basket['soap'] && CATALOGUE['soap']) {
+    candidates.push({
+      id: 'soap',
+      tag: 'Cold-pressed botanicals',
+    })
+  }
+
+  return candidates.slice(0, 2)
 }
 
 // ---------- drawer (with focus management) ----------
@@ -357,6 +440,77 @@ function injectStyles() {
       border: 1px solid var(--border);
       padding: 0.65rem 0.75rem;
       border-radius: 6px;
+    }
+    .cart-upsell-section {
+      margin-top: 1.25rem;
+      padding-top: 1.1rem;
+      border-top: 1px dashed var(--border);
+    }
+    .cart-upsell-header {
+      font-size: 0.72rem;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+    .cart-upsell-card {
+      display: grid;
+      grid-template-columns: 48px 1fr auto;
+      gap: 0.75rem;
+      align-items: center;
+      background: rgba(22, 22, 22, 0.75);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.5rem 0.65rem;
+      margin-bottom: 0.5rem;
+      transition: border-color 0.2s;
+    }
+    .cart-upsell-card:hover {
+      border-color: rgba(197, 169, 117, 0.4);
+    }
+    .cart-upsell-card img {
+      width: 48px;
+      height: 48px;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+    .cart-upsell-name {
+      font-size: 0.8rem;
+      color: var(--text);
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 0.15rem;
+    }
+    .cart-upsell-tag {
+      font-size: 0.68rem;
+      color: var(--muted);
+      line-height: 1.2;
+    }
+    .cart-upsell-price {
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 0.15rem;
+    }
+    .btn-quick-add {
+      background: transparent;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 0.4rem 0.75rem;
+      border-radius: 3px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-quick-add:hover {
+      background: var(--accent);
+      color: #0d0d0d;
     }
   `
   document.head.appendChild(style)

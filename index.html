@@ -181,6 +181,45 @@ footer a{color:var(--accent)}
 .footer-links{display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap;margin:1.25rem 0;list-style:none;font-size:0.8rem}
 .footer-links a{color:var(--muted)}
 .footer-links a:hover{color:var(--text)}
+
+/* Product Ladder Showcase */
+.ladder-section{padding:4.5rem 5% 3.5rem;max-width:1300px;margin:0 auto}
+.ladder-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem}
+.ladder-card{background:var(--card);border:1px solid var(--border);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform 0.35s,border-color 0.35s,box-shadow 0.35s;position:relative}
+.ladder-card:hover{transform:translateY(-5px);border-color:rgba(197,169,117,0.5);box-shadow:0 16px 45px rgba(0,0,0,0.5)}
+.ladder-tier-badge{position:absolute;top:1rem;left:1rem;z-index:2;background:rgba(13,13,13,0.85);backdrop-filter:blur(6px);color:var(--accent);border:1px solid rgba(197,169,117,0.45);font-size:0.7rem;letter-spacing:1.5px;text-transform:uppercase;padding:0.35rem 0.85rem;border-radius:999px;font-weight:600}
+.ladder-img-wrap{aspect-ratio:16/10;overflow:hidden;background:#141414;position:relative}
+.ladder-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s}
+@media(hover:hover){.ladder-card:hover .ladder-img-wrap img{transform:scale(1.05)}}
+.ladder-body{padding:2rem 1.75rem;display:flex;flex-direction:column;flex:1}
+.ladder-price-range{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--accent);margin-bottom:0.4rem}
+.ladder-title{font-family:'Playfair Display',serif;font-size:1.4rem;color:#fff;margin-bottom:0.75rem;font-weight:400}
+.ladder-desc{color:var(--muted);font-size:0.9rem;line-height:1.6;margin-bottom:1.5rem;flex:1}
+.ladder-features{list-style:none;margin-bottom:1.75rem;border-top:1px dashed var(--border);padding-top:1rem;display:flex;flex-direction:column;gap:0.5rem;font-size:0.82rem;color:#d4cfc7}
+.ladder-features li::before{content:'✦ ';color:var(--accent)}
+
+/* High-Ticket Objection-Buster Strip */
+.objection-strip{background:rgba(20,20,20,0.65);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:3rem 5%}
+.objection-inner{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem}
+.objection-card{display:flex;gap:1.2rem;align-items:flex-start}
+.objection-icon{font-size:1.8rem;line-height:1;background:rgba(197,169,117,0.1);border:1px solid rgba(197,169,117,0.25);width:52px;height:52px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.objection-text h4{font-family:'Playfair Display',serif;font-size:1.05rem;color:#fff;margin-bottom:0.35rem;font-weight:500}
+.objection-text p{font-size:0.82rem;color:var(--muted);line-height:1.55}
+
+/* What Happens After You Order Timeline */
+.timeline-section{padding:5rem 5%;background:#101010;border-bottom:1px solid var(--border)}
+.timeline-wrap{max-width:1200px;margin:0 auto}
+.timeline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;margin-top:3rem;position:relative}
+.timeline-step{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:2rem 1.6rem;position:relative;display:flex;flex-direction:column}
+.timeline-step-n{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--accent);opacity:0.7;margin-bottom:0.75rem;line-height:1}
+.timeline-step h4{font-family:'Playfair Display',serif;font-size:1.2rem;color:#fff;margin-bottom:0.6rem;font-weight:400}
+.timeline-step p{font-size:0.86rem;color:var(--muted);line-height:1.6}
+
+/* Custom dimensions secondary buttons */
+.card-actions{display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:1.25rem;border-top:1px solid var(--border)}
+.btn-ask-custom{background:transparent;border:1px solid rgba(197,169,117,0.35);color:var(--accent);font-size:0.75rem;letter-spacing:1px;text-transform:uppercase;padding:0.65rem 1rem;border-radius:4px;display:inline-flex;align-items:center;gap:0.4rem;transition:all 0.2s;text-decoration:none}
+.btn-ask-custom:hover{border-color:var(--accent);background:rgba(197,169,117,0.08);transform:translateY(-1px)}
+
 /* CART DRAWER */
 .cart-overlay{display:none;position:fixed;inset:0;z-index:998;background:rgba(0,0,0,0.7)}
 .cart-overlay.open{display:block}
@@ -225,6 +264,9 @@ footer a{color:var(--accent)}
   .hamburger{display:flex}
   .trust-bar{gap:1rem}
   .hero{min-height:60vh;padding:7rem 5% 3.5rem}
+  .ladder-grid{grid-template-columns:1fr}
+  .objection-inner{grid-template-columns:1fr}
+  .timeline-grid{grid-template-columns:1fr}
   .grid-furniture{grid-template-columns:1fr}
   .grid-furniture .card{max-width:420px;margin:0 auto 1.5rem;width:100%}
   .grid-homeware{grid-template-columns:1fr 1fr;gap:1rem}
@@ -290,23 +332,180 @@ footer a{color:var(--accent)}
 
 <section class="hero">
   <div>
-    <div class="hero-badge">Concrete Furniture · Made to Order</div>
-    <h1>Concrete tables,<br><em>built for your room</em></h1>
-    <p>Hand-trowelled coffee tables and dining tables from a small workshop in the North East of England. Made to your measurements, delivered and put in place by us — and no two surfaces have ever come out the same.</p>
+    <div class="hero-badge">✦ Handcrafted in County Durham · Made to Measure ✦</div>
+    <h1>Furniture with presence.<br><em>Made by hand. Made for your home.</em></h1>
+    <p>Every piece is built by hand in the North East, finished in real architectural concrete, and made to fit your space. Not mass-produced. Not faux stone. The real thing.</p>
     <div class="hero-actions">
-      <a href="/furniture" class="hero-cta">Explore the Furniture →</a>
-      <a href="#shelves-spotlight" class="hero-cta" style="background:transparent;border:1px solid var(--accent);color:var(--accent)">New: Floating Shelves ↓</a>
-      <a href="#collection" class="hero-cta ghost">Shop</a>
+      <a href="/furniture" class="hero-cta">Explore Furniture Collection →</a>
+      <a href="/contact" class="hero-cta" style="background:transparent;border:1px solid var(--accent);color:var(--accent)">Design Your Own Table 💬</a>
+      <a href="#order-timeline" class="hero-cta ghost">How It Works ↓</a>
     </div>
   </div>
 </section>
 
 <div class="trust-bar">
-  <span>✦ Hand-Trowelled in the UK</span>
+  <span>✦ Handcrafted in the UK</span>
   <span>✦ Made to Your Dimensions</span>
-  <span>✦ Delivered &amp; Positioned</span>
-  <span>✦ No Two Alike</span>
+  <span>✦ 2-Person White-Glove Room Delivery</span>
+  <span>✦ Stain &amp; Spill-Proof Guarantee</span>
 </div>
+
+<!-- ============================================================
+     3-TIER PRODUCT LADDER SHOWCASE
+     ============================================================ -->
+<section class="ladder-section" id="product-ladder">
+  <div class="section-header" style="margin-bottom:2.75rem">
+    <span class="section-label">Architectural Concrete Crafted in the North East</span>
+    <h2>Built by hand. Scaled for your space.</h2>
+    <p>From statement monolith tables to handcrafted floating stone shelves and artisan home fragrances — explore the three tiers of the Concreet collection.</p>
+  </div>
+
+  <div class="ladder-grid">
+    <!-- Tier 1: Statement Furniture -->
+    <div class="ladder-card">
+      <span class="ladder-tier-badge">Tier 1 · Statement Pieces</span>
+      <div class="ladder-img-wrap">
+        <img src="/.netlify/images?url=/images/large-concrete-coffee-table-luxury-room.webp&amp;w=700&amp;h=440&amp;fit=cover" alt="The Grand Square concrete coffee table handcrafted in real architectural concrete" loading="lazy" width="350" height="220">
+      </div>
+      <div class="ladder-body">
+        <div class="ladder-price-range">£449 – £1,650</div>
+        <h3 class="ladder-title">Statement Concrete Furniture</h3>
+        <p class="ladder-desc">Monolithic coffee tables and dining tables finished in authentic Italian microcement over an engineered structural timber core. Built to your room's exact dimensions.</p>
+        <ul class="ladder-features">
+          <li>Made to measure — any length, width, or height</li>
+          <li>Two-person white-glove delivery &amp; positioning included</li>
+          <li>100% stain &amp; spill proof polyurethane barrier</li>
+          <li>Engineered weight (~42kg) safe for all flooring</li>
+        </ul>
+        <div style="margin-top:auto;display:flex;gap:0.75rem;flex-wrap:wrap">
+          <a href="/furniture" class="hero-cta" style="flex:1;text-align:center;justify-content:center;padding:0.75rem 1rem;font-size:0.8rem">Explore Furniture →</a>
+          <a href="https://wa.me/447494867646?text=Hi%20Ian,%20I'd%20like%20to%20discuss%20a%20custom%20table%20size" target="_blank" class="btn-ask-custom" style="padding:0.75rem 1rem">💬 Bespoke Quote</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 2: Microcement Floating Shelves -->
+    <div class="ladder-card">
+      <span class="ladder-tier-badge">Tier 2 · Architectural Accents</span>
+      <div class="ladder-img-wrap">
+        <img src="/.netlify/images?url=/images/floating-shelf-rough-chiseled.webp&amp;w=700&amp;h=440&amp;fit=cover" alt="Microcement floating shelves with rough chiseled natural rock edge" loading="lazy" width="350" height="220">
+      </div>
+      <div class="ladder-body">
+        <div class="ladder-price-range">£49 – £195</div>
+        <h3 class="ladder-title">Microcement Floating Shelves</h3>
+        <p class="ladder-desc">Architectural stone shelves for bathrooms, kitchens, and living rooms. Hand-trowelled in Smooth Minimal or dramatic Chiseled Natural Rock Edge.</p>
+        <ul class="ladder-features">
+          <li>Heavy-duty concealed floating wall brackets included</li>
+          <li>40cm, 60cm, 90cm &amp; 120cm sizes (plus custom lengths)</li>
+          <li>100% waterproof seal — perfect for steamy bathrooms</li>
+          <li>Lightweight core — strong solid stone look, zero sag</li>
+        </ul>
+        <div style="margin-top:auto;display:flex;gap:0.75rem;flex-wrap:wrap">
+          <a href="#shelves-spotlight" class="hero-cta" style="flex:1;text-align:center;justify-content:center;padding:0.75rem 1rem;font-size:0.8rem">Explore Shelves →</a>
+          <a href="/shop#shelves" class="btn-ask-custom" style="padding:0.75rem 1rem">Shop All Sizes ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tier 3: Artisan Home Fragrance & Gifts -->
+    <div class="ladder-card">
+      <span class="ladder-tier-badge">Tier 3 · Everyday Artisan Luxury</span>
+      <div class="ladder-img-wrap">
+        <img src="/.netlify/images?url=/images/bonsai-crimson-diffuser.webp&amp;w=700&amp;h=440&amp;fit=cover" alt="Autumn Crimson Bonsai Volcanic Diffuser with Japanese Bonsai Accent" loading="lazy" width="350" height="220">
+      </div>
+      <div class="ladder-body">
+        <div class="ladder-price-range">£14 – £59</div>
+        <h3 class="ladder-title">Artisan Home Fragrance &amp; Gifts</h3>
+        <p class="ladder-desc">Raw volcanic basalt stone diffusers with Japanese Zen bonsai accents, hand-poured soy candles in cast concrete pots, and botanical cold-pressed soaps.</p>
+        <ul class="ladder-features">
+          <li>100% flame-free, cable-free volcanic stone aromatherapy</li>
+          <li>Hand-poured plant-wax candles with 45h+ burn time</li>
+          <li>Plastic-free sustainable gift wrap included</li>
+          <li>Free UK tracked delivery on all orders over £40</li>
+        </ul>
+        <div style="margin-top:auto;display:flex;gap:0.75rem;flex-wrap:wrap">
+          <a href="#holiday-specials" class="hero-cta" style="flex:1;text-align:center;justify-content:center;padding:0.75rem 1rem;font-size:0.8rem">Shop Gift Sets →</a>
+          <a href="/shop" class="btn-ask-custom" style="padding:0.75rem 1rem">Shop Homeware ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     HIGH-TICKET OBJECTION-BUSTER CALLOUT STRIP
+     ============================================================ -->
+<section class="objection-strip" id="guarantees">
+  <div class="objection-inner">
+    <div class="objection-card">
+      <div class="objection-icon">🛡️</div>
+      <div class="objection-text">
+        <h4>100% Stain &amp; Spill Proof</h4>
+        <p>Sealed with a penetrating polyurethane barrier. Spilt red wine, espresso, curry sauce and candle wax wipe clean with a damp cloth without leaving marks or water-rings.</p>
+      </div>
+    </div>
+    <div class="objection-card">
+      <div class="objection-icon">⚖️</div>
+      <div class="objection-text">
+        <h4>Floor-Friendly Weight (~42kg)</h4>
+        <p>Engineered structural core delivers real architectural presence and stone heft without the 250kg joist-snapping floor risk. Fitted protective felt base pads protect hard floors and carpets.</p>
+      </div>
+    </div>
+    <div class="objection-card">
+      <div class="objection-icon">📐</div>
+      <div class="objection-text">
+        <h4>Built to Your Dimensions</h4>
+        <p>Don't settle for warehouse dimensions. We build to your exact sofa length, ceiling height, and walkway requirements with zero compromise on proportions.</p>
+      </div>
+    </div>
+    <div class="objection-card">
+      <div class="objection-icon">🚚</div>
+      <div class="objection-text">
+        <h4>2-Person White-Glove Delivery</h4>
+        <p>No kerbside pallet drops. Two people bring your table inside, position it exactly where you want it in your living room, and take all packaging away.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHAT HAPPENS AFTER YOU ORDER — 4-STEP REASSURANCE TIMELINE
+     ============================================================ -->
+<section class="timeline-section" id="order-timeline">
+  <div class="timeline-wrap">
+    <div class="section-header" style="margin-bottom:1rem">
+      <span class="section-label">Peace of Mind</span>
+      <h2>What happens after you order</h2>
+      <p style="color:var(--muted);max-width:640px;margin:0.75rem auto 0">Here is our transparent, stress-free four-step journey from workshop workbench to your living room.</p>
+    </div>
+
+    <div class="timeline-grid">
+      <div class="timeline-step">
+        <div class="timeline-step-n">01</div>
+        <h4>Handcrafted to Measure</h4>
+        <p>Artisan Ian Henry hand-builds your structural core and trowels your concrete across 5 separate passes over 4–6 weeks in County Durham.</p>
+      </div>
+
+      <div class="timeline-step">
+        <div class="timeline-step-n">02</div>
+        <h4>Workshop Progress Photos</h4>
+        <p>We send you direct WhatsApp or email photos of your piece being trowelled, burnished, and sealed so you watch your furniture come to life.</p>
+      </div>
+
+      <div class="timeline-step">
+        <div class="timeline-step-n">03</div>
+        <h4>Scheduled 2-Hour Delivery</h4>
+        <p>We agree on a delivery day in advance and provide a precise 2-hour arrival window so you're never left waiting at home all day.</p>
+      </div>
+
+      <div class="timeline-step">
+        <div class="timeline-step-n">04</div>
+        <h4>Room Placement &amp; Packaging Removed</h4>
+        <p>Two adults carefully bring your furniture into your room of choice, place it on its protective pads, and take away all packaging for recycling.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ============================================================
      CYBER WEEKEND & HOLIDAY GIFTING DROP
@@ -429,9 +628,12 @@ footer a{color:var(--accent)}
         <h3>The Floating Block</h3>
         <p class="card-desc">A single deep block of storm-grey concrete on a base set well inside its own footprint — so from any seated angle the plinth vanishes and the whole thing reads as solid mass hovering an inch off the floor. It's the piece people walk around twice before they say anything.</p>
         <p class="card-spec"><strong>120 × 80 × 38 cm as shown.</strong> Made to any size · 4–6 weeks</p>
-        <div class="card-footer">
+        <div class="card-footer" style="flex-wrap:wrap;gap:0.6rem">
           <div><span class="price">£895.00</span></div>
-          <a class="btn-add" href="/furniture#floating-block" style="display:inline-block;text-align:center">View Details</a>
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <a class="btn-add" href="/furniture#floating-block" style="display:inline-block;text-align:center">View Details</a>
+            <a class="btn-ask-custom" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Floating%20Block?" target="_blank" title="Ask about custom dimensions">💬 Custom Size?</a>
+          </div>
         </div>
       </div>
     </div>
@@ -445,9 +647,12 @@ footer a{color:var(--accent)}
         <h3>The Grand Square</h3>
         <p class="card-desc">Built for the rooms that swallow ordinary furniture whole. A metre and a bit square and finished in our deepest charcoal, it reads as architecture rather than furniture — and it finally gives a big wrap-around sofa something to gather round.</p>
         <p class="card-spec"><strong>120 × 120 × 40 cm as shown.</strong> Squares from 90 cm · 5–6 weeks</p>
-        <div class="card-footer">
+        <div class="card-footer" style="flex-wrap:wrap;gap:0.6rem">
           <div><span class="price">£895.00</span></div>
-          <a class="btn-add" href="/furniture#grand-square" style="display:inline-block;text-align:center">View Details</a>
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <a class="btn-add" href="/furniture#grand-square" style="display:inline-block;text-align:center">View Details</a>
+            <a class="btn-ask-custom" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Grand%20Square?" target="_blank" title="Ask about custom dimensions">💬 Custom Size?</a>
+          </div>
         </div>
       </div>
     </div>
@@ -461,9 +666,12 @@ footer a{color:var(--accent)}
         <h3>The Round Drum</h3>
         <p class="card-desc">One continuous cylinder — no legs, no frame, no edges. In a bay window or a narrow through-lounge, losing the corners entirely changes how the room feels to walk through, and with small children it's the one we recommend without hesitation.</p>
         <p class="card-spec"><strong>90 cm diameter, 35 cm high as shown.</strong> 50–120 cm · 4–6 weeks</p>
-        <div class="card-footer">
+        <div class="card-footer" style="flex-wrap:wrap;gap:0.6rem">
           <div><span class="price">£895.00</span></div>
-          <a class="btn-add" href="/furniture#round-drum" style="display:inline-block;text-align:center">View Details</a>
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <a class="btn-add" href="/furniture#round-drum" style="display:inline-block;text-align:center">View Details</a>
+            <a class="btn-ask-custom" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Round%20Drum?" target="_blank" title="Ask about custom dimensions">💬 Custom Size?</a>
+          </div>
         </div>
       </div>
     </div>
@@ -477,9 +685,12 @@ footer a{color:var(--accent)}
         <h3>The Low Slab</h3>
         <p class="card-desc">The same hovering silhouette drawn at half the height. At 25 cm it sits below the seat line of most sofas, so your eye passes straight over it and the room stays open — which is why it's our first suggestion for smaller front rooms and flats.</p>
         <p class="card-spec"><strong>110 × 60 × 25 cm as shown.</strong> Heights 20–45 cm · 4–6 weeks</p>
-        <div class="card-footer">
+        <div class="card-footer" style="flex-wrap:wrap;gap:0.6rem">
           <div><span class="price">£449.00</span></div>
-          <a class="btn-add" href="/furniture#low-slab" style="display:inline-block;text-align:center">View Details</a>
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <a class="btn-add" href="/furniture#low-slab" style="display:inline-block;text-align:center">View Details</a>
+            <a class="btn-ask-custom" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Low%20Slab?" target="_blank" title="Ask about custom dimensions">💬 Custom Size?</a>
+          </div>
         </div>
       </div>
     </div>
@@ -493,9 +704,12 @@ footer a{color:var(--accent)}
         <h3>The Floating Block — Warm Sand Beige</h3>
         <p class="card-desc">A monolithic cantilevered volume hand-trowelled in warm, sunlit sand beige microcement. Engineered with a hidden shadow-gap plinth so the solid volume reads as hovering weightlessly 1 inch off your floor.</p>
         <p class="card-spec"><strong>120 × 80 × 38 cm as shown.</strong> Made to any size · 4–5 weeks</p>
-        <div class="card-footer">
+        <div class="card-footer" style="flex-wrap:wrap;gap:0.6rem">
           <div><span class="price">£895.00</span></div>
-          <a class="btn-add" href="/furniture#floating-block-beige" style="display:inline-block;text-align:center">View Details</a>
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <a class="btn-add" href="/furniture#floating-block-beige" style="display:inline-block;text-align:center">View Details</a>
+            <a class="btn-ask-custom" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Floating%20Block%20Warm%20Sand%20Beige?" target="_blank" title="Ask about custom dimensions">💬 Custom Size?</a>
+          </div>
         </div>
       </div>
     </div>
@@ -509,10 +723,15 @@ footer a{color:var(--accent)}
         <h3>The Triptych Cylindrical Trio</h3>
         <p class="card-desc">A monumental 3-piece grouping of graduated nesting monoliths in Cream Stone, Smoky Grey, and Warm Taupe. Seamless circular geometry with zero sharp corners that anchors large open-plan living rooms.</p>
         <p class="card-spec"><strong>105cm, 85cm &amp; 60cm Diameters.</strong> 3-Piece Set · 5–6 weeks</p>
-        <div class="card-footer">
+        <div class="card-footer" style="flex-wrap:wrap;gap:0.6rem">
           <div><span class="price">£1,650.00</span></div>
-          <a class="btn-add" href="/furniture#cylindrical-trio" style="display:inline-block;text-align:center">View Details</a>
+          <div style="display:flex;gap:0.5rem;align-items:center">
+            <a class="btn-add" href="/furniture#cylindrical-trio" style="display:inline-block;text-align:center">View Details</a>
+            <a class="btn-ask-custom" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20enquire%20about%20The%20Triptych%20Cylindrical%20Trio%20or%20individual%20cylinders?" target="_blank" title="Ask about custom dimensions">💬 Custom Size?</a>
+          </div>
         </div>
+      </div>
+    </div>
       </div>
     </div>
 
