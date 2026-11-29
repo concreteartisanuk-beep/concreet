@@ -997,6 +997,29 @@
       </g:shipping>
     </item>
     <item>
+      <g:id>coffee-rock-edge</g:id>
+      <g:title>The Chiseled Rock-Face Coffee Table | Concreet UK</g:title>
+      <g:description>An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in County Durham around an engineered lightweight core (~46kg). Commercial polyurethane stain-proof sealed.</g:description>
+      <g:link>https://concreet.co.uk/product/coffee-rock-edge</g:link>
+      <g:image_link>https://concreet.co.uk/images/chiseled-edge-coffee-table-living-room.jpg</g:image_link>
+      <g:price>895.00 GBP</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Concreet</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Furniture &gt; Tables &gt; Coffee Tables</g:google_product_category>
+      <g:product_type>Furniture &gt; Living Room Tables &gt; Concrete Tables</g:product_type>
+      <g:promotion_id>CYBER_WEEKEND_2026</g:promotion_id>
+      <g:custom_label_0>Holiday Gift Set 2026</g:custom_label_0>
+      <g:custom_label_1>Guaranteed Christmas Delivery</g:custom_label_1>
+      <g:custom_label_2>Handmade in County Durham</g:custom_label_2>
+      <g:shipping>
+        <g:country>GB</g:country>
+        <g:service>Tracked UK Courier</g:service>
+        <g:price>0.00 GBP</g:price>
+      </g:shipping>
+    </item>
+    <item>
       <g:id>coffee-rect</g:id>
       <g:title>The Low Slab Coffee Table | Concreet UK</g:title>
       <g:description>Low-profile concrete coffee table that maintains sightlines across smaller rooms. Placed on a discreet recessed plinth.</g:description>

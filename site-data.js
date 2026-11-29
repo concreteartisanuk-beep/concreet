@@ -583,6 +583,17 @@ var SITE_DATA = {
         image: "images/cylindrical-coffee-tables-trio.jpg",
         size: "3-Piece Set: 105cm, 85cm & 60cm Diameters (30–42cm Heights) | ~92kg total",
         description: "A monumental 3-piece grouping of nesting cylindrical monoliths designed to anchor spacious living rooms. Hand-trowelled in graduated natural mineral tones (Cream Stone, Smoky Grey, and Warm Taupe). Seamless circular geometry with zero hard corners, hand-waxed and fully sealed."
+      },
+      {
+        id: "coffee-rock-edge",
+        name: "The Chiseled Rock-Face Coffee Table",
+        price: 895.00,
+        category: "furniture",
+        badge: "Live Rock Edge",
+        badgeType: "new",
+        image: "images/chiseled-edge-coffee-table-living-room.jpg",
+        size: "120cm L × 65cm W × 40cm H (70mm chiseled edge profile) | ~46kg",
+        description: "An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in County Durham around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals."
       }
     ],
     bundle: {
@@ -773,6 +784,15 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/cylindrical-coffee-tables-trio.jpg",
         description: "An architectural cluster of three graduated monolithic cylinders (105cm, 85cm, and 60cm diameters at staggered 42cm, 36cm, and 30cm heights). Hand-trowelled in tonal Cream Stone, Smoky Grey, and Warm Taupe. Fluid, organic arrangement with zero sharp edges. Complete 3-piece commission, or enquire for single cylinders. 5–6 weeks."
+      },
+      {
+        id: "coffee-rock-edge",
+        name: "The Chiseled Rock-Face Coffee Table",
+        price: 895.00,
+        badge: "Live Rock Edge",
+        badgeType: "new",
+        image: "images/chiseled-edge-coffee-table-living-room.jpg",
+        description: "An authentic, hand-chiseled rock edge perimeter contrasting with a silky smooth trowelled microcement top. Hand-pitched in our County Durham workshop. Standard 120×65×40cm with 70mm thick edge profile, or made to measure. Choice of brushed industrial metal legs or monolithic chiseled stone block pedestals. Triple polyurethane sealed. 4–5 weeks."
       }
     ]
   }

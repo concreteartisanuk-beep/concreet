@@ -458,6 +458,16 @@ export const CATALOGUE = {
     size: '3-Piece Set: 105cm Dia (Cream) · 85cm Dia (Smoky Grey) · 60cm Dia (Warm Taupe)',
     description: 'A statement three-piece graduated nesting coffee table arrangement. Includes three monolithic hand-trowelled cylinders in contrasting complementary tones: 105cm Cream Stone (42cm H), 85cm Smoky Grey-Brown (36cm H), and 60cm Warm Taupe (30cm H). Seamless curved microcement over engineered lightweight structural timber cores with zero floor-loading risk.',
   },
+  'coffee-rock-edge': {
+    name: 'The Chiseled Rock-Face Coffee Table',
+    price: 895.00,
+    category: 'furniture',
+    badge: 'Live Rock Edge',
+    badgeType: 'new',
+    image: 'images/chiseled-edge-coffee-table-living-room.jpg',
+    size: '120cm L × 65cm W × 40cm H (70mm chiseled edge profile) | ~46kg',
+    description: 'An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in County Durham around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals.',
+  },
   // ---- Microcement Floating Shelves (Smooth Minimal & Rough Chiseled) ----
   'shelf-smooth-40': {
     name: 'Microcement Floating Shelf — Smooth Minimal (40cm)',
