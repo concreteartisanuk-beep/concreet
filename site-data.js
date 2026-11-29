@@ -606,6 +606,28 @@ var SITE_DATA = {
         image: "images/monumental-concrete-urn-living-room.jpg",
         size: "100cm H × 55cm Max Dia (32cm Rim Dia) | ~34kg",
         description: "An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels. Sculpted by hand in County Durham around an engineered composite structural core and finished in multi-pass weathered mineral microcement. Standing a full 1 metre tall with a dramatic 55cm shoulder silhouette and classical rolled lip, it commands attention in entrance halls, living room corners, and open-plan spaces. Sealed against moisture, making it suitable for tall dried botanicals, faux olive stems, or as a standalone architectural sculpture."
+      },
+      {
+        id: "architectural-monolith",
+        name: "The Architectural Monolith Coffee Table",
+        price: 945.00,
+        category: "furniture",
+        badge: "New Design",
+        badgeType: "new",
+        image: "images/concrete-table-industrial-living-room.jpg",
+        size: "130cm L × 90cm W × 36cm H | ~48kg",
+        description: "A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it completely impervious to red wine, coffee, oils and heat."
+      },
+      {
+        id: "industrial-dining-table",
+        name: "Industrial Microcement Dining Table",
+        price: 1350.00,
+        category: "furniture",
+        badge: "Popular Commission",
+        badgeType: "new",
+        image: "images/concrete-dining-table-industrial-kitchen.jpg",
+        size: "200cm L × 100cm W × 76cm H (Seats 8-10) | ~95kg",
+        description: "Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching."
       }
     ],
     bundle: {
@@ -815,6 +837,24 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/monumental-concrete-urn-living-room.jpg",
         description: "A monumental 1-metre tall Mediterranean amphora floor vase sculpted by hand in County Durham. Multi-pass weathered mineral microcement over an engineered structural core (~34kg). Sealed against moisture. 3–4 weeks."
+      },
+      {
+        id: "architectural-monolith",
+        name: "The Architectural Monolith Coffee Table",
+        price: 945.00,
+        badge: "New Design",
+        badgeType: "new",
+        image: "images/concrete-table-industrial-living-room.jpg",
+        description: "A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor (~48kg). Multi-layer satin polyurethane nano-seal makes it completely stain and spill proof. 130×90×36cm, bespoke sizes available. 4–5 weeks."
+      },
+      {
+        id: "industrial-dining-table",
+        name: "Industrial Microcement Dining Table",
+        price: 1350.00,
+        badge: "Popular Commission",
+        badgeType: "new",
+        image: "images/concrete-dining-table-industrial-kitchen.jpg",
+        description: "Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching. 200×100×76cm (Seats 8-10). 6–8 weeks."
       }
     ]
   }

@@ -715,6 +715,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://concreet.co.uk/product/architectural-monolith</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://concreet.co.uk/images/concrete-table-industrial-living-room.jpg</image:loc>
+      <image:title>The Architectural Monolith Coffee Table | Concreet UK</image:title>
+      <image:caption>A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a so</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://concreet.co.uk/product/industrial-dining-table</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://concreet.co.uk/images/concrete-dining-table-industrial-kitchen.jpg</image:loc>
+      <image:title>Industrial Microcement Dining Table | Concreet UK</image:title>
+      <image:caption>Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, w</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://concreet.co.uk/product/concertina-bowl</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -745,6 +767,28 @@
       <image:loc>https://concreet.co.uk/images/polo-bowl.avif</image:loc>
       <image:title>Polo Bowl | Concreet UK</image:title>
       <image:caption>Modern circular concrete polo bowl featuring a smooth ring design with a raised central pillar accent. Perfect catch-all dish for keys, rings, and small daily essentials.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://concreet.co.uk/product/monolith-block-coffee</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://concreet.co.uk/images/concrete-table-industrial-living-room.jpg</image:loc>
+      <image:title>The Architectural Monolith Coffee Table | Concreet UK</image:title>
+      <image:caption>A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a so</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://concreet.co.uk/product/minimalist-scandi-drum</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://concreet.co.uk/images/concrete-round-coffee-table-minimalist.jpg</image:loc>
+      <image:title>Minimalist Scandinavian Concrete Drum | Concreet UK</image:title>
+      <image:caption>A seamless circular drum coffee table finished in smooth, low-texture concrete with soft chalky undertones for airy, modern rooms.</image:caption>
     </image:image>
   </url>
 </urlset>

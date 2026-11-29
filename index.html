@@ -277,6 +277,20 @@ footer a{color:var(--accent)}
   .grid-homeware .btn-add{padding:0.5rem 1rem;font-size:0.72rem;letter-spacing:1px}
   .bundle{padding:2rem}
 }
+
+/* Navigation Dropdown */
+.nav-dropdown{position:relative}
+.nav-dropdown > a{display:inline-flex;align-items:center;gap:0.3rem}
+.nav-dropdown .dropdown-menu{display:none;position:absolute;top:100%;left:0;background:#181818;border:1px solid rgba(197,169,117,0.35);border-radius:6px;min-width:310px;box-shadow:0 12px 36px rgba(0,0,0,0.65);list-style:none;padding:0.6rem 0;z-index:100;backdrop-filter:blur(8px)}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.dropdown-menu li a{display:block;padding:0.65rem 1.25rem;font-size:0.82rem;color:#d8d3c9;text-decoration:none;transition:background 0.2s,color 0.2s;white-space:nowrap}
+.dropdown-menu li a:hover{background:rgba(197,169,117,0.12);color:var(--accent)}
+.dropdown-divider{height:1px;background:var(--border);margin:0.4rem 0}
+
+/* Mobile Submenu */
+.mobile-sub-header{padding:0.5rem 0 0.25rem 0;font-size:0.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);border-bottom:1px solid rgba(255,255,255,0.08);margin-top:0.25rem}
+.mobile-sub-link a{font-size:0.85rem !important;padding-left:1.5rem !important;color:#b8b3a8 !important;text-transform:none !important;letter-spacing:0.3px !important}
+.mobile-sub-link a:hover,.mobile-sub-link a:active{color:var(--accent) !important}
 </style>
 </head>
 <body>
@@ -306,7 +320,19 @@ footer a{color:var(--accent)}
 <nav>
   <a class="logo" href="/" aria-label="Concreet — home">CONCREET</a>
   <ul class="nav-links">
-    <li><a href='/furniture'>Furniture</a></li>
+    <li class="nav-dropdown">
+      <a href='/furniture'>Furniture <span style="font-size:0.65em;margin-left:2px">▼</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="/furniture#architectural-monolith">✦ Architectural Monolith Coffee Table</a></li>
+        <li><a href="/furniture#industrial-dining-table">✦ Industrial Microcement Dining Table</a></li>
+        <li><a href="/furniture#strata-tiered">✦ The Strata Dual-Tier Floating Table</a></li>
+        <li><a href="/furniture#round-drum">✦ The Round Drum Coffee Table</a></li>
+        <li><a href="/furniture#chiseled-rock-edge">✦ The Chiseled Rock-Face Table</a></li>
+        <li><a href="/furniture#shelves">✦ Floating Shelves (New)</a></li>
+        <li class="dropdown-divider"></li>
+        <li><a href="/furniture#more-tables">Explore More Custom Table Designs →</a></li>
+      </ul>
+    </li>
     <li><a href='/microcement-worktops'>Microcement Worktops</a></li>
     <li><a href='#shelves-spotlight' style="color:var(--accent);font-weight:600">Floating Shelves (New)</a></li>
     <li><a href='/shop'>Shop</a></li>
@@ -320,9 +346,16 @@ footer a{color:var(--accent)}
 </nav>
 <div class="mobile-menu" id="mobile-menu">
   <ul>
-    <li><a href='/furniture' onclick='toggleMenu()'>Furniture</a></li>
+    <li><a href="/" onclick="toggleMenu()">Home</a></li>
+    <li class="mobile-sub-header">✦ Handcrafted Furniture</li>
+    <li class="mobile-sub-link"><a href="/furniture" onclick="toggleMenu()" style="font-weight:600;color:var(--text) !important">All Furniture Collection</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#architectural-monolith" onclick="toggleMenu()">↳ Architectural Monolith Coffee Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#industrial-dining-table" onclick="toggleMenu()">↳ Industrial Microcement Dining Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#strata-tiered" onclick="toggleMenu()">↳ The Strata Dual-Tier Floating Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#round-drum" onclick="toggleMenu()">↳ The Round Drum Coffee Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#shelves" onclick="toggleMenu()" style="color:var(--accent);font-weight:600">↳ Floating Shelves (New)</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#more-tables" onclick="toggleMenu()">↳ More Custom Table Designs</a></li>
     <li><a href='/microcement-worktops' onclick='toggleMenu()'>Microcement Worktops</a></li>
-    <li><a href='#shelves-spotlight' onclick='toggleMenu()' style="color:var(--accent);font-weight:600">✦ Floating Shelves (New)</a></li>
     <li><a href='/shop' onclick='toggleMenu()'>Shop All</a></li>
     <li><a href='/about' onclick='toggleMenu()'>About</a></li>
     <li><a href='/contact' onclick='toggleMenu()'>Contact</a></li>

@@ -198,6 +198,13 @@ ${JSON.stringify(schemaJson, null, 2)}
   .nav-links{display:flex;gap:2rem;list-style:none}
   .nav-links a{font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);transition:color 0.2s}
   .nav-links a:hover{color:var(--text)}
+  .nav-dropdown{position:relative}
+  .nav-dropdown > a{display:inline-flex;align-items:center;gap:0.3rem}
+  .nav-dropdown .dropdown-menu{display:none;position:absolute;top:100%;left:0;background:#181818;border:1px solid rgba(197,169,117,0.35);border-radius:6px;min-width:310px;box-shadow:0 12px 36px rgba(0,0,0,0.65);list-style:none;padding:0.6rem 0;z-index:100;backdrop-filter:blur(8px)}
+  .nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+  .dropdown-menu li a{display:block;padding:0.65rem 1.25rem;font-size:0.82rem;color:#d8d3c9;text-decoration:none;transition:background 0.2s,color 0.2s;white-space:nowrap}
+  .dropdown-menu li a:hover{background:rgba(197,169,117,0.12);color:var(--accent)}
+  .dropdown-divider{height:1px;background:var(--border);margin:0.4rem 0}
   .cart-btn{display:flex;align-items:center;gap:0.5rem;font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--accent);cursor:pointer;background:none;border:none;font-family:'Inter',sans-serif}
 
   .p-container{max-width:1150px;margin:2.5rem auto 5rem;padding:0 5%}
@@ -310,7 +317,19 @@ ${JSON.stringify(schemaJson, null, 2)}
   <a class="logo" href="/" aria-label="Concreet — home">CONCREET</a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
-    <li><a href="/furniture">Furniture</a></li>
+    <li class="nav-dropdown">
+      <a href="/furniture">Furniture <span style="font-size:0.65em;margin-left:2px">▼</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="/furniture#architectural-monolith">✦ Architectural Monolith Coffee Table</a></li>
+        <li><a href="/furniture#industrial-dining-table">✦ Industrial Microcement Dining Table</a></li>
+        <li><a href="/furniture#strata-tiered">✦ The Strata Dual-Tier Floating Table</a></li>
+        <li><a href="/furniture#round-drum">✦ The Round Drum Coffee Table</a></li>
+        <li><a href="/furniture#chiseled-rock-edge">✦ The Chiseled Rock-Face Table</a></li>
+        <li><a href="/furniture#shelves">✦ Floating Shelves (New)</a></li>
+        <li class="dropdown-divider"></li>
+        <li><a href="/furniture#more-tables">Explore More Custom Table Designs →</a></li>
+      </ul>
+    </li>
     <li><a href="/shop">Shop</a></li>
     <li><a href="/shop#shelves" style="color:var(--accent);font-weight:600">Shelves (New)</a></li>
     <li><a href="/about">About</a></li>

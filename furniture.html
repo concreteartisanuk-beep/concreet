@@ -256,7 +256,51 @@ footer a{color:var(--accent)}
   .grid .card-desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:0.75rem;line-height:1.35;margin-bottom:0.5rem;color:var(--muted)}
   .grid .card-body h3{font-size:0.95rem;margin-bottom:0.2rem}
   .grid .card-price{font-size:1.15rem}
-  .grid .btn-card{padding:0.5rem 1rem;font-size:0.72rem;letter-spacing:1px}
+    .grid .btn-card{padding:0.5rem 1rem;font-size:0.72rem;letter-spacing:1px}
+  .table-quick-nav{top:58px}
+}
+@media(max-width:580px){
+  .grid{grid-template-columns:1fr;gap:1.5rem}
+}
+
+/* Navigation Dropdown */
+.nav-dropdown{position:relative}
+.nav-dropdown > a{display:inline-flex;align-items:center;gap:0.3rem}
+.nav-dropdown .dropdown-menu{display:none;position:absolute;top:100%;left:0;background:#181818;border:1px solid rgba(197,169,117,0.35);border-radius:6px;min-width:310px;box-shadow:0 12px 36px rgba(0,0,0,0.65);list-style:none;padding:0.6rem 0;z-index:100;backdrop-filter:blur(8px)}
+.nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+.dropdown-menu li a{display:block;padding:0.65rem 1.25rem;font-size:0.82rem;color:#d8d3c9;text-decoration:none;transition:background 0.2s,color 0.2s;white-space:nowrap}
+.dropdown-menu li a:hover{background:rgba(197,169,117,0.12);color:var(--accent)}
+.dropdown-divider{height:1px;background:var(--border);margin:0.4rem 0}
+
+/* Mobile Submenu */
+.mobile-sub-header{padding:0.5rem 0 0.25rem 0;font-size:0.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);border-bottom:1px solid rgba(255,255,255,0.08);margin-top:0.25rem}
+.mobile-sub-link a{font-size:0.85rem !important;padding-left:1.5rem !important;color:#b8b3a8 !important;text-transform:none !important;letter-spacing:0.3px !important}
+.mobile-sub-link a:hover,.mobile-sub-link a:active{color:var(--accent) !important}
+
+/* Table Quick-Jump Pill Bar */
+.table-quick-nav{background:rgba(16,16,16,0.96);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:0.85rem 0;position:sticky;top:66px;z-index:90;backdrop-filter:blur(10px)}
+.table-quick-nav-inner{max-width:1240px;margin:0 auto;padding:0 5%;display:flex;gap:0.6rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.table-quick-nav-inner::-webkit-scrollbar{display:none}
+.quick-nav-pill{white-space:nowrap;font-size:0.78rem;color:#b8b3a8;background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:999px;padding:0.45rem 1rem;text-decoration:none;transition:all 0.2s;display:inline-flex;align-items:center;gap:0.35rem}
+.quick-nav-pill:hover{border-color:var(--accent);color:#fff;background:rgba(197,169,117,0.12);transform:translateY(-1px)}
+.quick-nav-pill.highlight{border-color:rgba(197,169,117,0.65);color:var(--accent);background:rgba(197,169,117,0.12);font-weight:600}
+
+/* Card More Information & Interactive Details */
+.card-img-link{display:block;position:relative;overflow:hidden;width:100%;height:100%}
+.btn-more-info{display:flex;align-items:center;justify-content:space-between;width:100%;background:rgba(197,169,117,0.08);border:1px solid rgba(197,169,117,0.35);color:var(--accent);font-size:0.78rem;font-weight:600;padding:0.65rem 0.9rem;border-radius:4px;cursor:pointer;margin:0.85rem 0 0.5rem;font-family:'Inter',sans-serif;transition:all 0.2s;text-align:left}
+.btn-more-info:hover{background:rgba(197,169,117,0.18);border-color:var(--accent);color:#fff}
+.btn-more-info .arrow{font-size:0.9rem;transition:transform 0.25s}
+.card-expanded-details{display:none;padding:0.9rem 0 0.5rem;border-top:1px dashed var(--border);margin-top:0.5rem;font-size:0.82rem;color:#cfcabf;line-height:1.55}
+.card.is-expanded .card-expanded-details{display:block}
+.card.is-expanded .card-desc{display:block !important;-webkit-line-clamp:unset !important;overflow:visible !important}
+.card.is-expanded .btn-more-info .arrow{transform:rotate(180deg)}
+.expanded-specs{list-style:none;padding:0;margin:0.6rem 0}
+.expanded-specs li{padding:0.35rem 0;border-bottom:1px solid rgba(255,255,255,0.05);display:flex;justify-content:space-between;gap:0.75rem;font-size:0.79rem}
+.expanded-specs li span:first-child{color:var(--muted);text-transform:uppercase;font-size:0.7rem;letter-spacing:1px}
+.expanded-specs li span:last-child{color:#fff;text-align:right}
+.expanded-actions{display:flex;flex-direction:column;gap:0.5rem;margin-top:0.85rem}
+.btn-view-product{display:inline-flex;align-items:center;justify-content:center;gap:0.4rem;color:var(--accent);border:1px solid rgba(197,169,117,0.35);padding:0.55rem 0.85rem;border-radius:4px;font-size:0.78rem;font-weight:600;text-decoration:none;transition:all 0.2s}
+.btn-view-product:hover{background:rgba(197,169,117,0.12);border-color:var(--accent)}
 }
 </style>
 </head>
@@ -288,7 +332,19 @@ footer a{color:var(--accent)}
   <a class="logo" href="/" aria-label="Concreet — home">CONCREET</a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
-    <li><a class="active" href="/furniture">Furniture</a></li>
+    <li class="nav-dropdown">
+      <a class="active" href="/furniture">Furniture <span style="font-size:0.65em;margin-left:2px">▼</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="/furniture#architectural-monolith">✦ Architectural Monolith Coffee Table</a></li>
+        <li><a href="/furniture#industrial-dining-table">✦ Industrial Microcement Dining Table</a></li>
+        <li><a href="/furniture#strata-tiered">✦ The Strata Dual-Tier Floating Table</a></li>
+        <li><a href="/furniture#round-drum">✦ The Round Drum Coffee Table</a></li>
+        <li><a href="/furniture#chiseled-rock-edge">✦ The Chiseled Rock-Face Table</a></li>
+        <li><a href="#shelves">✦ Floating Shelves (New)</a></li>
+        <li class="dropdown-divider"></li>
+        <li><a href="/furniture#more-tables">Explore More Custom Table Designs →</a></li>
+      </ul>
+    </li>
     <li><a href="#shelves" style="color:var(--accent);font-weight:600">Floating Shelves (New)</a></li>
     <li><a href="/microcement-worktops">Microcement Worktops</a></li>
     <li><a href="/shop">Shop</a></li>
@@ -303,10 +359,16 @@ footer a{color:var(--accent)}
 <div class="mobile-menu" id="mobile-menu">
   <ul>
     <li><a href="/" onclick="toggleMenu()">Home</a></li>
-    <li><a href="/furniture" onclick="toggleMenu()">Furniture</a></li>
-    <li><a href="#shelves" onclick="toggleMenu()" style="color:var(--accent);font-weight:600">✦ Floating Shelves (New)</a></li>
+    <li class="mobile-sub-header">✦ Handcrafted Furniture</li>
+    <li class="mobile-sub-link"><a href="/furniture" onclick="toggleMenu()" style="font-weight:600;color:var(--text) !important">All Furniture Collection</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#architectural-monolith" onclick="toggleMenu()">↳ Architectural Monolith Coffee Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#industrial-dining-table" onclick="toggleMenu()">↳ Industrial Microcement Dining Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#strata-tiered" onclick="toggleMenu()">↳ The Strata Dual-Tier Floating Table</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#round-drum" onclick="toggleMenu()">↳ The Round Drum Coffee Table</a></li>
+    <li class="mobile-sub-link"><a href="#shelves" onclick="toggleMenu()" style="color:var(--accent);font-weight:600">↳ Floating Shelves (New)</a></li>
+    <li class="mobile-sub-link"><a href="/furniture#more-tables" onclick="toggleMenu()">↳ More Custom Table Designs</a></li>
     <li><a href="/microcement-worktops" onclick="toggleMenu()">Microcement Worktops</a></li>
-    <li><a href="/shop" onclick="toggleMenu()">Shop</a></li>
+    <li><a href="/shop" onclick="toggleMenu()">Shop All</a></li>
     <li><a href="/about" onclick="toggleMenu()">About</a></li>
     <li><a href="/contact" onclick="toggleMenu()">Contact</a></li>
     <li><a href="#" onclick="toggleMenu();openCart();return false;">🛒 Basket</a></li>
@@ -381,6 +443,120 @@ footer a{color:var(--accent)}
       <h2>Architectural shapes, endlessly adaptable</h2>
       <p>Each table starts as a rigid core, is built up by hand in thin layers of concrete, then burnished and sealed. The dimensions below are the pieces as photographed — yours are made to whatever your room asks for.</p>
     </div>
+
+    <!-- Quick-Jump Table Filter Bar -->
+    <nav class="table-quick-nav" aria-label="Table Collection Navigation" style="margin-bottom:3.5rem;border-radius:6px;">
+      <div class="table-quick-nav-inner">
+        <a href="#architectural-monolith" class="quick-nav-pill highlight">✦ Architectural Monolith</a>
+        <a href="#industrial-dining-table" class="quick-nav-pill highlight">✦ Industrial Dining Table</a>
+        <a href="#strata-tiered" class="quick-nav-pill">Strata Dual-Tier</a>
+        <a href="#round-drum" class="quick-nav-pill">The Round Drum</a>
+        <a href="#chiseled-rock-edge" class="quick-nav-pill">Chiseled Rock-Face</a>
+        <a href="#floating-block" class="quick-nav-pill">The Floating Block</a>
+        <a href="#cylindrical-trio" class="quick-nav-pill">Cylindrical Trio</a>
+        <a href="#dining-table" class="quick-nav-pill">Steel Dining Table</a>
+        <a href="#more-tables" class="quick-nav-pill highlight">More Designs (8) ↓</a>
+        <a href="#shelves" class="quick-nav-pill">Floating Shelves</a>
+      </div>
+    </nav>
+
+    <!-- ---------- The Architectural Monolith Coffee Table ---------- -->
+    <article class="feature" id="architectural-monolith">
+      <div class="feature-media">
+        <img id="monolith-main-img"
+             src="/images/concrete-table-industrial-living-room.jpg"
+             alt="The Architectural Monolith Coffee Table in warm natural grey microcement with rounded radius corners"
+             width="900" height="1200" loading="lazy" decoding="async"
+             data-full="/images/concrete-table-industrial-living-room.jpg">
+        <span class="photo-note">Photographed in modern industrial lounge · Handcrafted in County Durham</span>
+      </div>
+      <div class="feature-body">
+        <span class="eyebrow">Featured Commission · Monolithic Presence</span>
+        <h3>The Architectural Monolith Coffee Table</h3>
+        <p class="lede">A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish.</p>
+        <p>Engineered to appear as a solid slab of quarried architectural stone hovering just one inch above your floor, the Monolith combines brutalist weight with soft, welcoming curved radius edges. Built around an ultra-rigid structural core, it delivers genuine stone solidity without the joist-cracking floor load of solid poured concrete (~48kg vs 240kg). Saturated with our food-safe polyurethane nano-seal, making it completely impervious to red wine, hot coffee, and daily living.</p>
+        
+        <div style="background:rgba(197,169,117,0.06);border-left:3px solid var(--accent);padding:1rem 1.25rem;border-radius:0 6px 6px 0;margin:1.4rem 0;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--text);margin-bottom:0.4rem;">Architectural Craft &amp; Protection</h4>
+          <p style="font-size:0.88rem;color:#b8b3a8;margin-bottom:0.6rem;line-height:1.5;">
+            <strong>✦ Hovering Shadow Plinth:</strong> The table rests on a deeply recessed black plinth base, creating a subtle 1-inch shadow gap so the monolithic block appears weightless in the center of your room.
+          </p>
+          <p style="font-size:0.88rem;color:#b8b3a8;margin-bottom:0;line-height:1.5;">
+            <strong>✦ 100% Stain-Proof &amp; Spill-Proof:</strong> Saturated with our food-safe matte polyurethane shield. Spilt espresso, wine, and candle wax wipe clean with a damp cloth — zero water marks or ring stains.
+          </p>
+        </div>
+
+        <ul class="specs">
+          <li><span class="spec-k">As shown</span><span class="spec-v">130 × 90 cm · 36 cm high</span></li>
+          <li><span class="spec-k">Made to</span><span class="spec-v">Any custom length, width, or height tailored to your lounge seating</span></li>
+          <li><span class="spec-k">Construction</span><span class="spec-v">Engineered rigid structural timber core, fiber-reinforced mesh, multi-pass microcement</span></li>
+          <li><span class="spec-k">Weight</span><span class="spec-v">Approx. 48 kg (substantial stone feel, zero floor-damage risk)</span></li>
+          <li><span class="spec-k">Finish</span><span class="spec-v">Warm natural mineral grey. Charcoal, bone, and sand beige available</span></li>
+          <li><span class="spec-k">Sealing</span><span class="spec-v">Triple-coat matte food-safe polyurethane barrier</span></li>
+          <li><span class="spec-k">Lead time</span><span class="spec-v">3–4 weeks — handcrafted in our County Durham studio</span></li>
+          <li><span class="spec-k">Delivery</span><span class="spec-v">Free 2-person room-of-choice UK delivery &amp; positioning included</span></li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">£945<small>As shown · incl. UK delivery</small></div>
+          <button class="btn-add" onclick="addToCart('architectural-monolith')">Add to Basket</button>
+          <a class="btn-enq" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Architectural%20Monolith%20Coffee%20Table?" target="_blank">Need Custom Dimensions? 💬</a>
+        </div>
+        <div style="display:flex;gap:1rem 1.5rem;margin-top:1.25rem;font-size:0.75rem;color:var(--muted);letter-spacing:0.5px;flex-wrap:wrap">
+          <span>🚚 Free 2-Person Delivery &amp; Positioned</span>
+          <span>🇬🇧 Hand-Trowelled in County Durham</span>
+          <a href="/product/architectural-monolith" style="color:var(--accent);text-decoration:underline">View Dedicated Product Page →</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ---------- Industrial Microcement Dining Table ---------- -->
+    <article class="feature" id="industrial-dining-table">
+      <div class="feature-media">
+        <img id="dining-main-img"
+             src="/images/concrete-dining-table-industrial-kitchen.jpg"
+             alt="Industrial Microcement Dining Table with welded steel base in modern kitchen diner"
+             width="900" height="1200" loading="lazy" decoding="async"
+             data-full="/images/concrete-dining-table-industrial-kitchen.jpg">
+        <span class="photo-note">Photographed in client's kitchen diner · Handcrafted in County Durham</span>
+      </div>
+      <div class="feature-body">
+        <span class="eyebrow">Dining &amp; Entertaining · 8–10 Seater</span>
+        <h3>Industrial Microcement Dining Table</h3>
+        <p class="lede">A substantial hand-burnished concrete dining table on welded industrial steel box legs, crafted for unforgettable family gatherings.</p>
+        <p>Combining the brutalist architectural drama of real stone with the clean lines of blackened steel, this dining table seats 8 to 10 guests with generous elbow room. The top slab is hand-trowelled in multiple thin passes of authentic Italian microcement, giving it an organic cloudy movement that catches the light differently throughout the day. Finished with our commercial hospitality-grade seal, so hot plates, red wine spills, and family dining leave zero marks.</p>
+        
+        <div style="background:rgba(197,169,117,0.06);border-left:3px solid var(--accent);padding:1rem 1.25rem;border-radius:0 6px 6px 0;margin:1.4rem 0;">
+          <h4 style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--text);margin-bottom:0.4rem;">Hospitality-Grade Daily Dining</h4>
+          <p style="font-size:0.88rem;color:#b8b3a8;margin-bottom:0.6rem;line-height:1.5;">
+            <strong>✦ Wine, Curry &amp; Oil Proof:</strong> Unlike porous raw concrete or natural marble that acid-etches with lemon juice or wine, our cross-linked polyurethane finish forms an impenetrable shield.
+          </p>
+          <p style="font-size:0.88rem;color:#b8b3a8;margin-bottom:0;line-height:1.5;">
+            <strong>✦ Welded Steel Base:</strong> Heavy-gauge British steel box-section frame powder-coated in matte industrial black. Solid, wobble-free stability.
+          </p>
+        </div>
+
+        <ul class="specs">
+          <li><span class="spec-k">As shown</span><span class="spec-v">200 × 100 cm · 76 cm high (Comfortably seats 8–10)</span></li>
+          <li><span class="spec-k">Made to</span><span class="spec-v">Custom lengths from 160cm (6-seater) up to 300cm (12-seater)</span></li>
+          <li><span class="spec-k">Top</span><span class="spec-v">Reinforced structural substrate with multi-layer Italian microcement</span></li>
+          <li><span class="spec-k">Base</span><span class="spec-v">Welded heavy-gauge steel box section with protective felt glides</span></li>
+          <li><span class="spec-k">Finish</span><span class="spec-v">Industrial charcoal concrete. Warm grey, bone, and sand beige to order</span></li>
+          <li><span class="spec-k">Sealing</span><span class="spec-v">Commercial hospitality polyurethane seal — heat, stain &amp; scratch resistant</span></li>
+          <li><span class="spec-k">Lead time</span><span class="spec-v">4–5 weeks — handmade to order in North East England</span></li>
+          <li><span class="spec-k">Delivery</span><span class="spec-v">Free 2-person delivery and assembly in your dining room across the UK</span></li>
+        </ul>
+        <div class="buy-row">
+          <div class="price">£1,350<small>As shown · incl. UK delivery &amp; assembly</small></div>
+          <button class="btn-add" onclick="addToCart('industrial-dining-table')">Add to Basket</button>
+          <a class="btn-enq" href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20a%20custom%20size%20Industrial%20Microcement%20Dining%20Table?" target="_blank">Need Custom Size? 💬</a>
+        </div>
+        <div style="display:flex;gap:1rem 1.5rem;margin-top:1.25rem;font-size:0.75rem;color:var(--muted);letter-spacing:0.5px;flex-wrap:wrap">
+          <span>🚚 Free 2-Person Delivery &amp; Assembly</span>
+          <span>🇬🇧 Handcrafted in County Durham</span>
+          <a href="/product/industrial-dining-table" style="color:var(--accent);text-decoration:underline">View Dedicated Product Page →</a>
+        </div>
+      </div>
+    </article>
 
     <!-- ---------- 1. The Strata Dual-Tier Floating Coffee Table ---------- -->
     <article class="feature" id="strata-tiered">
@@ -777,27 +953,46 @@ footer a{color:var(--accent)}
     <!-- ============================================================
          NEW BESPOKE CONCRETE TABLE SHOWCASE
          ============================================================ -->
-    <div style="margin-top:5rem;border-top:1px solid var(--border);padding-top:4rem">
+    <div id="more-tables" style="margin-top:5rem;border-top:1px solid var(--border);padding-top:4rem">
       <div class="section-header" style="margin-bottom:3rem">
         <span class="section-label">New Custom Commissions</span>
         <h2>More Handcrafted Concrete Table Designs</h2>
-        <p>Explore our latest bespoke hand-trowelled microcement concrete coffee tables and dining tables crafted for modern industrial UK homes.</p>
+        <p>Explore our latest bespoke hand-trowelled microcement concrete coffee tables and dining tables crafted for modern industrial UK homes. Tap any design below for complete dimensions and specifications.</p>
       </div>
 
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2.5rem">
-        <!-- New Table Card: The Chiseled Rock-Face Table -->
+        <!-- Card 1: The Chiseled Rock-Face Table -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/.netlify/images?url=/images/chiseled-edge-coffee-table-living-room.jpg&amp;w=600&amp;q=78" alt="The Chiseled Rock-Face Handcrafted Microcement Coffee Table" loading="lazy" decoding="async">
+            <a href="/product/coffee-rock-edge" class="card-img-link" aria-label="View The Chiseled Rock-Face Coffee Table">
+              <img src="/.netlify/images?url=/images/chiseled-edge-coffee-table-living-room.jpg&amp;w=600&amp;q=78" alt="The Chiseled Rock-Face Handcrafted Microcement Coffee Table" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">Live Rock Edge</span>
           </div>
           <div class="card-body">
-            <h3>The Chiseled Rock-Face Coffee Table</h3>
+            <h3><a href="/product/coffee-rock-edge" style="color:inherit;text-decoration:none">The Chiseled Rock-Face Coffee Table</a></h3>
             <p class="card-desc">Bespoke coffee table featuring a dramatic, hand-chiseled raw rock face edge around a silky smooth trowelled stone deck. Available on brushed industrial steel legs or monolithic chiseled stone pedestals.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 120 × 65 cm, 40 cm H (70mm chiseled edge profile)<br>
-              <strong>Finish:</strong> Natural Stone Grey Microcement · Triple Polyurethane Seal
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>120 × 65 cm · 40 cm H (70mm chiseled edge)</span></li>
+                <li><span>Custom Sizes</span><span>Made to any custom length or width to order</span></li>
+                <li><span>Construction</span><span>FSC structural timber core (Zero floor-loading risk)</span></li>
+                <li><span>Weight</span><span>~46 kg (Solid stone heft, two-person carry)</span></li>
+                <li><span>Protection</span><span>100% Stain-proof matte polyurethane nano-seal</span></li>
+                <li><span>Lead Time</span><span>3–4 weeks handcrafted in County Durham</span></li>
+                <li><span>Delivery</span><span>Free 2-person UK delivery &amp; positioning</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/coffee-rock-edge" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£895</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -808,19 +1003,37 @@ footer a{color:var(--accent)}
           </div>
         </div>
 
-        <!-- New Architectural Sculpture Card: The Monumental Concrete Floor Vase -->
+        <!-- Card 2: The Monumental Concrete Floor Vase -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/.netlify/images?url=/images/monumental-concrete-urn-living-room.jpg&amp;w=600&amp;q=78" alt="The Monumental Concrete Floor Vase handcrafted Mediterranean amphora statement urn" loading="lazy" decoding="async">
+            <a href="/product/large-concrete-vase" class="card-img-link" aria-label="View The Monumental Concrete Floor Vase">
+              <img src="/.netlify/images?url=/images/monumental-concrete-urn-living-room.jpg&amp;w=600&amp;q=78" alt="The Monumental Concrete Floor Vase handcrafted Mediterranean amphora statement urn" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">Architectural Sculpture</span>
           </div>
           <div class="card-body">
-            <h3>The Monumental Concrete Floor Vase</h3>
+            <h3><a href="/product/large-concrete-vase" style="color:inherit;text-decoration:none">The Monumental Concrete Floor Vase</a></h3>
             <p class="card-desc">A dramatic 1-metre tall Mediterranean amphora floor urn with a classical rolled collar and sweeping shoulders. Hand-sculpted in County Durham in weathered mineral microcement over an engineered lightweight structural core.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 100 cm H × 55 cm Max Dia (32 cm Rim Dia) · ~34 kg<br>
-              <strong>Finish:</strong> Weathered Mineral Grey · Moisture &amp; Spill Sealed
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>100 cm Height × 55 cm Max Dia (32 cm Rim)</span></li>
+                <li><span>Finish</span><span>Weathered mineral texture hand-trowelled microcement</span></li>
+                <li><span>Weight</span><span>Approx. 34 kg (Heavy sculptural presence)</span></li>
+                <li><span>Protection</span><span>Moisture-sealed for dried florals &amp; botanical branches</span></li>
+                <li><span>Lead Time</span><span>2–3 weeks handcrafted in County Durham</span></li>
+                <li><span>Delivery</span><span>Free UK white-glove courier delivery</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/large-concrete-vase" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£495</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -831,19 +1044,37 @@ footer a{color:var(--accent)}
           </div>
         </div>
 
-        <!-- New Table Card: The Strata Dual-Tier -->
+        <!-- Card 3: The Strata Dual-Tier -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/.netlify/images?url=/images/tiered-floating-concrete-coffee-table-lifestyle.jpg&amp;w=600&amp;q=78" alt="The Strata Dual-Tier Floating Concrete Coffee Table" loading="lazy" decoding="async">
+            <a href="/product/coffee-strata-tiered" class="card-img-link" aria-label="View The Strata Dual-Tier Floating Coffee Table">
+              <img src="/.netlify/images?url=/images/tiered-floating-concrete-coffee-table-lifestyle.jpg&amp;w=600&amp;q=78" alt="The Strata Dual-Tier Floating Concrete Coffee Table" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">New Release</span>
           </div>
           <div class="card-body">
-            <h3>The Strata Dual-Tier Floating Coffee Table</h3>
+            <h3><a href="/product/coffee-strata-tiered" style="color:inherit;text-decoration:none">The Strata Dual-Tier Floating Coffee Table</a></h3>
             <p class="card-desc">Architectural two-tier floating coffee table with an elevated cantilevered tier over an expansive low square deck. Hand-trowelled microcement over an engineered structural timber core.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> Base 100 × 100 cm (20 cm H), Tier 60 × 60 cm (35 cm H)<br>
-              <strong>Finish:</strong> Storm Grey Hand-Burnished Microcement
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>Lower: 100 × 100 cm (20cm H) · Upper: 60 × 60 cm (35cm H)</span></li>
+                <li><span>Custom Sizes</span><span>Made to custom square or rectangular proportions</span></li>
+                <li><span>Weight</span><span>~42 kg (Floor-safe structural core, not 250kg solid stone)</span></li>
+                <li><span>Protection</span><span>100% Stain-proof polyurethane barrier (Wine &amp; coffee proof)</span></li>
+                <li><span>Lead Time</span><span>4–5 weeks handcrafted to order in County Durham</span></li>
+                <li><span>Delivery</span><span>Free 2-person UK delivery &amp; positioning included</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/coffee-strata-tiered" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£695</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -854,19 +1085,37 @@ footer a{color:var(--accent)}
           </div>
         </div>
 
-        <!-- New Table Card: The Floating Block — Warm Sand Beige -->
+        <!-- Card 4: The Floating Block — Warm Sand Beige -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/.netlify/images?url=/images/floating-block-warm-beige.jpg&amp;w=600&amp;q=78" alt="The Floating Block — Warm Sand Beige Coffee Table" loading="lazy" decoding="async">
+            <a href="/product/coffee-block-beige" class="card-img-link" aria-label="View The Floating Block — Warm Sand Beige">
+              <img src="/.netlify/images?url=/images/floating-block-warm-beige.jpg&amp;w=600&amp;q=78" alt="The Floating Block — Warm Sand Beige Coffee Table" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">Penthouse Edition</span>
           </div>
           <div class="card-body">
-            <h3>The Floating Block — Warm Sand Beige</h3>
+            <h3><a href="/product/coffee-block-beige" style="color:inherit;text-decoration:none">The Floating Block — Warm Sand Beige</a></h3>
             <p class="card-desc">Monolithic cantilevered block coffee table hand-trowelled in warm Mediterranean sand beige microcement. Engineered with a hidden shadow plinth to float 1 inch above the floor.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 120 × 80 cm, 38 cm H (Custom sizes available)<br>
-              <strong>Finish:</strong> Warm Sand Beige Hand-Trowelled Microcement
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>120 × 80 cm · 38 cm H (Custom dimensions available)</span></li>
+                <li><span>Finish</span><span>Warm Mediterranean Sand Beige Hand-Trowelled Microcement</span></li>
+                <li><span>Weight</span><span>~44 kg (Floor-safe engineered timber core)</span></li>
+                <li><span>Protection</span><span>Triple-coat matte food-safe polyurethane barrier</span></li>
+                <li><span>Lead Time</span><span>3–4 weeks handcrafted in North East England</span></li>
+                <li><span>Delivery</span><span>Free 2-person UK delivery &amp; room placement</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/coffee-block-beige" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£895</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -877,19 +1126,37 @@ footer a{color:var(--accent)}
           </div>
         </div>
 
-        <!-- New Table Card: The Triptych Cylindrical Trio -->
+        <!-- Card 5: The Triptych Cylindrical Trio -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/.netlify/images?url=/images/cylindrical-coffee-tables-trio.jpg&amp;w=600&amp;q=78" alt="The Triptych Cylindrical Coffee Table Trio" loading="lazy" decoding="async">
+            <a href="/product/coffee-cylinders-trio" class="card-img-link" aria-label="View The Triptych Cylindrical Coffee Table Trio">
+              <img src="/.netlify/images?url=/images/cylindrical-coffee-tables-trio.jpg&amp;w=600&amp;q=78" alt="The Triptych Cylindrical Coffee Table Trio" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">Architectural Trio</span>
           </div>
           <div class="card-body">
-            <h3>The Triptych Cylindrical Coffee Table Trio</h3>
+            <h3><a href="/product/coffee-cylinders-trio" style="color:inherit;text-decoration:none">The Triptych Cylindrical Coffee Table Trio</a></h3>
             <p class="card-desc">A statement 3-piece graduated cylinder coffee table grouping in Cream Stone, Smoky Grey, and Warm Taupe. Seamless curved geometry with zero sharp corners.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 105cm, 85cm &amp; 60cm Diameters (30–42cm Heights)<br>
-              <strong>Finish:</strong> Tonal Natural Mineral Microcement Gradient
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>3 Cylinders: 105cm (42cm H), 85cm (36cm H), 60cm (30cm H)</span></li>
+                <li><span>Finish</span><span>Tonal Mineral Gradient (Cream Stone, Smoky Grey, Warm Taupe)</span></li>
+                <li><span>Weight</span><span>~28kg, ~22kg, ~15kg (Easy to move &amp; reconfigure)</span></li>
+                <li><span>Protection</span><span>100% Stain &amp; Spill proof matte polyurethane seal</span></li>
+                <li><span>Lead Time</span><span>4–5 weeks handcrafted to order</span></li>
+                <li><span>Delivery</span><span>Free 2-person delivery &amp; positioning in your room</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/coffee-cylinders-trio" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£1,650</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -900,42 +1167,78 @@ footer a{color:var(--accent)}
           </div>
         </div>
 
-        <!-- New Table Card 1 -->
+        <!-- Card 6: The Architectural Monolith Coffee Table -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/images/concrete-table-industrial-living-room.jpg" alt="Architectural Monolith Concrete Coffee Table by Concreet" loading="lazy" decoding="async">
+            <a href="/product/architectural-monolith" class="card-img-link" aria-label="View The Architectural Monolith Coffee Table">
+              <img src="/images/concrete-table-industrial-living-room.jpg" alt="Architectural Monolith Concrete Coffee Table by Concreet" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">New Design</span>
           </div>
           <div class="card-body">
-            <h3>The Architectural Monolith Coffee Table</h3>
+            <h3><a href="/product/architectural-monolith" style="color:inherit;text-decoration:none">The Architectural Monolith Coffee Table</a></h3>
             <p class="card-desc">A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 130 × 90 cm, 36 cm high (Custom sizes available)<br>
-              <strong>Finish:</strong> Warm Natural Grey Microcement
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>130 × 90 cm · 36 cm H (Custom dimensions available)</span></li>
+                <li><span>Finish</span><span>Warm Natural Grey Microcement with curved radius corners</span></li>
+                <li><span>Weight</span><span>~48 kg (Rigid structural timber core, zero floor strain)</span></li>
+                <li><span>Protection</span><span>Commercial-grade satin polyurethane nano-seal</span></li>
+                <li><span>Lead Time</span><span>3–4 weeks handcrafted in County Durham</span></li>
+                <li><span>Delivery</span><span>Free 2-person room-of-choice UK delivery</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/architectural-monolith" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£945</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
-                <button class="btn-card" onclick="addToCart('monolith-block-coffee')">Add to Basket</button>
+                <button class="btn-card" onclick="addToCart('architectural-monolith')">Add to Basket</button>
                 <a href="https://wa.me/447494867646?text=Hi%20Ian,%20can%20I%20get%20a%20quote%20for%20custom%20dimensions%20on%20The%20Architectural%20Monolith?" target="_blank" class="btn-ask-custom" style="padding:0.45rem 0.65rem;font-size:0.72rem">💬 Custom Size?</a>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- New Table Card 2 -->
+        <!-- Card 7: Industrial Microcement Dining Table -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/images/concrete-dining-table-industrial-kitchen.jpg" alt="Industrial Microcement Concrete Dining Table with Steel Base" loading="lazy" decoding="async">
+            <a href="/product/industrial-dining-table" class="card-img-link" aria-label="View Industrial Microcement Dining Table">
+              <img src="/images/concrete-dining-table-industrial-kitchen.jpg" alt="Industrial Microcement Concrete Dining Table with Steel Base" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">Popular Commission</span>
           </div>
           <div class="card-body">
-            <h3>Industrial Microcement Dining Table</h3>
+            <h3><a href="/product/industrial-dining-table" style="color:inherit;text-decoration:none">Industrial Microcement Dining Table</a></h3>
             <p class="card-desc">Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 200 × 100 cm, 76 cm high (Seats 8-10)<br>
-              <strong>Finish:</strong> Industrial Charcoal Concrete with Polyurethane Seal
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>200 × 100 cm · 76 cm H (Seats 8–10, sizes up to 300cm)</span></li>
+                <li><span>Finish &amp; Base</span><span>Charcoal Microcement on welded industrial steel box legs</span></li>
+                <li><span>Weight</span><span>~95 kg total (Distributed load, solid wobble-free stability)</span></li>
+                <li><span>Protection</span><span>Commercial hospitality seal — hot plates, curry &amp; wine proof</span></li>
+                <li><span>Lead Time</span><span>4–5 weeks handcrafted to order in County Durham</span></li>
+                <li><span>Delivery</span><span>Free 2-person delivery and assembly in your dining room</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/industrial-dining-table" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£1,350</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -946,19 +1249,37 @@ footer a{color:var(--accent)}
           </div>
         </div>
 
-        <!-- New Table Card 3 -->
+        <!-- Card 8: Minimalist Scandinavian Concrete Drum -->
         <div class="card">
           <div class="card-img-wrap" style="aspect-ratio:4/3">
-            <img src="/images/concrete-round-coffee-table-minimalist.jpg" alt="Minimalist Scandinavian Round Drum Concrete Coffee Table" loading="lazy" decoding="async">
+            <a href="/product/minimalist-scandi-drum" class="card-img-link" aria-label="View Minimalist Scandinavian Concrete Drum">
+              <img src="/images/concrete-round-coffee-table-minimalist.jpg" alt="Minimalist Scandinavian Round Drum Concrete Coffee Table" loading="lazy" decoding="async">
+            </a>
             <span class="badge badge-new">Bespoke Finish</span>
           </div>
           <div class="card-body">
-            <h3>Minimalist Scandinavian Concrete Drum</h3>
+            <h3><a href="/product/minimalist-scandi-drum" style="color:inherit;text-decoration:none">Minimalist Scandinavian Concrete Drum</a></h3>
             <p class="card-desc">A seamless circular drum coffee table finished in smooth, low-texture concrete with soft chalky undertones for airy, modern rooms.</p>
-            <div class="card-spec">
-              <strong>Dimensions:</strong> 85 cm Diameter, 38 cm high<br>
-              <strong>Finish:</strong> Light Chalk Grey Sealed Concrete
+            
+            <button type="button" class="btn-more-info" onclick="toggleCardDetails(this)" aria-expanded="false">
+              <span>Tap for Dimensions &amp; Specifications</span>
+              <span class="arrow">▾</span>
+            </button>
+
+            <div class="card-expanded-details">
+              <ul class="expanded-specs">
+                <li><span>Dimensions</span><span>85 cm Diameter · 38 cm Height</span></li>
+                <li><span>Finish</span><span>Light Chalk Grey Sealed Concrete with continuous radius</span></li>
+                <li><span>Weight</span><span>~48 kg (FSC structural timber core, easy to reposition)</span></li>
+                <li><span>Protection</span><span>Food-safe satin polyurethane shield against wine &amp; liquids</span></li>
+                <li><span>Lead Time</span><span>3–4 weeks handcrafted in County Durham</span></li>
+                <li><span>Delivery</span><span>Free 2-person UK delivery &amp; positioning included</span></li>
+              </ul>
+              <div class="expanded-actions">
+                <a href="/product/minimalist-scandi-drum" class="btn-view-product">View Full Product Page &amp; Details →</a>
+              </div>
             </div>
+
             <div class="card-footer" style="flex-wrap:wrap;gap:0.5rem">
               <span class="card-price">£795</span>
               <div style="display:flex;gap:0.4rem;align-items:center">
@@ -1491,6 +1812,23 @@ footer a{color:var(--accent)}
 </script>
 
 <script>
+function toggleCardDetails(btn) {
+  var card = btn.closest('.card');
+  var isOpen = card.classList.contains('is-expanded');
+  var span = btn.querySelector('span:first-child');
+  var arrow = btn.querySelector('.arrow');
+  if (isOpen) {
+    card.classList.remove('is-expanded');
+    btn.setAttribute('aria-expanded', 'false');
+    if (span) span.textContent = 'Tap for Dimensions & Specifications';
+    if (arrow) arrow.textContent = '▾';
+  } else {
+    card.classList.add('is-expanded');
+    btn.setAttribute('aria-expanded', 'true');
+    if (span) span.textContent = 'Hide Dimensions & Specifications';
+    if (arrow) arrow.textContent = '▴';
+  }
+}
 function toggleMenu(){
   var m=document.getElementById('mobile-menu'),h=document.getElementById('hamburger');
   var open=m.classList.toggle('open');

@@ -23,9 +23,7 @@
   "@type": "Product",
   "name": "The Round Drum Coffee Table",
   "image": [
-    "https://concreet.co.uk/images/round-concrete-drum-coffee-table-living-room.jpg",
-    "https://concreet.co.uk/images/round-concrete-coffee-table-colourful-rug.webp",
-    "https://concreet.co.uk/images/concrete-round-coffee-table-minimalist.jpg"
+    "https://concreet.co.uk/images/round-concrete-drum-coffee-table-living-room.jpg"
   ],
   "description": "Seamless cylindrical concrete coffee table with zero sharp edges—ideal for high-traffic rooms and family homes. Smooth hand-waxed finish.",
   "sku": "coffee-drum-round",
@@ -111,6 +109,13 @@
   .nav-links{display:flex;gap:2rem;list-style:none}
   .nav-links a{font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);transition:color 0.2s}
   .nav-links a:hover{color:var(--text)}
+  .nav-dropdown{position:relative}
+  .nav-dropdown > a{display:inline-flex;align-items:center;gap:0.3rem}
+  .nav-dropdown .dropdown-menu{display:none;position:absolute;top:100%;left:0;background:#181818;border:1px solid rgba(197,169,117,0.35);border-radius:6px;min-width:310px;box-shadow:0 12px 36px rgba(0,0,0,0.65);list-style:none;padding:0.6rem 0;z-index:100;backdrop-filter:blur(8px)}
+  .nav-dropdown:hover .dropdown-menu,.nav-dropdown:focus-within .dropdown-menu{display:block}
+  .dropdown-menu li a{display:block;padding:0.65rem 1.25rem;font-size:0.82rem;color:#d8d3c9;text-decoration:none;transition:background 0.2s,color 0.2s;white-space:nowrap}
+  .dropdown-menu li a:hover{background:rgba(197,169,117,0.12);color:var(--accent)}
+  .dropdown-divider{height:1px;background:var(--border);margin:0.4rem 0}
   .cart-btn{display:flex;align-items:center;gap:0.5rem;font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;color:var(--accent);cursor:pointer;background:none;border:none;font-family:'Inter',sans-serif}
 
   .p-container{max-width:1150px;margin:2.5rem auto 5rem;padding:0 5%}
@@ -223,7 +228,19 @@
   <a class="logo" href="/" aria-label="Concreet — home">CONCREET</a>
   <ul class="nav-links">
     <li><a href="/">Home</a></li>
-    <li><a href="/furniture">Furniture</a></li>
+    <li class="nav-dropdown">
+      <a href="/furniture">Furniture <span style="font-size:0.65em;margin-left:2px">▼</span></a>
+      <ul class="dropdown-menu">
+        <li><a href="/furniture#architectural-monolith">✦ Architectural Monolith Coffee Table</a></li>
+        <li><a href="/furniture#industrial-dining-table">✦ Industrial Microcement Dining Table</a></li>
+        <li><a href="/furniture#strata-tiered">✦ The Strata Dual-Tier Floating Table</a></li>
+        <li><a href="/furniture#round-drum">✦ The Round Drum Coffee Table</a></li>
+        <li><a href="/furniture#chiseled-rock-edge">✦ The Chiseled Rock-Face Table</a></li>
+        <li><a href="/furniture#shelves">✦ Floating Shelves (New)</a></li>
+        <li class="dropdown-divider"></li>
+        <li><a href="/furniture#more-tables">Explore More Custom Table Designs →</a></li>
+      </ul>
+    </li>
     <li><a href="/shop">Shop</a></li>
     <li><a href="/shop#shelves" style="color:var(--accent);font-weight:600">Shelves (New)</a></li>
     <li><a href="/about">About</a></li>
@@ -243,18 +260,6 @@
       <div class="main-image-wrap">
         <img id="p-img" src="/.netlify/images?url=/images%2Fround-concrete-drum-coffee-table-living-room.jpg&w=800&h=800&fit=cover" alt="The Round Drum Coffee Table — Handcrafted in County Durham, UK" width="600" height="600" loading="eager" decoding="async">
         <span id="p-badge" class="product-badge">No Corners</span>
-      </div>
-      <!-- Interactive Thumbnails -->
-      <div class="gallery-thumbs" style="display:flex;gap:0.75rem;margin-top:1rem;">
-        <button type="button" class="thumb-btn" onclick="switchGallery('/.netlify/images?url=/images%2Fround-concrete-drum-coffee-table-living-room.jpg&w=800&h=800&fit=cover', this)" style="border:2px solid var(--accent);border-radius:6px;overflow:hidden;background:none;padding:0;cursor:pointer;width:76px;height:76px;flex-shrink:0;">
-          <img src="/.netlify/images?url=/images%2Fround-concrete-drum-coffee-table-living-room.jpg&w=150&h=150&fit=cover" alt="Living Room Styling" style="width:100%;height:100%;object-fit:cover;display:block;">
-        </button>
-        <button type="button" class="thumb-btn" onclick="switchGallery('/.netlify/images?url=/images%2Fround-concrete-coffee-table-colourful-rug.webp&w=800&h=800&fit=cover', this)" style="border:1px solid var(--border);border-radius:6px;overflow:hidden;background:none;padding:0;cursor:pointer;width:76px;height:76px;flex-shrink:0;opacity:0.75;transition:all 0.2s;">
-          <img src="/.netlify/images?url=/images%2Fround-concrete-coffee-table-colourful-rug.webp&w=150&h=150&fit=cover" alt="Northumberland Customer Home" style="width:100%;height:100%;object-fit:cover;display:block;">
-        </button>
-        <button type="button" class="thumb-btn" onclick="switchGallery('/.netlify/images?url=/images%2Fconcrete-round-coffee-table-minimalist.jpg&w=800&h=800&fit=cover', this)" style="border:1px solid var(--border);border-radius:6px;overflow:hidden;background:none;padding:0;cursor:pointer;width:76px;height:76px;flex-shrink:0;opacity:0.75;transition:all 0.2s;">
-          <img src="/.netlify/images?url=/images%2Fconcrete-round-coffee-table-minimalist.jpg&w=150&h=150&fit=cover" alt="Minimalist Space" style="width:100%;height:100%;object-fit:cover;display:block;">
-        </button>
       </div>
     </div>
 
@@ -343,19 +348,6 @@
 <script>
   const currentProduct = {"id":"coffee-drum-round","name":"The Round Drum Coffee Table","price":895,"image":"images/round-concrete-drum-coffee-table-living-room.jpg","size":"90cm Dia × 35cm H | ~55kg","description":"Seamless cylindrical concrete coffee table with zero sharp edges—ideal for high-traffic rooms and family homes. Smooth hand-waxed finish."};
   let currentQty = 1;
-
-  function switchGallery(src, btn) {
-    const mainImg = document.getElementById('p-img');
-    if (mainImg) mainImg.src = src;
-    document.querySelectorAll('.thumb-btn').forEach(b => {
-      b.style.borderColor = 'var(--border)';
-      b.style.opacity = '0.75';
-    });
-    if (btn) {
-      btn.style.borderColor = 'var(--accent)';
-      btn.style.opacity = '1';
-    }
-  }
 
   function updateQty(delta) {
     currentQty = Math.max(1, Math.min(99, currentQty + delta));
