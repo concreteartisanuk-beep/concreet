@@ -1020,6 +1020,29 @@
       </g:shipping>
     </item>
     <item>
+      <g:id>large-concrete-vase</g:id>
+      <g:title>The Monumental Concrete Floor Vase | Concreet UK</g:title>
+      <g:description>An arresting architectural 1-metre tall Mediterranean amphora floor vase sculpted by hand in County Durham in weathered mineral microcement over an engineered composite structural core (~34kg). Moisture and spill sealed.</g:description>
+      <g:link>https://concreet.co.uk/product/large-concrete-vase</g:link>
+      <g:image_link>https://concreet.co.uk/images/monumental-concrete-urn-living-room.jpg</g:image_link>
+      <g:price>495.00 GBP</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Concreet</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:google_product_category>Home &amp; Garden &gt; Decor &gt; Vases</g:google_product_category>
+      <g:product_type>Home Decor &gt; Architectural Vases &gt; Concrete Floor Vases</g:product_type>
+      <g:promotion_id>CYBER_WEEKEND_2026</g:promotion_id>
+      <g:custom_label_0>Holiday Gift Set 2026</g:custom_label_0>
+      <g:custom_label_1>Guaranteed Christmas Delivery</g:custom_label_1>
+      <g:custom_label_2>Handmade in County Durham</g:custom_label_2>
+      <g:shipping>
+        <g:country>GB</g:country>
+        <g:service>Tracked UK Courier</g:service>
+        <g:price>0.00 GBP</g:price>
+      </g:shipping>
+    </item>
+    <item>
       <g:id>coffee-rect</g:id>
       <g:title>The Low Slab Coffee Table | Concreet UK</g:title>
       <g:description>Low-profile concrete coffee table that maintains sightlines across smaller rooms. Placed on a discreet recessed plinth.</g:description>

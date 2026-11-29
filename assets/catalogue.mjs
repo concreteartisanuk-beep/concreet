@@ -468,6 +468,16 @@ export const CATALOGUE = {
     size: '120cm L × 65cm W × 40cm H (70mm chiseled edge profile) | ~46kg',
     description: 'An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in County Durham around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals.',
   },
+  'large-concrete-vase': {
+    name: 'The Monumental Concrete Floor Vase',
+    price: 495.00,
+    category: 'furniture',
+    badge: 'Architectural Sculpture',
+    badgeType: 'new',
+    image: 'images/monumental-concrete-urn-living-room.jpg',
+    size: '100cm H × 55cm Max Dia (32cm Rim Dia) | ~34kg',
+    description: 'An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels. Sculpted by hand in County Durham around an engineered composite structural core and finished in multi-pass weathered mineral microcement. Standing a full 1 metre tall with a dramatic 55cm shoulder silhouette and classical rolled lip, it commands attention in entrance halls, living room corners, and open-plan spaces. Sealed against moisture, making it suitable for tall dried botanicals, faux olive stems, or as a standalone architectural sculpture.',
+  },
   // ---- Microcement Floating Shelves (Smooth Minimal & Rough Chiseled) ----
   'shelf-smooth-40': {
     name: 'Microcement Floating Shelf — Smooth Minimal (40cm)',

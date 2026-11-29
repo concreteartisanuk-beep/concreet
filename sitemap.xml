@@ -600,6 +600,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://concreet.co.uk/product/large-concrete-vase</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://concreet.co.uk/images/monumental-concrete-urn-living-room.jpg</image:loc>
+      <image:title>The Monumental Concrete Floor Vase | Concreet UK</image:title>
+      <image:caption>An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://concreet.co.uk/product/coffee-rect</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
