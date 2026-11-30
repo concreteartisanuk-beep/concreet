@@ -10,6 +10,19 @@
 export const CURRENCY = 'gbp'
 
 export const CATALOGUE = {
+  // ---- Material Finish Samples ----
+  'sample-box': {
+    name: 'Microcement & Concrete Finish Sample Box (4 Finishes)',
+    price: 15.00,
+    category: 'samples',
+    badge: '100% Refundable',
+    badgeType: 'new',
+    image: 'images/concrete-coffee-table-candle-styling.webp',
+    size: '4× Hand-Trowelled Tiles (10×10cm) + Chiseled Edge Sample',
+    description: 'Experience the tactile luxury of our hand-trowelled Italian microcement in your own home lighting before commissioning furniture or worktops. Includes 4 tactile tiles: Warm Mineral Grey, Soft Bone White, Desert Sand Beige, and Deep Storm Charcoal, plus an authentic hand-chiseled rock edge sample. 100% credited back against any future furniture commission or surface installation.',
+    includes: '4× Microcement finish tiles + 1× Chiseled rock edge sample + £15 commission credit voucher + finish care guide',
+  },
+
   // ---- Candles & Home Fragrance ----
   'candle': {
     name: 'The Concrete Candle',

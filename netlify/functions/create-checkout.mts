@@ -1,16 +1,13 @@
 // ============================================================
 //  CONCREET — CREATE STRIPE CHECKOUT SESSION
 // ============================================================
-//  The browser sends ONLY product ids and quantities:
+//  The browser sends ONLY product ids and quantities, plus an
+//  optional isDeposit flag for bespoke furniture orders:
 //
-//      { "items": [ { "id": "candle", "quantity": 2 } ] }
+//      { "items": [ { "id": "candle", "quantity": 2 } ], "isDeposit": true }
 //
 //  Every price, name, description and image is looked up here
-//  from assets/catalogue.mjs — the same file the shop front-end
-//  imports. A tampered basket cannot change what is charged;
-//  the worst it can do is 400.
-//
-//  Requires the Stripe secret key as an environment variable.
+//  from assets/catalogue.mjs.
 // ============================================================
 
 import type { Config, Context } from '@netlify/functions'
@@ -19,9 +16,6 @@ import { CATALOGUE, CURRENCY, FREE_DELIVERY_OVER, DELIVERY_FLAT_RATE } from '../
 const STRIPE_API = 'https://api.stripe.com/v1/checkout/sessions'
 const MAX_QTY = 20
 
-// The site's environment variable is currently named STRIP_SECRET_KEY
-// (a typo). Both spellings are accepted so the site keeps working
-// today and continues to work once the variable is renamed.
 function stripeKey(): string | undefined {
   return Netlify.env.get('STRIPE_SECRET_KEY') || Netlify.env.get('STRIP_SECRET_KEY')
 }
@@ -74,6 +68,16 @@ export default async (req: Request, context: Context) => {
     return json({ error: 'Your basket is empty' }, 400)
   }
 
+  // Calculate full order total in pence
+  let fullSubtotal = 0
+  for (const [id, qty] of wanted) {
+    fullSubtotal += pence(CATALOGUE[id].price) * qty
+  }
+
+  // 50% deposit is valid if requested AND total order is >= £300 (furniture or major orders)
+  const isDepositRequested = Boolean(payload?.isDeposit)
+  const isDeposit = isDepositRequested && fullSubtotal >= pence(300)
+
   const origin = (() => {
     try {
       return new URL(req.url).origin
@@ -92,23 +96,28 @@ export default async (req: Request, context: Context) => {
   form.set('allow_promotion_codes', 'true')
   form.set('payment_intent_data[statement_descriptor_suffix]', 'CONCREET')
 
-  let subtotal = 0
+  let chargedSubtotal = 0
   let index = 0
   const summary: string[] = []
 
   for (const [id, qty] of wanted) {
     const product = CATALOGUE[id]
-    const unit = pence(product.price)
-    subtotal += unit * qty
+    const rawUnit = pence(product.price)
+    const unit = isDeposit ? Math.round(rawUnit / 2) : rawUnit
+    chargedSubtotal += unit * qty
     summary.push(`${id}x${qty}`)
 
     const p = `line_items[${index}]`
     form.set(`${p}[quantity]`, String(qty))
     form.set(`${p}[price_data][currency]`, CURRENCY)
     form.set(`${p}[price_data][unit_amount]`, String(unit))
-    form.set(`${p}[price_data][product_data][name]`, product.name)
+    
+    const namePrefix = isDeposit ? '50% Production Deposit: ' : ''
+    form.set(`${p}[price_data][product_data][name]`, `${namePrefix}${product.name}`)
+    
+    const depositNote = isDeposit ? ' [50% Production Deposit. Remaining 50% balance payable upon photo/video inspection prior to delivery.]' : ''
     if (product.description) {
-      form.set(`${p}[price_data][product_data][description]`, product.description)
+      form.set(`${p}[price_data][product_data][description]`, product.description + depositNote)
     }
     if (product.image) {
       const path = product.image.startsWith('/') ? product.image : `/${product.image}`
@@ -118,7 +127,7 @@ export default async (req: Request, context: Context) => {
   }
 
   // Free UK delivery above the advertised threshold, flat rate below it.
-  const deliveryFree = subtotal >= pence(FREE_DELIVERY_OVER)
+  const deliveryFree = fullSubtotal >= pence(FREE_DELIVERY_OVER)
   const deliveryCost = deliveryFree ? 0 : pence(DELIVERY_FLAT_RATE)
   form.set('shipping_options[0][shipping_rate_data][type]', 'fixed_amount')
   form.set('shipping_options[0][shipping_rate_data][fixed_amount][amount]', String(deliveryCost))
@@ -132,9 +141,13 @@ export default async (req: Request, context: Context) => {
   form.set('shipping_options[0][shipping_rate_data][delivery_estimate][maximum][unit]', 'business_day')
   form.set('shipping_options[0][shipping_rate_data][delivery_estimate][maximum][value]', '5')
 
-  // Compact basket summary so fulfilment can read the order from
-  // the Stripe dashboard without expanding line items.
+  // Metadata for order tracking
   form.set('metadata[basket]', summary.join(','))
+  if (isDeposit) {
+    form.set('metadata[payment_type]', '50_percent_deposit')
+    form.set('metadata[full_order_total]', (fullSubtotal / 100).toFixed(2))
+    form.set('metadata[balance_due_prior_to_dispatch]', ((fullSubtotal - chargedSubtotal) / 100).toFixed(2))
+  }
 
   let res: Response
   try {
@@ -155,8 +168,6 @@ export default async (req: Request, context: Context) => {
   const data: any = await res.json().catch(() => null)
 
   if (!res.ok || !data?.url) {
-    // Log Stripe's message for debugging, but never return it to the
-    // browser — it can echo account detail.
     console.error('create-checkout: Stripe rejected the session', res.status, data?.error?.message)
     return json({ error: 'We could not start checkout. Please try again.' }, 502)
   }

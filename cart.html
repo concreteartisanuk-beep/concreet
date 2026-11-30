@@ -272,10 +272,11 @@ window.proceedToCheckout = async function() {
   }
 
   try {
+    const isDeposit = window.isCartPageDepositMode && subtotal >= 300;
     const res = await fetch('/.netlify/functions/create-checkout', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ items }),
+      body: JSON.stringify({ items, isDeposit }),
     })
     const data = await res.json().catch(() => ({}))
 
