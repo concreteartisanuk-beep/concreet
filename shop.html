@@ -369,7 +369,7 @@ footer a{color:var(--accent)}
 </div>
 
 <div class="announcement-bar">
-  <span>🔥 <strong>CYBER WEEKEND &amp; CHRISTMAS STUDIO SALE:</strong> 10% OFF CODE <strong style="color:var(--accent);">CONCREET10</strong> · FREE £49 VOLCANIC DIFFUSER OVER £120 · GUARANTEED UK CHRISTMAS DELIVERY ✦</span>
+  <span>Handmade in County Durham · <strong>Free UK delivery</strong> on all furniture · Made to order in 4–6 weeks · <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Read our reviews</a></span>
 </div>
 
 <nav>
@@ -531,7 +531,7 @@ footer a{color:var(--accent)}
     <div class="card" data-category="homeware">
       <div class="card-img-wrap">
         <img src="/.netlify/images?url=/images/concrete-candle-natural.webp&w=760&h=760&fit=cover" alt="Artisan Microcement & Concrete Sample Box" loading="lazy" width="380" height="380" decoding="async">
-        <span class="badge badge-new" style="background:#c5a975;color:#0d0d0d;font-weight:700">100% Refundable</span>
+        <span class="badge badge-new" style="background:#c5a975;color:#0d0d0d;font-weight:700">£19 credited to your order</span>
       </div>
       <div class="card-body">
         <h3>Artisan Microcement &amp; Concrete Sample Box</h3>
@@ -697,29 +697,17 @@ footer a{color:var(--accent)}
 
 <section class="social-proof" id="reviews">
   <span class="section-label">Customer Reviews</span>
-  <h2 style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:400;color:#fff;margin-top:0.5rem">What our customers say</h2>
-  <div class="reviews-grid">
-    <div class="review">
-      <div class="stars">★★★★★</div>
-      <blockquote>"The candle is absolutely stunning. The concrete pot is so heavy and premium feeling — I've used it as a plant pot since it burned down. Total quality."</blockquote>
-      <div class="reviewer">— Sarah M., Leeds · Verified Purchase</div>
-    </div>
-    <div class="review">
-      <div class="stars">★★★★★</div>
-      <blockquote>"Bought the gift set for my mum's birthday and she cried. Proper beautiful products. The soap smells incredible. Will be ordering again for Christmas."</blockquote>
-      <div class="reviewer">— James T., Newcastle · Verified Purchase</div>
-    </div>
-    <div class="review">
-      <div class="stars">★★★★★</div>
-      <blockquote>"I was sceptical about concrete homeware but these are next level. The diffuser has been going for 2 months and still smells amazing. Brilliant."</blockquote>
-      <div class="reviewer">— Claire B., Durham · Verified Purchase</div>
-    </div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:400;color:#fff;margin-top:0.5rem">Read what our customers say, in their own words</h2>
+  <p style="color:var(--muted);max-width:620px;margin:0.75rem auto 1.75rem">We don't copy reviews onto our own site. Read them, unedited, on the independent platforms where our customers left them.</p>
+  <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+    <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" class="btn-add" style="display:inline-block;padding:0.9rem 1.6rem">Our reviews on Trustpilot →</a>
+    <a href="https://www.etsy.com/shop/concreetuk#reviews" target="_blank" rel="noopener" class="btn-add" style="display:inline-block;padding:0.9rem 1.6rem;background:transparent;color:var(--accent);border:1px solid var(--accent)">Our reviews on Etsy →</a>
   </div>
 </section>
 
 <footer>
   <p style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--accent);margin-bottom:0.5rem">CONCREET</p>
-  <p style="margin-bottom:0.5rem">The gentler side of concrete · Handmade in the North East of England</p>
+  <p style="margin-bottom:0.5rem">Handmade concrete furniture · Handmade in the North East of England</p>
   <ul class="footer-links">
     <li><a href="/furniture">Furniture</a></li>
     <li><a href="/shop">Shop</a></li>
@@ -738,28 +726,8 @@ footer a{color:var(--accent)}
       100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 169, 117, 0); }
     }
   </style>
-  <div class="visitor-counter-wrap" style="margin-top: 1rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-size: 0.75rem; color: var(--muted); letter-spacing: 1px;">
-    <span class="visitor-dot" style="display: inline-block; width: 6px; height: 6px; background-color: var(--accent); border-radius: 50%; animation: pulse 2s infinite;"></span>
-    <span id="visit-count">...</span> visits
-  </div>
 </footer>
-<script>
-  (function() {
-    const key = 'concreet_co_uk_total_visits_2026';
-    const isNew = !sessionStorage.getItem('concreet_session');
-    const action = isNew ? 'hit' : 'get';
-    fetch('https://countapi.mileshilliard.com/api/v1/' + action + '/' + key)
-      .then(r => r.json())
-      .then(d => {
-        if (d && typeof d.value === 'number') {
-          const el = document.getElementById('visit-count');
-          if (el) el.textContent = d.value.toLocaleString();
-          if (isNew) sessionStorage.setItem('concreet_session', 'true');
-        }
-      })
-      .catch(e => console.warn('Visitor counter error:', e));
-  })();
-</script>
+
 
 <style>
 .filter-bar{display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}

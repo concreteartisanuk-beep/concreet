@@ -33,6 +33,74 @@ Object.entries(CATALOGUE).forEach(([id, p]) => {
   }
 });
 
+
+function furnitureSections(name, price, size) {
+  const wa = (t) => 'https://wa.me/447494867646?text=' + encodeURIComponent(t);
+  const box = 'background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2rem;margin-top:2rem';
+  const h2 = "font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:400;color:#fff;margin-bottom:0.75rem";
+  const p = 'color:#c9c4b9;font-size:0.95rem;line-height:1.7;margin-bottom:0.75rem';
+  return `
+  <section style="${box};border-color:rgba(197,169,117,0.45)">
+    <h2 style="${h2}">Every table is unique, and you see yours before it's delivered</h2>
+    <p style="${p}">Your table will have the same colour and finish as the one shown. The soft tonal movement in the surface is made by hand, so no two are identical, and that is the point. <strong>We send you photographs of your finished table before it leaves the workshop.</strong></p>
+    <p style="${p}">Want to see and touch the finish first? <a href="/product/sample-box" style="color:var(--accent);text-decoration:underline">Order the £19 sample box</a>, which is credited back against your table.</p>
+  </section>
+
+  <section style="${box}">
+    <h2 style="${h2}">Three ways to move forward</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem">
+      <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Ready to order</strong><p style="${p};font-size:0.85rem">Order at the size shown. Pay in full or a 50% deposit at checkout, with the balance due when you've approved photos of your finished table.</p><button class="btn-buy-now" onclick="triggerAddBasket()" style="padding:0.8rem">Order — £${price}</button></div>
+      <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Need advice first?</strong><p style="${p};font-size:0.85rem">Ask the maker anything before spending a penny. Ian usually replies the same evening.</p><a class="btn-add-basket" href="${wa('Hi Ian, I have a question about the ' + name + ' before I order.')}" target="_blank" rel="noopener" style="padding:0.8rem;text-decoration:none">Ask a question</a></div>
+      <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Design my table</strong><p style="${p};font-size:0.85rem">A different size, height or colour. Free quote, no obligation.</p><a class="btn-add-basket" href="/contact?subject=${encodeURIComponent('Custom ' + name)}" style="padding:0.8rem;text-decoration:none">Get a free quote</a></div>
+    </div>
+  </section>
+
+  <section style="${box}">
+    <h2 style="${h2}">Will it fit my room?</h2>
+    <p style="${p}"><strong>As shown:</strong> ${size}</p>
+    <ul style="${p};padding-left:1.2rem">
+      <li>Leave 40–50 cm between the table and your sofa, close enough to reach a mug and far enough to walk past.</li>
+      <li>A coffee table that is about two-thirds the length of your sofa usually looks right.</li>
+      <li>Not sure? Mark the size out on the floor with masking tape and live with it for a day.</li>
+    </ul>
+    <a class="btn-ask-custom" href="${wa('Hi Ian, here is a photo of my room. Which size of ' + name + ' would you recommend?')}" target="_blank" rel="noopener" style="display:inline-block;margin-top:0.5rem;color:var(--accent);border:1px solid rgba(197,169,117,0.5);padding:0.8rem 1.2rem;border-radius:4px;text-decoration:none">Send us a photo of your room and we'll recommend the ideal size, free →</a>
+  </section>
+
+  <section style="${box}">
+    <h2 style="${h2}">What happens after you order</h2>
+    <ol style="${p};padding-left:1.2rem">
+      <li><strong>We confirm the details:</strong> size, finish, delivery date and access to your room.</li>
+      <li><strong>Made by hand in County Durham:</strong> formed, hand-trowelled in several passes and sealed.</li>
+      <li><strong>You approve it:</strong> we send photos of your finished table before it leaves the workshop.</li>
+      <li><strong>Delivered free, anywhere in the UK:</strong> wrapped, protected and brought into your home.</li>
+    </ol>
+    <p style="${p}">Typical total time: <strong>4–6 weeks</strong> from order to delivery.</p>
+  </section>
+
+  <section style="${box}">
+    <h2 style="${h2}">Delivery, care and peace of mind</h2>
+    <ul style="${p};padding-left:1.2rem">
+      <li><strong>Free UK delivery</strong> on every table. We confirm the date and any stair or doorway access with you before dispatch.</li>
+      <li><strong>Lighter than solid concrete:</strong> microcement over a rigid core gives a real stone finish without a solid-concrete weight, so it's easy to move into place and safe on normal floors.</li>
+      <li><strong>Sealed and wipe-clean:</strong> spills like wine and coffee wipe off with a damp cloth. Use coasters for hot pans, as you would on any natural stone.</li>
+      <li><strong>If something's wrong,</strong> for example damage in transit or a table that isn't what we agreed, tell us and we'll put it right. Your statutory rights are not affected.</li>
+      <li><strong>Made to order:</strong> because each table is made to your order, the 14-day cancellation right doesn't apply once production starts. <a href="/delivery-returns" style="color:var(--accent);text-decoration:underline">Full delivery and returns terms</a>.</li>
+    </ul>
+  </section>
+
+  <section style="${box}">
+    <h2 style="${h2}">Made by hand. Delivered by the maker.</h2>
+    <p style="${p}">Concreet isn't a factory. Every table is built, finished and checked by hand by Ian Henry in our North East workshop. When you order, you know who made it, who you're talking to, and who cares about getting it right.</p>
+    <p style="${p}"><a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Read our Trustpilot reviews</a> · <a href="https://www.etsy.com/shop/concreetuk#reviews" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Read our Etsy reviews</a></p>
+  </section>
+
+  <section style="${box};text-align:center">
+    <h2 style="${h2}">Ready when you are</h2>
+    <button class="btn-buy-now" onclick="triggerAddBasket()" style="max-width:420px;margin:0 auto 0.6rem">Order Your Handmade Table — £${price}</button>
+    <p style="font-size:0.8rem;color:var(--muted)">Made to order · 4–6 weeks · Free UK delivery · Secure checkout</p>
+  </section>`;
+}
+
 function escapeHtml(str) {
   if (!str) return '';
   return String(str)
@@ -67,6 +135,7 @@ let generatedCount = 0;
 
 for (const [id, item] of allProductMap.entries()) {
   const name = item.name || 'Handcrafted Concrete Piece';
+  const isFurniture = item.category === 'furniture' || /^(coffee-|dining-|industrial-dining|architectural-monolith|monolith-|minimalist-scandi|sculptural-|pedestal-)/.test(id);
   const price = Number(item.price || 0).toFixed(2);
   const size = item.size || 'Handcrafted in County Durham, UK';
   const desc = item.description || 'Architectural handcrafted concrete homeware from Concreet UK.';
@@ -310,7 +379,7 @@ ${JSON.stringify(schemaJson, null, 2)}
 </div>
 
 <div class="announcement-bar">
-  <span>✦ <strong>EARLY CHRISTMAS SPECIAL:</strong> 10% OFF YOUR FIRST ORDER WITH CODE <strong style="color:var(--accent);">CONCREET10</strong> · FREE UK DELIVERY OVER £40 · ORDER BY DEC 18 FOR CHRISTMAS DELIVERY ✦</span>
+  <span>Handmade in County Durham · <strong>Free UK delivery</strong> on all furniture · Made to order in 4–6 weeks · <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Read our reviews</a></span>
 </div>
 
 <nav>
@@ -357,13 +426,12 @@ ${JSON.stringify(schemaJson, null, 2)}
       <h1 id="p-title" class="product-title">${escapeHtml(name)}</h1>
       
       <div class="rating-row">
-        <span>★★★★★</span>
-        <span style="color:var(--muted);">(4.9/5 from 80+ reviews)</span>
+        <span style="color:var(--muted);">Read verified customer reviews on <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Trustpilot</a> and <a href="https://www.etsy.com/shop/concreetuk#reviews" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Etsy</a></span>
       </div>
 
       <div class="product-price-row">
         <span id="p-price" class="product-price">£${price}</span>
-        <span class="product-vat">Free UK delivery over £40 · Dispatched in 2-3 days</span>
+        <span class="product-vat">${isFurniture ? 'Free UK delivery · Made to order in 4–6 weeks' : 'Free UK delivery over £40 · Dispatched in 2–3 days'}</span>
       </div>
 
       <div id="p-size-box" class="size-tag-box">
@@ -386,22 +454,23 @@ ${JSON.stringify(schemaJson, null, 2)}
         </div>
 
         <button class="btn-buy-now" id="btn-buy-now" onclick="triggerBuyNowNewWindow()">
-          ⚡ Instant Buy Now
+          ${isFurniture ? 'Order Your Handmade Table — £' + price : 'Buy Now'}
         </button>
 
         <button class="btn-add-basket" id="btn-add-basket" onclick="triggerAddBasket()">
-          🛒 Add to Basket
+          ${isFurniture ? 'Add to Basket (pay in full or 50% deposit)' : 'Add to Basket'}
         </button>
+        ${isFurniture ? '<p style="font-size:0.78rem;color:var(--muted);text-align:center;margin:-0.25rem 0 0">Made to order · 4–6 weeks · Free UK delivery · Photos of your finished table before delivery · Secure Stripe checkout</p>' : ''}
 
         <a class="btn-ask-custom" href="https://wa.me/447494867646?text=${encodeURIComponent(`Hi Ian, I have a question about custom dimensions or options for the ${name} on concreet.co.uk`)}" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;width:100%;background:transparent;color:var(--accent);font-weight:600;font-size:0.85rem;letter-spacing:1px;text-transform:uppercase;padding:0.9rem;border-radius:4px;border:1px solid rgba(197,169,117,0.4);text-decoration:none;transition:all 0.2s">
-          💬 Need Custom Dimensions? Ask Ian
+          ${isFurniture ? 'Need advice first? Ask the maker' : 'Questions? Ask Ian'}
         </a>
 
         <div class="buy-guarantees">
-          <div class="g-item">✓ 100% Handcrafted in UK</div>
-          <div class="g-item">✓ 100% Stain &amp; Spill Proof</div>
-          <div class="g-item">✓ White-Glove Room Delivery / Tracked</div>
-          <div class="g-item">✓ 256-Bit Stripe Checkout</div>
+          <div class="g-item">✓ Handmade in County Durham</div>
+          <div class="g-item">✓ Sealed &amp; wipe-clean</div>
+          <div class="g-item">✓ ${isFurniture ? 'Free UK delivery' : 'Tracked UK delivery'}</div>
+          <div class="g-item">✓ Secure Stripe checkout</div>
         </div>
       </div>
 
@@ -423,13 +492,14 @@ ${JSON.stringify(schemaJson, null, 2)}
           </tr>
           <tr id="row-shipping">
             <td>Shipping</td>
-            <td>Tracked UK Courier (${Number(price) >= 40 ? 'Free Delivery' : '£4.95 standard'})</td>
+            <td>${isFurniture ? 'Free UK delivery, arranged with you before dispatch' : 'Tracked UK Courier (' + (Number(price) >= 40 ? 'Free Delivery' : '£4.95 standard') + ')'}</td>
           </tr>
         </table>
       </div>
 
     </div>
   </div>
+  ${isFurniture ? furnitureSections(name, price, size) : ''}
 </main>
 
 <script src="/site-data.js"></script>

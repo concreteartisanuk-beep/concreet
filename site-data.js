@@ -28,7 +28,7 @@ var SITE_DATA = {
         name: "Microcement Floating Shelf Duo (2× 60cm)",
         price: 119.00,
         category: "shelves",
-        badge: "Cyber Weekend · Save £19",
+        badge: "Save £19",
         badgeType: "sale",
         image: "images/floating-shelf-smooth-minimal.webp",
         size: "Two 60cm Floating Shelves (18cm Deep, 5cm Thick)",
@@ -39,7 +39,7 @@ var SITE_DATA = {
         name: "The Artisan Stocking Filler Duo (Volcanic Candle + Botanical Soap)",
         price: 22.00,
         category: "bundles",
-        badge: "Save £7 · Holiday Gift",
+        badge: "Gift Duo · Save £7",
         badgeType: "sale",
         image: "images/concrete-candle-artisan.webp",
         size: "Small Volcanic Candle (140g) + Cold-Pressed Botanical Soap",
@@ -149,7 +149,7 @@ var SITE_DATA = {
         name: "Artisan Microcement & Concrete Sample Box",
         price: 19.00,
         category: "homeware",
-        badge: "100% Refundable",
+        badge: "£19 credited to your order",
         badgeType: "new",
         image: "images/concrete-candle-natural.webp",
         size: "3 Hand-Cast Stone Swatches + Polyurethane Sealant Tester",
@@ -616,7 +616,7 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/concrete-table-industrial-living-room.jpg",
         size: "130cm L × 90cm W × 36cm H | ~48kg",
-        description: "A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it completely impervious to red wine, coffee, oils and heat."
+        description: "A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it highly resistant to red wine, coffee, oils and heat."
       },
       {
         id: "industrial-dining-table",
@@ -639,7 +639,7 @@ var SITE_DATA = {
         image: "images/pedestal-rock-edge-coffee-table.jpg",
         secondaryImage: "images/pedestal-coffee-table-timber-top.jpg",
         size: "110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg",
-        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal impervious to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top."
+        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top."
       }
     ],
     bundle: {
@@ -766,7 +766,7 @@ var SITE_DATA = {
         badge: "New Release",
         badgeType: "new",
         image: "images/tiered-floating-concrete-coffee-table.jpg",
-        description: "An architectural two-tier floating coffee table with an elevated cantilevered square tier offset over an expansive low-profile square base. Built around an engineered structural timber core and hand-trowelled in velvety storm-grey microcement. 100×100cm base, 60×60cm upper tier, 35cm high as shown. 4–5 weeks."
+        description: "An architectural two-tier floating coffee table with an elevated cantilevered square tier offset over an expansive low-profile square base. Built around an engineered structural timber core and hand-trowelled in velvety storm-grey microcement. 100×100cm base, 60×60cm upper tier, 35cm high as shown. 4–6 weeks."
       },
       {
         id: "coffee-block-float",
@@ -784,7 +784,7 @@ var SITE_DATA = {
         badge: "For Larger Rooms",
         badgeType: "new",
         image: "images/large-concrete-coffee-table-luxury-room.webp",
-        description: "Built for the rooms that swallow ordinary furniture whole. A metre and a bit square in our deepest charcoal, it reads as architecture rather than furniture and gives a big wrap-around sofa something to gather round. 120×120×40cm as shown. 5–6 weeks."
+        description: "Built for the rooms that swallow ordinary furniture whole. A metre and a bit square in our deepest charcoal, it reads as architecture rather than furniture and gives a big wrap-around sofa something to gather round. 120×120×40cm as shown. 4–6 weeks."
       },
       {
         id: "coffee-drum-round",
@@ -812,7 +812,7 @@ var SITE_DATA = {
         badge: "Commission Only",
         badgeType: "sale",
         image: "images/dining-table-steel.webp",
-        description: "A hand-trowelled concrete top on a spare black steel frame, sealed harder than the coffee tables because a dining table takes daily wine, oil and hot plates. 180×90cm seats six comfortably; any length to 300cm, with benches to match. 6–8 weeks."
+        description: "A hand-trowelled concrete top on a spare black steel frame, sealed harder than the coffee tables because a dining table takes daily wine, oil and hot plates. 180×90cm seats six comfortably; any length to 300cm, with benches to match. 4–6 weeks."
       },
       {
         id: "coffee-block-beige",
@@ -821,7 +821,7 @@ var SITE_DATA = {
         badge: "Penthouse Edition",
         badgeType: "new",
         image: "images/floating-block-warm-beige.jpg",
-        description: "A monumental floating block hand-trowelled in warm Mediterranean sand beige microcement. Engineered with a hidden shadow plinth so the solid volume reads as hovering weightlessly 1 inch off your floor. Sealed with a 3-layer velvet matte nano-membrane for real living. 120×80×38cm as shown, made to any dimension. 4–5 weeks."
+        description: "A monumental floating block hand-trowelled in warm Mediterranean sand beige microcement. Engineered with a hidden shadow plinth so the solid volume reads as hovering weightlessly 1 inch off your floor. Sealed with a 3-layer velvet matte nano-membrane for real living. 120×80×38cm as shown, made to any dimension. 4–6 weeks."
       },
       {
         id: "coffee-cylinders-trio",
@@ -830,7 +830,7 @@ var SITE_DATA = {
         badge: "Architectural Trio",
         badgeType: "new",
         image: "images/cylindrical-coffee-tables-trio.jpg",
-        description: "An architectural cluster of three graduated monolithic cylinders (105cm, 85cm, and 60cm diameters at staggered 42cm, 36cm, and 30cm heights). Hand-trowelled in tonal Cream Stone, Smoky Grey, and Warm Taupe. Fluid, organic arrangement with zero sharp edges. Complete 3-piece commission, or enquire for single cylinders. 5–6 weeks."
+        description: "An architectural cluster of three graduated monolithic cylinders (105cm, 85cm, and 60cm diameters at staggered 42cm, 36cm, and 30cm heights). Hand-trowelled in tonal Cream Stone, Smoky Grey, and Warm Taupe. Fluid, organic arrangement with zero sharp edges. Complete 3-piece commission, or enquire for single cylinders. 4–6 weeks."
       },
       {
         id: "coffee-rock-edge",
@@ -839,7 +839,7 @@ var SITE_DATA = {
         badge: "Live Rock Edge",
         badgeType: "new",
         image: "images/chiseled-edge-coffee-table-living-room.jpg",
-        description: "An authentic, hand-chiseled rock edge perimeter contrasting with a silky smooth trowelled microcement top. Hand-pitched in our County Durham workshop. Standard 120×65×40cm with 70mm thick edge profile, or made to measure. Choice of brushed industrial metal legs or monolithic chiseled stone block pedestals. Triple polyurethane sealed. 4–5 weeks."
+        description: "An authentic, hand-chiseled rock edge perimeter contrasting with a silky smooth trowelled microcement top. Hand-pitched in our County Durham workshop. Standard 120×65×40cm with 70mm thick edge profile, or made to measure. Choice of brushed industrial metal legs or monolithic chiseled stone block pedestals. Triple polyurethane sealed. 4–6 weeks."
       },
       {
         id: "large-concrete-vase",
@@ -848,7 +848,7 @@ var SITE_DATA = {
         badge: "Architectural Sculpture",
         badgeType: "new",
         image: "images/monumental-concrete-urn-living-room.jpg",
-        description: "A monumental 1-metre tall Mediterranean amphora floor vase sculpted by hand in County Durham. Multi-pass weathered mineral microcement over an engineered structural core (~34kg). Sealed against moisture. 3–4 weeks."
+        description: "A monumental 1-metre tall Mediterranean amphora floor vase sculpted by hand in County Durham. Multi-pass weathered mineral microcement over an engineered structural core (~34kg). Sealed against moisture. 4–6 weeks."
       },
       {
         id: "architectural-monolith",
@@ -857,7 +857,7 @@ var SITE_DATA = {
         badge: "New Design",
         badgeType: "new",
         image: "images/concrete-table-industrial-living-room.jpg",
-        description: "A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor (~48kg). Multi-layer satin polyurethane nano-seal makes it completely stain and spill proof. 130×90×36cm, bespoke sizes available. 4–5 weeks."
+        description: "A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor (~48kg). Multi-layer satin polyurethane nano-seal makes it completely stain and spill proof. 130×90×36cm, bespoke sizes available. 4–6 weeks."
       },
       {
         id: "industrial-dining-table",
@@ -866,7 +866,7 @@ var SITE_DATA = {
         badge: "Popular Commission",
         badgeType: "new",
         image: "images/concrete-dining-table-industrial-kitchen.jpg",
-        description: "Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching. 200×100×76cm (Seats 8-10). 6–8 weeks."
+        description: "Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching. 200×100×76cm (Seats 8-10). 4–6 weeks."
       },
       {
         id: "sculptural-pedestal-round",
@@ -876,7 +876,7 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/pedestal-rock-edge-coffee-table.jpg",
         secondaryImage: "images/pedestal-coffee-table-timber-top.jpg",
-        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core (~54kg). Features a stain and spill-proof polyurethane shield. Also available with an optional live-edge rustic solid burl timber top. 110cm diameter × 42cm height. 3–4 weeks."
+        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core (~54kg). Features a stain and spill-proof polyurethane shield. Also available with an optional live-edge rustic solid burl timber top. 110cm diameter × 42cm height. 4–6 weeks."
       }
     ]
   }

@@ -12,15 +12,15 @@ export const CURRENCY = 'gbp'
 export const CATALOGUE = {
   // ---- Material Finish Samples ----
   'sample-box': {
-    name: 'Microcement & Concrete Finish Sample Box (4 Finishes)',
-    price: 15.00,
+    name: 'Artisan Microcement & Concrete Sample Box',
+    price: 19.00,
     category: 'samples',
-    badge: '100% Refundable',
+    badge: '£19 Credited To Your Order',
     badgeType: 'new',
     image: 'images/concrete-coffee-table-candle-styling.webp',
     size: '4× Hand-Trowelled Tiles (10×10cm) + Chiseled Edge Sample',
     description: 'Experience the tactile luxury of our hand-trowelled Italian microcement in your own home lighting before commissioning furniture or worktops. Includes 4 tactile tiles: Warm Mineral Grey, Soft Bone White, Desert Sand Beige, and Deep Storm Charcoal, plus an authentic hand-chiseled rock edge sample. 100% credited back against any future furniture commission or surface installation.',
-    includes: '4× Microcement finish tiles + 1× Chiseled rock edge sample + £15 commission credit voucher + finish care guide',
+    includes: '4× Microcement finish tiles + 1× Chiseled rock edge sample + £19 credit against any furniture or worktop order + finish care guide',
   },
 
   // ---- Candles & Home Fragrance ----
@@ -500,7 +500,7 @@ export const CATALOGUE = {
     badgeType: 'new',
     image: 'images/concrete-table-industrial-living-room.jpg',
     size: '130cm L × 90cm W × 36cm H | ~48kg',
-    description: 'A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it completely impervious to red wine, coffee, oils and heat.',
+    description: 'A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it highly resistant to red wine, coffee, oils and heat.',
   },
   'monolith-block-coffee': {
     name: 'The Architectural Monolith Coffee Table',
@@ -510,7 +510,7 @@ export const CATALOGUE = {
     badgeType: 'new',
     image: 'images/concrete-table-industrial-living-room.jpg',
     size: '130cm L × 90cm W × 36cm H | ~48kg',
-    description: 'A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it completely impervious to red wine, coffee, oils and heat.',
+    description: 'A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it highly resistant to red wine, coffee, oils and heat.',
   },
   'industrial-dining-table': {
     name: 'Industrial Microcement Dining Table',
@@ -544,7 +544,7 @@ export const CATALOGUE = {
       'images/pedestal-coffee-table-timber-top.jpg'
     ],
     size: '110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg',
-    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal impervious to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
+    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
   },
   'pedestal-rock-round': {
     name: 'The Sculptural Pedestal Round Coffee Table',
@@ -558,7 +558,7 @@ export const CATALOGUE = {
       'images/pedestal-coffee-table-timber-top.jpg'
     ],
     size: '110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg',
-    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal impervious to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
+    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
   },
   // ---- Microcement Floating Shelves (Smooth Minimal & Rough Chiseled) ----
   'shelf-smooth-40': {
@@ -665,11 +665,11 @@ export const CATALOGUE = {
     price: 22.00,
     regularPrice: 28.98,
     category: 'bundles',
-    badge: 'Save £7 · Holiday Gift',
+    badge: 'Gift Duo · Save £7',
     badgeType: 'sale',
     image: 'images/concrete-candle-artisan.webp',
     size: 'Small Volcanic Candle (140g plant wax) + Cold-Pressed Botanical Concrete Soap Bar',
-    description: 'The quintessential handcrafted British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar. Shipped in a presentation gift wrap with rustic twine and botanical sprig. Guaranteed UK Christmas delivery.',
+    description: 'The quintessential handcrafted British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar. Shipped in a presentation gift wrap with rustic twine and botanical sprig.',
     includes: '1× Volcanic concrete candle + 1× cold-pressed botanical soap + gift packaging',
   },
   'bundle-nordic-zen': {
@@ -677,11 +677,11 @@ export const CATALOGUE = {
     price: 59.00,
     regularPrice: 79.98,
     category: 'bundles',
-    badge: 'Best Holiday Gift · Save £21',
+    badge: 'Gift Set · Save £21',
     badgeType: 'sale',
     image: 'images/bonsai-crimson-diffuser.webp',
     size: 'Natural Basalt Aromatherapy Stone Diffuser + 45h Soy Candle + 10ml Organic Essential Oil',
-    description: 'Our most popular holiday gift set. Combines a raw, hand-carved volcanic basalt stone diffuser that naturally disperses botanical aroma with our signature large concrete soy candle (45+ hour burn time). Includes a 10ml dropper bottle of pure botanical essential oil and furniture-protection felt pads. Guaranteed UK Christmas delivery.',
+    description: 'Our most popular holiday gift set. Combines a raw, hand-carved volcanic basalt stone diffuser that naturally disperses botanical aroma with our signature large concrete soy candle (45+ hour burn time). Includes a 10ml dropper bottle of pure botanical essential oil and furniture-protection felt pads.',
     includes: '1× Volcanic stone diffuser + 1× 10ml essential oil dropper + 1× concrete soy candle + gift box',
   },
   'bundle-shelf-duo': {
@@ -689,7 +689,7 @@ export const CATALOGUE = {
     price: 119.00,
     regularPrice: 138.00,
     category: 'bundles',
-    badge: 'Cyber Weekend · Save £19',
+    badge: 'Save £19',
     badgeType: 'sale',
     image: 'images/floating-shelf-smooth-minimal.webp',
     size: 'Two 60cm Floating Shelves (18cm Deep, 5cm Thick)',
