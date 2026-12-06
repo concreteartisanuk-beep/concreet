@@ -143,13 +143,13 @@ export const CATALOGUE = {
   // ---- Skincare & Natural Body ----
   'soap': {
     name: 'Concrete Soap Bar',
-    price: 8.99,
+    price: 9.99,
     category: 'skincare',
     badge: 'Best Seller',
     badgeType: 'new',
     image: 'images/concrete-soap-botanical.webp',
     size: '8cm × 6cm × 3cm | 120g',
-    description: 'Cold-pressed artisan soap bar packed with shea butter, olive oil, and coconut oil. Formulated with activated charcoal & wild oats for gentle skin cleansing. 100% natural and palm-oil free.',
+    description: 'Cold-pressed botanical soap bar packed with shea butter, olive oil, and coconut oil. Formulated with activated charcoal & wild oats for gentle skin cleansing. 100% natural and palm-oil free.',
   },
   'lipbalm': {
     name: 'Botanical Lip Balm',
@@ -367,7 +367,7 @@ export const CATALOGUE = {
     badgeType: 'sale',
     image: 'images/gift-set.webp',
     size: 'Luxury Rigid Concrete Gift Box | 2.4kg',
-    description: 'The ultimate concrete luxury experience. Contains our four signature items: Concrete Soy Candle (300g), Artisan Soap Bar, Reed Diffuser (150ml), and Botanical Lip Balm elegantly packaged in a rigid gift box with ribbon and personalized card.',
+    description: 'The ultimate concrete luxury experience. Contains our four signature items: Concrete Soy Candle (300g), Botanical Soap Bar, Reed Diffuser (150ml), and Botanical Lip Balm elegantly packaged in a rigid gift box with ribbon and personalized card.',
   },
 
   // ---- Hand-trowelled Furniture (Made to Order) ----
@@ -669,7 +669,7 @@ export const CATALOGUE = {
     badgeType: 'sale',
     image: 'images/concrete-candle-artisan.webp',
     size: 'Small Volcanic Candle (140g plant wax) + Cold-Pressed Botanical Concrete Soap Bar',
-    description: 'The quintessential handcrafted British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar. Shipped in a presentation gift wrap with rustic twine and botanical sprig.',
+    description: 'The quintessential British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar. Shipped in a presentation gift wrap with rustic twine and botanical sprig.',
     includes: '1× Volcanic concrete candle + 1× cold-pressed botanical soap + gift packaging',
   },
   'bundle-nordic-zen': {

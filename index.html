@@ -86,7 +86,7 @@
     {"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Handmade Natural Concrete Candle","image":"https://concreet.co.uk/images/concrete-candle-natural.webp","description":"Signature natural concrete candle with a subtle natural fragrance.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"19.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}},
     {"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Volcanic Concrete Candle","image":"https://concreet.co.uk/images/concrete-candle-lifestyle.webp","description":"Large volcanic concrete candle with a long burn time and natural scent.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"19.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}},
     {"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Concrete Candle Holder","image":"https://concreet.co.uk/images/candle.webp","description":"Hand-cast concrete candle holder, minimalist and beautifully weighted.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"19.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}},
-    {"@type":"ListItem","position":5,"item":{"@type":"Product","name":"Concrete Soap Bar","image":"https://concreet.co.uk/images/concrete-soap-botanical.webp","description":"Cold-pressed with natural oils. No sulphates, no parabens.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"9.99","priceCurrency":"GBP","availability":"https://schema.org/OutOfStock","url":"https://concreet.co.uk/#collection"}}},
+    {"@type":"ListItem","position":5,"item":{"@type":"Product","name":"Concrete Soap Bar","image":"https://concreet.co.uk/images/concrete-soap-botanical.webp","description":"Cold-pressed with natural oils. No sulphates, no parabens.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"9.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}},
     {"@type":"ListItem","position":6,"item":{"@type":"Product","name":"Concrete Kiss Lip Balm 10ml","image":"https://concreet.co.uk/images/concrete-lipbalm-lifestyle.webp","description":"Beeswax, shea butter and natural botanicals in a 10ml concrete tin.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"7.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}},
     {"@type":"ListItem","position":7,"item":{"@type":"Product","name":"Concrete Kiss Lip Balm 14ml","image":"https://concreet.co.uk/images/lip-balm.webp","description":"Beeswax, shea butter and natural botanicals in a 14ml concrete tin.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"10.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}},
     {"@type":"ListItem","position":8,"item":{"@type":"Product","name":"Reed Diffuser","image":"https://concreet.co.uk/images/concrete-diffuser-lifestyle.webp","description":"Hand-cast concrete diffuser with natural reeds. Lasts up to 3 months.","brand":{"@type":"Brand","name":"Concreet"},"offers":{"@type":"Offer","price":"24.99","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://concreet.co.uk/#collection"}}}
@@ -622,7 +622,6 @@ footer a{color:var(--accent)}
       <div class="card" style="border-color:rgba(197,169,117,0.35);box-shadow:0 10px 30px rgba(0,0,0,0.35);position:relative">
         <div class="card-img-wrap" style="aspect-ratio:4/3">
           <img src="/.netlify/images?url=/images/concrete-candle-artisan.webp&w=700&h=525&fit=cover" alt="Artisan Stocking Filler Duo" loading="lazy" width="350" height="262">
-          <span class="badge" style="background:#8a8578;color:#0d0d0d;font-weight:700">Temporarily Unavailable</span>
         </div>
         <div class="card-body" style="padding:1.5rem">
           <div style="font-size:0.75rem;letter-spacing:1px;text-transform:uppercase;color:var(--accent);margin-bottom:0.4rem">Under £25 Artisan Gift</div>
@@ -633,13 +632,12 @@ footer a{color:var(--accent)}
           <p class="card-spec" style="font-size:0.75rem;color:var(--muted);border-top:1px dashed var(--border);padding-top:0.6rem;margin-bottom:1rem">
             <strong>Includes:</strong> Volcanic stone candle, botanical soap bar, holiday gift wrap.
           </p>
-          <p style="font-size:0.82rem;color:#e0a458;margin-bottom:1rem">⚠️ Temporarily unavailable — this duo includes our botanical soap bar, which is currently out of stock. We will bring it back as soon as the soap is available again.</p>
           <div class="card-footer" style="display:flex;align-items:center;justify-content:space-between">
             <div>
               <span style="text-decoration:line-through;color:var(--muted);font-size:0.9rem;margin-right:0.4rem">£28.98</span>
               <span class="price" style="color:var(--accent);font-size:1.35rem;font-weight:700">£22.00</span>
             </div>
-            <button class="btn-add" disabled style="cursor:not-allowed;background:#3a3a3a;color:#8a8578;font-weight:700;padding:0.6rem 1.2rem;border-radius:4px;border:none">Temporarily Unavailable</button>
+            <button class="btn-add" onclick="addToCart('bundle-stocking-filler')" style="cursor:pointer;background:var(--accent);color:#0d0d0d;font-weight:700;padding:0.6rem 1.2rem;border-radius:4px;border:none">Add to Basket →</button>
           </div>
         </div>
       </div>
@@ -1155,15 +1153,13 @@ footer a{color:var(--accent)}
     <div class="card">
       <div class="card-img-wrap">
         <img src="/.netlify/images?url=/images/concrete-soap-botanical.webp&w=760&h=760&fit=cover" alt="Artisan Concrete Soap Bar with Natural Botanicals — Concreet UK" loading="lazy" width="380" height="380" decoding="async">
-        <span class="badge" style="background:#8a8578;color:#0d0d0d;font-weight:700">Currently Unavailable</span>
       </div>
       <div class="card-body">
         <h3>Concrete Soap Bar</h3>
         <p class="card-desc">Cold-pressed with natural oils, presented in a textured concrete mould. No sulphates, no parabens — just clean, beautiful soap your skin will love.</p>
-        <p style="font-size:0.82rem;color:#e0a458;margin-bottom:1rem">⚠️ Currently out of stock — we will bring it back as soon as it is available again.</p>
         <div class="card-footer">
           <div><span class="price">£9.99</span></div>
-          <button class="btn-add" disabled style="cursor:not-allowed;opacity:0.55">Currently Unavailable</button>
+          <button class="btn-add" onclick="addToCart('soap')">Add to Basket</button>
         </div>
       </div>
     </div>
@@ -1219,8 +1215,7 @@ footer a{color:var(--accent)}
     <p>Candle, soap, lip balm and diffuser. One beautiful concrete gift box. Perfect for birthdays, anniversaries, and people who deserve something genuinely special.</p>
     <div class="bundle-price">£54.99</div>
     <div class="bundle-saving">✦ Free Gift Wrapping Included</div>
-    <p style="font-size:0.85rem;color:#e0a458;margin-bottom:1rem">⚠️ Temporarily unavailable — this set includes our soap bar, which is currently out of stock. We will bring it back as soon as the soap is available again.</p>
-    <button class="btn-bundle" disabled style="cursor:not-allowed;opacity:0.55">Temporarily Unavailable</button>
+    <button class="btn-bundle" onclick="addToCart('bundle')">Add Gift Set to Basket</button>
   </div>
 </section>
 
