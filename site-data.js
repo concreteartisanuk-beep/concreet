@@ -268,7 +268,7 @@ var SITE_DATA = {
       {
         id: "soap",
         name: "Concrete Soap Bar",
-        price: 8.99,
+        price: 9.99,
         category: "skincare",
         badge: "Best Seller",
         badgeType: "new",

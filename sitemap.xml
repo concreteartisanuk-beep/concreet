@@ -3,109 +3,109 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://concreet.co.uk/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/shop</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/furniture</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-newcastle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-durham</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-sunderland</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-middlesbrough</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-northumberland</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-london</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-manchester</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/microcement-worktops-birmingham</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/about</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/contact</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/delivery-returns</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.60</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/privacy</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/terms</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.30</priority>
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bundle-nordic-zen</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bundle-shelf-duo</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -127,18 +127,18 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bundle-stocking-filler</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://concreet.co.uk/images/concrete-candle-artisan.webp</image:loc>
       <image:title>The Artisan Stocking Filler Duo (Volcanic Candle + Botanical Soap) | Concreet UK</image:title>
-      <image:caption>The quintessential handcrafted British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed</image:caption>
+      <image:caption>The quintessential British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar. S</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-smooth-60</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -149,7 +149,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-rough-60</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -160,7 +160,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-trio-bundle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -171,7 +171,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-smooth-40</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -182,7 +182,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-rough-40</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -193,7 +193,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-smooth-90</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -204,7 +204,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-rough-90</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -215,7 +215,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-smooth-120</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -226,7 +226,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/shelf-rough-120</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -237,7 +237,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/sample-box</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -248,7 +248,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/candle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -259,7 +259,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/sml-candle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -270,7 +270,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/nat-candle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -281,7 +281,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/vol-candle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -292,7 +292,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/ying-yang-candle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -303,7 +303,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/diffuser</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -314,7 +314,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/diffuser-volcanic</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -325,7 +325,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/diffuser-essential</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -336,7 +336,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bonsai-crimson-diffuser</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -347,7 +347,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bonsai-golden-diffuser</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -358,18 +358,18 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/soap</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://concreet.co.uk/images/concrete-soap-botanical.webp</image:loc>
       <image:title>Concrete Soap Bar | Concreet UK</image:title>
-      <image:caption>Cold-pressed artisan soap bar packed with shea butter, olive oil, and coconut oil. Formulated with activated charcoal &amp; wild oats for gentle skin cleansing. 100% natural and palm-oil free.</image:caption>
+      <image:caption>Cold-pressed botanical soap bar packed with shea butter, olive oil, and coconut oil. Formulated with activated charcoal &amp; wild oats for gentle skin cleansing. 100% natural and palm-oil free.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://concreet.co.uk/product/lipbalm</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -380,7 +380,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/lipbalm10</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -391,7 +391,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/lipbalm14</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/jewellery-tray</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -413,7 +413,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bowl-large</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -424,7 +424,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bowl-grey</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -435,7 +435,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bowl-deep</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -446,7 +446,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bowl-offset</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -457,7 +457,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bowl-set</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -468,7 +468,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bowl-mini</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -479,7 +479,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/clock-copper</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -490,7 +490,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/clock-wood</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -501,7 +501,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/planter-hex</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -512,7 +512,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/planter</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -523,7 +523,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/plant-pot-holder</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -534,7 +534,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/holder</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -545,7 +545,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/concrete-chopping-board</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -556,18 +556,18 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/bundle</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
       <image:loc>https://concreet.co.uk/images/gift-set.webp</image:loc>
       <image:title>The Complete Concreet Gift Set | Concreet UK</image:title>
-      <image:caption>The ultimate concrete luxury experience. Contains our four signature items: Concrete Soy Candle (300g), Artisan Soap Bar, Reed Diffuser (150ml), and Botanical Lip Balm elegantly packaged in a rigid gi</image:caption>
+      <image:caption>The ultimate concrete luxury experience. Contains our four signature items: Concrete Soy Candle (300g), Botanical Soap Bar, Reed Diffuser (150ml), and Botanical Lip Balm elegantly packaged in a rigid </image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-block-float</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -578,7 +578,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-rect</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -589,7 +589,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-grand-sq</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -600,7 +600,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-drum-round</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -616,7 +616,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/dining-table</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-table-wood</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -638,7 +638,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-table-round</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -649,7 +649,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-strata-tiered</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -660,7 +660,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-block-beige</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -671,7 +671,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-cylinders-trio</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -682,7 +682,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/coffee-rock-edge</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -693,7 +693,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/large-concrete-vase</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -704,7 +704,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/architectural-monolith</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -715,7 +715,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/industrial-dining-table</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -726,7 +726,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/sculptural-pedestal-round</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -742,7 +742,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/concertina-bowl</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -753,7 +753,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/aura-bowl</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -764,7 +764,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/polo-bowl</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -775,7 +775,7 @@
   </url>
   <url>
     <loc>https://concreet.co.uk/product/minimalist-scandi-drum</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>

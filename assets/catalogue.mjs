@@ -502,16 +502,6 @@ export const CATALOGUE = {
     size: '130cm L × 90cm W × 36cm H | ~48kg',
     description: 'A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it highly resistant to red wine, coffee, oils and heat.',
   },
-  'monolith-block-coffee': {
-    name: 'The Architectural Monolith Coffee Table',
-    price: 945.00,
-    category: 'furniture',
-    badge: 'New Design',
-    badgeType: 'new',
-    image: 'images/concrete-table-industrial-living-room.jpg',
-    size: '130cm L × 90cm W × 36cm H | ~48kg',
-    description: 'A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it highly resistant to red wine, coffee, oils and heat.',
-  },
   'industrial-dining-table': {
     name: 'Industrial Microcement Dining Table',
     price: 1350.00,
@@ -533,20 +523,6 @@ export const CATALOGUE = {
     description: 'A seamless circular drum coffee table finished in smooth, low-texture concrete with soft chalky undertones for airy, modern rooms.',
   },
   'sculptural-pedestal-round': {
-    name: 'The Sculptural Pedestal Round Coffee Table',
-    price: 995.00,
-    category: 'furniture',
-    badge: 'Live Rock Edge',
-    badgeType: 'new',
-    image: 'images/pedestal-rock-edge-coffee-table.jpg',
-    gallery: [
-      'images/pedestal-rock-edge-coffee-table.jpg',
-      'images/pedestal-coffee-table-timber-top.jpg'
-    ],
-    size: '110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg',
-    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
-  },
-  'pedestal-rock-round': {
     name: 'The Sculptural Pedestal Round Coffee Table',
     price: 995.00,
     category: 'furniture',
