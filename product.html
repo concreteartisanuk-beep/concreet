@@ -176,8 +176,7 @@
       <h1 id="p-title" class="product-title">Loading Product…</h1>
       
       <div class="rating-row">
-        <span>★★★★★</span>
-        <span style="color:var(--muted);">(4.9/5 from 80+ reviews)</span>
+        <span style="color:var(--muted);">Read verified customer reviews on <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Trustpilot</a> and <a href="https://www.etsy.com/shop/concreetuk#reviews" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Etsy</a></span>
       </div>
 
       <div class="product-price-row">
@@ -234,7 +233,7 @@
           </tr>
           <tr id="row-material">
             <td>Materials</td>
-            <td id="spec-material">Hand-cast architectural concrete, natural plant wax/oils</td>
+            <td id="spec-material">Hand-cast architectural concrete, sealed and finished by hand</td>
           </tr>
           <tr id="row-origin">
             <td>Origin</td>
@@ -325,6 +324,32 @@
     const sizeText = item.size || 'Handcrafted in North East England';
     document.getElementById('p-size-text').textContent = sizeText;
     document.getElementById('spec-size').textContent = sizeText;
+
+    const category = item.category || '';
+    const productName = (item.name || '').toLowerCase();
+    let materials;
+    if (category === 'shelves') {
+      materials = 'Handcrafted architectural microcement, engineered lightweight core, moisture-barrier polyurethane seal';
+    } else if (category === 'furniture') {
+      materials = 'Hand-trowelled Italian microcement, engineered timber/composite structural core, velvet matte nano-membrane';
+    } else if (productName.includes('reed') && productName.includes('diffuser')) {
+      materials = 'Hand-cast concrete base, natural rattan reeds, alcohol-free fragrance oil (Fig & Vetiver)';
+    } else if (productName.includes('essential oil') && productName.includes('diffuser')) {
+      materials = 'Hand-cast concrete pillar, heat-resistant ceramic oil dish, pure essential oils';
+    } else if (productName.includes('diffuser')) {
+      materials = 'Porous black volcanic basalt lava stones, hand-cast concrete vessel, pure botanical essential oils';
+    } else if (category === 'candles') {
+      materials = '100% natural soy wax, pure fragrance oils, lead-free cotton wick, hand-cast concrete vessel';
+    } else if (category === 'skincare') {
+      materials = 'Natural cold-process plant oils, botanical extracts, sustainable plastic-free packaging';
+    } else if (category === 'clocks') {
+      materials = 'Hand-cast architectural concrete, silent German quartz movement, spun metallic hands';
+    } else if (category === 'bowls') {
+      materials = 'Cast architectural concrete, food-safe waterproof non-porous sealant';
+    } else {
+      materials = 'Architectural concrete, natural eco-friendly materials, handcrafted in the UK';
+    }
+    document.getElementById('spec-material').textContent = materials;
 
     const customLink = document.getElementById('btn-custom-quote');
     if (customLink && item.name) {

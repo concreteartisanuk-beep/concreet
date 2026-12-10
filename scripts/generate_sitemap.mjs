@@ -56,8 +56,6 @@ const corePages = [
   { url: 'https://concreet.co.uk/delivery-returns', priority: '0.60', changefreq: 'monthly' },
   { url: 'https://concreet.co.uk/privacy', priority: '0.30', changefreq: 'yearly' },
   { url: 'https://concreet.co.uk/terms', priority: '0.30', changefreq: 'yearly' },
-  { url: 'https://concreet.co.uk/cart', priority: '0.60', changefreq: 'weekly' },
-  { url: 'https://concreet.co.uk/product', priority: '0.50', changefreq: 'weekly' }
 ];
 
 const urlsXml = [];
@@ -73,7 +71,12 @@ for (const p of corePages) {
 }
 
 // Add each product page with Image extensions
+// Merged duplicates (Dec 2026): monolith-block-coffee and
+// pedestal-rock-round are byte-identical copies of
+// architectural-monolith and sculptural-pedestal-round. Skip so
+// regeneration never recreates the duplicate pages.
 for (const [id, item] of allProductMap.entries()) {
+  if (id === 'monolith-block-coffee' || id === 'pedestal-rock-round') continue;
   const name = item.name || 'Handcrafted Concrete Piece';
   const desc = item.description || '';
   let imgSrc = item.image || 'images/soap.webp';
