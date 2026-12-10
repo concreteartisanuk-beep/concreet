@@ -117,10 +117,14 @@ function getMaterialsForCategory(category, name) {
     return 'Handcrafted architectural microcement, engineered lightweight core, moisture-barrier polyurethane seal';
   } else if (category === 'furniture') {
     return 'Hand-trowelled Italian microcement, engineered timber/composite structural core, velvet matte nano-membrane';
+  } else if (n.includes('reed') && n.includes('diffuser')) {
+    return 'Hand-cast concrete base, natural rattan reeds, alcohol-free fragrance oil (Fig & Vetiver)';
+  } else if (n.includes('essential oil') && n.includes('diffuser')) {
+    return 'Hand-cast concrete pillar, heat-resistant ceramic oil dish, pure essential oils';
+  } else if (n.includes('diffuser')) {
+    return 'Porous black volcanic basalt lava stones, hand-cast concrete vessel, pure botanical essential oils';
   } else if (category === 'candles') {
     return '100% natural soy wax, pure fragrance oils, lead-free cotton wick, hand-cast concrete vessel';
-  } else if (n.includes('diffuser') || category === 'homeware') {
-    return 'Porous black volcanic basalt lava stones, hand-cast concrete vessel, pure botanical essential oils';
   } else if (category === 'skincare') {
     return 'Natural cold-process plant oils, botanical extracts, sustainable plastic-free packaging';
   } else if (category === 'clocks') {
@@ -133,7 +137,12 @@ function getMaterialsForCategory(category, name) {
 
 let generatedCount = 0;
 
+// Merged duplicates (Dec 2026): monolith-block-coffee and
+// pedestal-rock-round are byte-identical copies of
+// architectural-monolith and sculptural-pedestal-round. Skip so
+// regeneration never recreates the duplicate pages.
 for (const [id, item] of allProductMap.entries()) {
+  if (id === 'monolith-block-coffee' || id === 'pedestal-rock-round') continue;
   const name = item.name || 'Handcrafted Concrete Piece';
   const isFurniture = item.category === 'furniture' || /^(coffee-|dining-|industrial-dining|architectural-monolith|monolith-|minimalist-scandi|sculptural-|pedestal-)/.test(id);
   const price = Number(item.price || 0).toFixed(2);
@@ -218,13 +227,6 @@ for (const [id, item] of allProductMap.entries()) {
         "returnFees": "https://schema.org/FreeReturn"
       }
     },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "84",
-      "bestRating": "5",
-      "worstRating": "1"
-    }
   };
 
   const html = `<!DOCTYPE html>

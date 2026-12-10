@@ -104,18 +104,6 @@
     <priority>0.30</priority>
   </url>
   <url>
-    <loc>https://concreet.co.uk/cart</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.60</priority>
-  </url>
-  <url>
-    <loc>https://concreet.co.uk/product</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.50</priority>
-  </url>
-  <url>
     <loc>https://concreet.co.uk/product/bundle-nordic-zen</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -786,17 +774,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://concreet.co.uk/product/monolith-block-coffee</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://concreet.co.uk/images/concrete-table-industrial-living-room.jpg</image:loc>
-      <image:title>The Architectural Monolith Coffee Table | Concreet UK</image:title>
-      <image:caption>A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a so</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://concreet.co.uk/product/minimalist-scandi-drum</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -805,17 +782,6 @@
       <image:loc>https://concreet.co.uk/images/concrete-round-coffee-table-minimalist.jpg</image:loc>
       <image:title>Minimalist Scandinavian Concrete Drum | Concreet UK</image:title>
       <image:caption>A seamless circular drum coffee table finished in smooth, low-texture concrete with soft chalky undertones for airy, modern rooms.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://concreet.co.uk/product/pedestal-rock-round</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://concreet.co.uk/images/pedestal-rock-edge-coffee-table.jpg</image:loc>
-      <image:title>The Sculptural Pedestal Round Coffee Table | Concreet UK</image:title>
-      <image:caption>A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineer</image:caption>
     </image:image>
   </url>
 </urlset>

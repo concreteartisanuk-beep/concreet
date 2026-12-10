@@ -155,3 +155,27 @@
   to = "/images/floating-shelf-smooth-minimal.webp"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/product/monolith-block-coffee"
+  to = "/product/architectural-monolith"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/product/monolith-block-coffee.html"
+  to = "/product/architectural-monolith"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/product/pedestal-rock-round"
+  to = "/product/sculptural-pedestal-round"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/product/pedestal-rock-round.html"
+  to = "/product/sculptural-pedestal-round"
+  status = 301
+  force = true
