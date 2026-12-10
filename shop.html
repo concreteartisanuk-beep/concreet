@@ -111,7 +111,7 @@
         "price": "58.99",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://concreet.co.uk/product?id=bonsai-crimson-diffuser"
+        "url": "https://concreet.co.uk/product/bonsai-crimson-diffuser"
       }
     },
     {
@@ -128,7 +128,7 @@
         "price": "58.99",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://concreet.co.uk/product?id=bonsai-golden-diffuser"
+        "url": "https://concreet.co.uk/product/bonsai-golden-diffuser"
       }
     },
     {
@@ -196,7 +196,7 @@
         "price": "49.00",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://concreet.co.uk/product?id=shelf-smooth-40"
+        "url": "https://concreet.co.uk/product/shelf-smooth-40"
       }
     },
     {
@@ -213,7 +213,7 @@
         "price": "49.00",
         "priceCurrency": "GBP",
         "availability": "https://schema.org/InStock",
-        "url": "https://concreet.co.uk/product?id=shelf-rough-40"
+        "url": "https://concreet.co.uk/product/shelf-rough-40"
       }
     }
   ]
@@ -472,7 +472,7 @@ footer a{color:var(--accent)}
         <div class="card-footer" style="flex-direction:column;gap:0.75rem;align-items:stretch;">
           <div style="display:flex;justify-content:space-between;align-items:center;">
             <span class="price">£69.00</span>
-            <a href="/product?id=shelf-smooth-60" style="font-size:0.78rem;color:var(--accent);text-decoration:underline;">View Specs ↗</a>
+            <a href="/product/shelf-smooth-60" style="font-size:0.78rem;color:var(--accent);text-decoration:underline;">View Specs ↗</a>
           </div>
           <div class="card-actions-row">
             <button class="btn-buy-now-sm" onclick="buyNowInNewWindow('shelf-smooth-60')">⚡ Buy Now</button>
@@ -495,7 +495,7 @@ footer a{color:var(--accent)}
         <div class="card-footer" style="flex-direction:column;gap:0.75rem;align-items:stretch;">
           <div style="display:flex;justify-content:space-between;align-items:center;">
             <span class="price">£69.00</span>
-            <a href="/product?id=shelf-rough-60" style="font-size:0.78rem;color:var(--accent);text-decoration:underline;">View Specs ↗</a>
+            <a href="/product/shelf-rough-60" style="font-size:0.78rem;color:var(--accent);text-decoration:underline;">View Specs ↗</a>
           </div>
           <div class="card-actions-row">
             <button class="btn-buy-now-sm" onclick="buyNowInNewWindow('shelf-rough-60')">⚡ Buy Now</button>
@@ -518,7 +518,7 @@ footer a{color:var(--accent)}
         <div class="card-footer" style="flex-direction:column;gap:0.75rem;align-items:stretch;">
           <div style="display:flex;justify-content:space-between;align-items:center;">
             <span class="price">£195.00</span>
-            <a href="/product?id=shelf-trio-bundle" style="font-size:0.78rem;color:var(--accent);text-decoration:underline;">View Specs ↗</a>
+            <a href="/product/shelf-trio-bundle" style="font-size:0.78rem;color:var(--accent);text-decoration:underline;">View Specs ↗</a>
           </div>
           <div class="card-actions-row">
             <button class="btn-buy-now-sm" onclick="buyNowInNewWindow('shelf-trio-bundle')">⚡ Buy Now</button>
@@ -790,7 +790,7 @@ function renderShopProducts() {
   filtered.forEach(function(p) {
     var badgeHtml = p.badge ? '<span class="badge badge-' + (p.badgeType||'new') + '">' + p.badge + '</span>' : '';
     var price = priceOf(p);
-    var productUrl = '/product?id=' + encodeURIComponent(p.id);
+    var productUrl = '/product/' + encodeURIComponent(p.id);
     
     var sizeHtml = p.size ? '<div class="card-size-tag">📐 ' + p.size + '</div>' : '';
 
