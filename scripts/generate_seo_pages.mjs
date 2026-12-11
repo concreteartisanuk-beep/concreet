@@ -120,7 +120,7 @@ function getMaterialsForCategory(category, name) {
   } else if (n.includes('reed') && n.includes('diffuser')) {
     return 'Hand-cast concrete base, natural rattan reeds, alcohol-free fragrance oil (Fig & Vetiver)';
   } else if (n.includes('essential oil') && n.includes('diffuser')) {
-    return 'Hand-cast concrete pillar, heat-resistant ceramic oil dish, pure essential oils';
+    return 'Hand-poured concrete with natural volcanic rock';
   } else if (n.includes('diffuser')) {
     return 'Porous black volcanic basalt lava stones, hand-cast concrete vessel, pure botanical essential oils';
   } else if (category === 'candles') {
