@@ -240,8 +240,8 @@ var SITE_DATA = {
         badge: "Handmade",
         badgeType: "new",
         image: "images/concrete-essential-diffuser.webp",
-        size: "10cm Dia × 16cm H | 1.1kg",
-        description: "A passive architectural concrete burner and diffuser. Heat-resistant ceramic oil dish sits atop a sculpted concrete pillar to gently release essential oils into the room."
+        size: "10cm Dia × 6cm H",
+        description: "A minimalist pedestal bowl filled with porous lava rocks and clay spheres. Add a few drops of essential oil to the natural stones — passive diffusion, no heat, no fuss."
       },
       {
         id: "bonsai-crimson-diffuser",
