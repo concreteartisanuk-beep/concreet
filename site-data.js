@@ -21,7 +21,7 @@ var SITE_DATA = {
         badgeType: "sale",
         image: "images/bonsai-crimson-diffuser.webp",
         size: "Natural Basalt Diffuser + 45h Soy Candle + 10ml Essential Oil",
-        description: "Our signature luxury holiday gift set. Raw volcanic basalt stone aromatherapy diffuser with pure organic botanical essential oil, paired with a 45+ hour burn hand-cast concrete soy candle. Handcrafted in County Durham with guaranteed UK Christmas delivery."
+        description: "Our signature luxury holiday gift set. Raw volcanic basalt stone aromatherapy diffuser with pure organic botanical essential oil, paired with a 45+ hour burn hand-cast concrete soy candle. Handcrafted in Gateshead, Tyne and Wear with guaranteed UK Christmas delivery."
       },
       {
         id: "bundle-shelf-duo",
@@ -594,7 +594,7 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/chiseled-edge-coffee-table-living-room.jpg",
         size: "120cm L × 65cm W × 40cm H (70mm chiseled edge profile) | ~46kg",
-        description: "An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in County Durham around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals."
+        description: "An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in Gateshead, Tyne and Wear around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals."
       },
       {
         id: "large-concrete-vase",
@@ -605,7 +605,7 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/monumental-concrete-urn-living-room.jpg",
         size: "100cm H × 55cm Max Dia (32cm Rim Dia) | ~34kg",
-        description: "An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels. Sculpted by hand in County Durham around an engineered composite structural core and finished in multi-pass weathered mineral microcement. Standing a full 1 metre tall with a dramatic 55cm shoulder silhouette and classical rolled lip, it commands attention in entrance halls, living room corners, and open-plan spaces. Sealed against moisture, making it suitable for tall dried botanicals, faux olive stems, or as a standalone architectural sculpture."
+        description: "An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels. Sculpted by hand in Gateshead, Tyne and Wear around an engineered composite structural core and finished in multi-pass weathered mineral microcement. Standing a full 1 metre tall with a dramatic 55cm shoulder silhouette and classical rolled lip, it commands attention in entrance halls, living room corners, and open-plan spaces. Sealed against moisture, making it suitable for tall dried botanicals, faux olive stems, or as a standalone architectural sculpture."
       },
       {
         id: "architectural-monolith",
@@ -639,7 +639,7 @@ var SITE_DATA = {
         image: "images/pedestal-rock-edge-coffee-table.jpg",
         secondaryImage: "images/pedestal-coffee-table-timber-top.jpg",
         size: "110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg",
-        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top."
+        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in Gateshead, Tyne and Wear from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top."
       }
     ],
     bundle: {
@@ -839,7 +839,7 @@ var SITE_DATA = {
         badge: "Live Rock Edge",
         badgeType: "new",
         image: "images/chiseled-edge-coffee-table-living-room.jpg",
-        description: "An authentic, hand-chiseled rock edge perimeter contrasting with a silky smooth trowelled microcement top. Hand-pitched in our County Durham workshop. Standard 120×65×40cm with 70mm thick edge profile, or made to measure. Choice of brushed industrial metal legs or monolithic chiseled stone block pedestals. Triple polyurethane sealed. 4–6 weeks."
+        description: "An authentic, hand-chiseled rock edge perimeter contrasting with a silky smooth trowelled microcement top. Hand-pitched in our Gateshead workshop. Standard 120×65×40cm with 70mm thick edge profile, or made to measure. Choice of brushed industrial metal legs or monolithic chiseled stone block pedestals. Triple polyurethane sealed. 4–6 weeks."
       },
       {
         id: "large-concrete-vase",
@@ -848,7 +848,7 @@ var SITE_DATA = {
         badge: "Architectural Sculpture",
         badgeType: "new",
         image: "images/monumental-concrete-urn-living-room.jpg",
-        description: "A monumental 1-metre tall Mediterranean amphora floor vase sculpted by hand in County Durham. Multi-pass weathered mineral microcement over an engineered structural core (~34kg). Sealed against moisture. 4–6 weeks."
+        description: "A monumental 1-metre tall Mediterranean amphora floor vase sculpted by hand in Gateshead, Tyne and Wear. Multi-pass weathered mineral microcement over an engineered structural core (~34kg). Sealed against moisture. 4–6 weeks."
       },
       {
         id: "architectural-monolith",
@@ -876,7 +876,7 @@ var SITE_DATA = {
         badgeType: "new",
         image: "images/pedestal-rock-edge-coffee-table.jpg",
         secondaryImage: "images/pedestal-coffee-table-timber-top.jpg",
-        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core (~54kg). Features a stain and spill-proof polyurethane shield. Also available with an optional live-edge rustic solid burl timber top. 110cm diameter × 42cm height. 4–6 weeks."
+        description: "A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in Gateshead, Tyne and Wear from multi-pass microcement over an engineered structural core (~54kg). Features a stain and spill-proof polyurethane shield. Also available with an optional live-edge rustic solid burl timber top. 110cm diameter × 42cm height. 4–6 weeks."
       }
     ]
   }

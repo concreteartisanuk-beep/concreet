@@ -117,7 +117,7 @@ for (const [id, item] of allProductMap.entries()) {
       <g:promotion_id>CYBER_WEEKEND_2026</g:promotion_id>
       <g:custom_label_0>Holiday Gift Set 2026</g:custom_label_0>
       <g:custom_label_1>Guaranteed Christmas Delivery</g:custom_label_1>
-      <g:custom_label_2>Handmade in County Durham</g:custom_label_2>
+      <g:custom_label_2>Handmade in Gateshead, Tyne and Wear</g:custom_label_2>
       <g:shipping>
         <g:country>GB</g:country>
         <g:service>Tracked UK Courier</g:service>
