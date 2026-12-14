@@ -480,7 +480,7 @@ export const CATALOGUE = {
     badgeType: 'new',
     image: 'images/chiseled-edge-coffee-table-living-room.jpg',
     size: '120cm L × 65cm W × 40cm H (70mm chiseled edge profile) | ~46kg',
-    description: 'An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in County Durham around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals.',
+    description: 'An architectural microcement coffee table defined by a dramatic, hand-pitched natural rock-face perimeter paired with a silky smooth trowelled stone surface. Handcrafted in Gateshead, Tyne and Wear around an engineered lightweight structural core, offering real stone presence without excessive floor loading (~46kg). Finished with a commercial 3-layer polyurethane nano-membrane that resists red wine, espresso, and heat. Available on brushed industrial steel legs or matching monolithic chiseled stone block pedestals.',
   },
   'large-concrete-vase': {
     name: 'The Monumental Concrete Floor Vase',
@@ -490,7 +490,7 @@ export const CATALOGUE = {
     badgeType: 'new',
     image: 'images/monumental-concrete-urn-living-room.jpg',
     size: '100cm H × 55cm Max Dia (32cm Rim Dia) | ~34kg',
-    description: 'An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels. Sculpted by hand in County Durham around an engineered composite structural core and finished in multi-pass weathered mineral microcement. Standing a full 1 metre tall with a dramatic 55cm shoulder silhouette and classical rolled lip, it commands attention in entrance halls, living room corners, and open-plan spaces. Sealed against moisture, making it suitable for tall dried botanicals, faux olive stems, or as a standalone architectural sculpture.',
+    description: 'An arresting architectural statement floor vase inspired by ancient Mediterranean amphora vessels. Sculpted by hand in Gateshead, Tyne and Wear around an engineered composite structural core and finished in multi-pass weathered mineral microcement. Standing a full 1 metre tall with a dramatic 55cm shoulder silhouette and classical rolled lip, it commands attention in entrance halls, living room corners, and open-plan spaces. Sealed against moisture, making it suitable for tall dried botanicals, faux olive stems, or as a standalone architectural sculpture.',
   },
   'architectural-monolith': {
     name: 'The Architectural Monolith Coffee Table',
@@ -534,7 +534,7 @@ export const CATALOGUE = {
       'images/pedestal-coffee-table-timber-top.jpg'
     ],
     size: '110cm Dia × 42cm H (70mm chiseled edge slab) | ~54kg',
-    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in County Durham from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
+    description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in Gateshead, Tyne and Wear from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
   },
   // ---- Microcement Floating Shelves (Smooth Minimal & Rough Chiseled) ----
   'shelf-smooth-40': {

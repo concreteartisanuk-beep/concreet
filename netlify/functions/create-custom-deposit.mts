@@ -82,7 +82,7 @@ export default async (req: Request, context: Context) => {
   form.set('line_items[0][price_data][product_data][name]', `Bespoke Commission Deposit: ${projectRef}`)
   form.set(
     'line_items[0][price_data][product_data][description]',
-    `50% production deposit for handcrafted architectural commission for ${clientName}. Handcrafted in County Durham by Concreet.`
+    `50% production deposit for handcrafted architectural commission for ${clientName}. Handcrafted in Gateshead, Tyne and Wear by Concreet.`
   )
 
   // Metadata

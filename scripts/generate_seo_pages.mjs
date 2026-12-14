@@ -70,7 +70,7 @@ function furnitureSections(name, price, size) {
     <h2 style="${h2}">What happens after you order</h2>
     <ol style="${p};padding-left:1.2rem">
       <li><strong>We confirm the details:</strong> size, finish, delivery date and access to your room.</li>
-      <li><strong>Made by hand in County Durham:</strong> formed, hand-trowelled in several passes and sealed.</li>
+      <li><strong>Made by hand in Gateshead, Tyne and Wear:</strong> formed, hand-trowelled in several passes and sealed.</li>
       <li><strong>You approve it:</strong> we send photos of your finished table before it leaves the workshop.</li>
       <li><strong>Delivered free, anywhere in the UK:</strong> wrapped, protected and brought into your home.</li>
     </ol>
@@ -146,7 +146,7 @@ for (const [id, item] of allProductMap.entries()) {
   const name = item.name || 'Handcrafted Concrete Piece';
   const isFurniture = item.category === 'furniture' || /^(coffee-|dining-|industrial-dining|architectural-monolith|monolith-|minimalist-scandi|sculptural-|pedestal-)/.test(id);
   const price = Number(item.price || 0).toFixed(2);
-  const size = item.size || 'Handcrafted in County Durham, UK';
+  const size = item.size || 'Handcrafted in Gateshead, Tyne and Wear, UK';
   const desc = item.description || 'Architectural handcrafted concrete homeware from Concreet UK.';
   const badge = item.badge || 'Handmade in UK';
   
@@ -381,7 +381,7 @@ ${JSON.stringify(schemaJson, null, 2)}
 </div>
 
 <div class="announcement-bar">
-  <span>Handmade in County Durham · <strong>Free UK delivery</strong> on all furniture · Made to order in 4–6 weeks · <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Read our reviews</a></span>
+  <span>Handmade in Gateshead, Tyne and Wear · <strong>Free UK delivery</strong> on all furniture · Made to order in 4–6 weeks · <a href="https://uk.trustpilot.com/review/concreet.co.uk" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">Read our reviews</a></span>
 </div>
 
 <nav>
@@ -418,7 +418,7 @@ ${JSON.stringify(schemaJson, null, 2)}
     <!-- Left: Gallery -->
     <div class="product-gallery">
       <div class="main-image-wrap">
-        <img id="p-img" src="${cdnImgSrc}" alt="${escapeHtml(name)} — Handcrafted in County Durham, UK" width="600" height="600" loading="eager" decoding="async">
+        <img id="p-img" src="${cdnImgSrc}" alt="${escapeHtml(name)} — Handcrafted in Gateshead, Tyne and Wear, UK" width="600" height="600" loading="eager" decoding="async">
         <span id="p-badge" class="product-badge">${escapeHtml(badge)}</span>
       </div>
     </div>
@@ -469,7 +469,7 @@ ${JSON.stringify(schemaJson, null, 2)}
         </a>
 
         <div class="buy-guarantees">
-          <div class="g-item">✓ Handmade in County Durham</div>
+          <div class="g-item">✓ Handmade in Gateshead, Tyne and Wear</div>
           <div class="g-item">✓ Sealed &amp; wipe-clean</div>
           <div class="g-item">✓ ${isFurniture ? 'Free UK delivery' : 'Tracked UK delivery'}</div>
           <div class="g-item">✓ Secure Stripe checkout</div>
@@ -490,7 +490,7 @@ ${JSON.stringify(schemaJson, null, 2)}
           </tr>
           <tr id="row-origin">
             <td>Origin</td>
-            <td>Handcrafted in County Durham, UK</td>
+            <td>Handcrafted in Gateshead, Tyne and Wear, UK</td>
           </tr>
           <tr id="row-shipping">
             <td>Shipping</td>
