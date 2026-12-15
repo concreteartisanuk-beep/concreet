@@ -91,6 +91,12 @@
   force = true
 
 [[redirects]]
+  from = "/skincare.html"
+  to = "/skincare"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/about.html"
   to = "/about"
   status = 301
