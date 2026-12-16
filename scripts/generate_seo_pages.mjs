@@ -144,6 +144,7 @@ let generatedCount = 0;
 for (const [id, item] of allProductMap.entries()) {
   if (id === 'monolith-block-coffee' || id === 'pedestal-rock-round') continue;
   const name = item.name || 'Handcrafted Concrete Piece';
+  const isBespokeShelves = id === 'bespoke-floating-shelves';
   const isFurniture = item.category === 'furniture' || /^(coffee-|dining-|industrial-dining|architectural-monolith|monolith-|minimalist-scandi|sculptural-|pedestal-)/.test(id);
   const price = Number(item.price || 0).toFixed(2);
   const size = item.size || 'Handcrafted in Gateshead, Tyne and Wear, UK';
@@ -501,6 +502,7 @@ ${JSON.stringify(schemaJson, null, 2)}
 
     </div>
   </div>
+  ${isBespokeShelves ? '<section style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2rem;margin-top:2rem"><h2>Bespoke sizes, finish &amp; US delivery</h2><p>£290 includes shipping to the USA. US import duty and taxes are the buyer\'s responsibility and may be charged on arrival (duty owed from the first dollar; no $800 duty-free threshold). Sizes and Microcement finish are confirmed with Ian by email (concreteartisanuk@gmail.com) before making. Wood-based core coated in Microcement, approx 6kg / 13lb per shelf. Wall rail (A) supplied; shelf (B) clips onto it. Screws, plugs and anchors not supplied.</p></section>' : ''}
   ${isFurniture ? furnitureSections(name, price, size) : ''}
 </main>
 
