@@ -13,6 +13,17 @@ var SITE_DATA = {
     },
     products: [
       {
+        id: "bespoke-floating-shelves",
+        name: "Bespoke Floating Shelves (Set) — Made to Your Sizes",
+        price: 290.00,
+        category: "shelves",
+        badge: "Bespoke · US Shipping Included",
+        badgeType: "new",
+        image: "images/floating-shelf-smooth-minimal.webp",
+        size: "Bespoke sizes agreed before making | approx 6kg / 13lb per shelf",
+        description: "Bespoke floating shelves made to your sizes in Gateshead, Tyne and Wear. Wood-based core coated in Microcement (not solid concrete), approx 6kg / 13lb per shelf. Wall rail (A) supplied; each shelf (B) has a recessed back that clips onto the rail, hiding the bracket. Screws, plugs and anchors are not supplied, as the correct fixings depend on your wall type. Sizes and Microcement finish are confirmed with Ian by email before making. £290 includes shipping to the USA; US import duty and taxes are the buyer's responsibility and may be charged on arrival."
+      },
+      {
         id: "bundle-nordic-zen",
         name: "Nordic Zen Luxury Gift Box (Volcanic Diffuser + Concrete Candle)",
         price: 59.00,

@@ -90,7 +90,25 @@ export default async (req: Request, context: Context) => {
   form.set('mode', 'payment')
   form.set('success_url', `${origin}/success`)
   form.set('cancel_url', `${origin}/shop`)
+  // Bespoke shelves ship to the USA (shipping included in the £290 price);
+  // every other product remains UK-only.
+  const hasBespokeShelves = wanted.has('bespoke-floating-shelves')
   form.set('shipping_address_collection[allowed_countries][0]', 'GB')
+  if (hasBespokeShelves) {
+    form.set('shipping_address_collection[allowed_countries][1]', 'US')
+    // Capture the bespoke specification at checkout; Ian confirms by email before making.
+    form.set('custom_fields[0][key]', 'shelf_sizes')
+    form.set('custom_fields[0][label][type]', 'custom')
+    form.set('custom_fields[0][label][custom]', 'Shelf sizes (each shelf, L x D x H)')
+    form.set('custom_fields[0][type]', 'text')
+    form.set('custom_fields[0][optional]', 'true')
+    form.set('custom_fields[1][key]', 'microcement_finish')
+    form.set('custom_fields[1][label][type]', 'custom')
+    form.set('custom_fields[1][label][custom]', 'Microcement finish / colour')
+    form.set('custom_fields[1][type]', 'text')
+    form.set('custom_fields[1][optional]', 'true')
+    form.set('custom_text[shipping_address][message]', 'US import duty and taxes are the buyer\'s responsibility and may be charged on arrival.')
+  }
   form.set('billing_address_collection', 'auto')
   form.set('phone_number_collection[enabled]', 'false')
   form.set('allow_promotion_codes', 'true')
@@ -134,12 +152,12 @@ export default async (req: Request, context: Context) => {
   form.set('shipping_options[0][shipping_rate_data][fixed_amount][currency]', CURRENCY)
   form.set(
     'shipping_options[0][shipping_rate_data][display_name]',
-    deliveryFree ? 'Free UK delivery' : 'UK delivery',
+    hasBespokeShelves ? 'Shipping included (UK / USA)' : deliveryFree ? 'Free UK delivery' : 'UK delivery',
   )
   form.set('shipping_options[0][shipping_rate_data][delivery_estimate][minimum][unit]', 'business_day')
-  form.set('shipping_options[0][shipping_rate_data][delivery_estimate][minimum][value]', '2')
+  form.set('shipping_options[0][shipping_rate_data][delivery_estimate][minimum][value]', hasBespokeShelves ? '14' : '2')
   form.set('shipping_options[0][shipping_rate_data][delivery_estimate][maximum][unit]', 'business_day')
-  form.set('shipping_options[0][shipping_rate_data][delivery_estimate][maximum][value]', '5')
+  form.set('shipping_options[0][shipping_rate_data][delivery_estimate][maximum][value]', hasBespokeShelves ? '42' : '5')
 
   // Metadata for order tracking
   form.set('metadata[basket]', summary.join(','))

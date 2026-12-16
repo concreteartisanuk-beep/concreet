@@ -537,6 +537,17 @@ export const CATALOGUE = {
     description: 'A monumental circular coffee table marrying a raw hand-chiseled rock edge with a classical flared architectural pedestal base. Handcrafted in Gateshead, Tyne and Wear from multi-pass microcement over an engineered structural core. Features an ultra-durable commercial matte polyurethane seal resistant to wine, hot coffee, and spills. Also available with an optional live-edge rustic solid burl timber top.',
   },
   // ---- Microcement Floating Shelves (Smooth Minimal & Rough Chiseled) ----
+  'bespoke-floating-shelves': {
+    name: 'Bespoke Floating Shelves (Set) — Made to Your Sizes',
+    price: 290.00,
+    category: 'shelves',
+    badge: 'Bespoke · US Shipping Included',
+    badgeType: 'new',
+    image: 'images/floating-shelf-smooth-minimal.webp',
+    size: 'Bespoke sizes agreed before making | approx 6kg / 13lb per shelf',
+    description: 'Bespoke floating shelves made to your sizes in Gateshead, Tyne and Wear. Wood-based core coated in Microcement (not solid concrete), approx 6kg / 13lb per shelf. Wall rail (A) supplied; each shelf (B) has a recessed back that clips onto the rail, hiding the bracket. Screws, plugs and anchors are not supplied, as the correct fixings depend on your wall type. Sizes and Microcement finish are confirmed with Ian by email before making. £290 includes shipping to the USA; US import duty and taxes are the buyer\'s responsibility and may be charged on arrival.',
+    includes: 'Bespoke Microcement floating shelves + wall rails (A). Screws, plugs and anchors not supplied.',
+  },
   'shelf-smooth-40': {
     name: 'Microcement Floating Shelf — Smooth Minimal (40cm)',
     price: 49.00,
