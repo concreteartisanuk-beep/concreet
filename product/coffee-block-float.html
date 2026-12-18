@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Floating Block Coffee Table | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"coffee-block-float","name":"The Floating Block Coffee Table","price":895,"image":"images/concrete-block-coffee-table-floating.webp","size":"120cm L × 80cm W × 38cm H | ~65kg","description":"A single monolithic block of storm-grey trowelled concrete supported by a hidden recessed pedestal base. Appears to levitate 1 inch above the floor. Sealed against wine, oil, and coffee stains."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

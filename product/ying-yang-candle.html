@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ying Yang Concrete Candle | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"ying-yang-candle","name":"Ying Yang Concrete Candle","price":21.99,"image":"images/ying-yang-candle.webp","size":"14cm Dia × 6.5cm H | 850g","description":"A striking double-vessel candle cast in contrasting charcoal and cream concrete, forming the iconic Yin Yang symbol. Contains dual complementary aromatherapy scents."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

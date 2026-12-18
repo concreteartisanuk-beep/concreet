@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Display Bowl — Cream | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bowl-large","name":"Display Bowl — Cream","price":44.99,"image":"images/bowl-display.webp","size":"22cm Dia × 7cm D | 1.4kg","description":"Wide, shallow centerpiece bowl featuring a sandy raw exterior and a satin-polished warm cream interior. Ideal key dish, fruit bowl, or dining table center accent."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

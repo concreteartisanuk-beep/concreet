@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Handmade Concrete Bowl | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bowl-offset","name":"Handmade Concrete Bowl","price":34.99,"image":"images/concrete-bowl-offset.jpg","size":"18cm Dia × 6.5cm D | 950g","description":"Modern asymmetrical concrete bowl with an off-center inner reservoir. A sculptural art object for coffee tables and console shelves."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

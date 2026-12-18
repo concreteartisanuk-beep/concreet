@@ -233,6 +233,7 @@ for (const [id, item] of allProductMap.entries()) {
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${escapeHtml(pageTitle)}</title>
@@ -510,6 +511,7 @@ ${JSON.stringify(schemaJson, null, 2)}
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = ${JSON.stringify({ id, name, price: Number(price), image: item.image, size, description: desc })};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

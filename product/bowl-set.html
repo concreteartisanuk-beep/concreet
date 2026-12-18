@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Bowl Set | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bowl-set","name":"Concrete Bowl Set","price":49.99,"image":"images/concrete-bowl-set.jpg","size":"Small (10cm), Medium (15cm), Large (20cm) | 2.2kg total","description":"Trio of nesting concrete bowls in complementary tones (White, Grey, Charcoal). Modular storage for keys, jewelry, and dining nibbles."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

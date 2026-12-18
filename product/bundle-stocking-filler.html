@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Artisan Stocking Filler Duo (Volcanic Candle + Botanical Soap) | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bundle-stocking-filler","name":"The Artisan Stocking Filler Duo (Volcanic Candle + Botanical Soap)","price":22,"image":"images/concrete-candle-artisan.webp","size":"Small Volcanic Candle (140g plant wax) + Cold-Pressed Botanical Concrete Soap Bar","description":"The quintessential British stocking filler. Features our best-selling Small Volcanic Candle hand-poured in reusable volcanic basalt concrete paired with a nourishing botanical cold-pressed soap bar. Shipped in a presentation gift wrap with rustic twine and botanical sprig."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

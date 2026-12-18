@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Industrial Microcement Dining Table | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"industrial-dining-table","name":"Industrial Microcement Dining Table","price":1350,"image":"images/concrete-dining-table-industrial-kitchen.jpg","size":"200cm L × 100cm W × 76cm H (Seats 8-10) | ~95kg","description":"Full 8-seater concrete dining table with a thick hand-burnished grey microcement slab on welded industrial steel box legs. Commercial-grade food-safe polyurethane seal ensures it resists hot plates, wine, curries, and daily family dining without staining or etching."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

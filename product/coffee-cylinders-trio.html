@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Triptych Cylindrical Coffee Table Trio | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"coffee-cylinders-trio","name":"The Triptych Cylindrical Coffee Table Trio","price":1650,"image":"images/cylindrical-coffee-tables-trio.jpg","size":"3-Piece Set: 105cm Dia (Cream) · 85cm Dia (Smoky Grey) · 60cm Dia (Warm Taupe)","description":"A statement three-piece graduated nesting coffee table arrangement. Includes three monolithic hand-trowelled cylinders in contrasting complementary tones: 105cm Cream Stone (42cm H), 85cm Smoky Grey-Brown (36cm H), and 60cm Warm Taupe (30cm H). Seamless curved microcement over engineered lightweight structural timber cores with zero floor-loading risk."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

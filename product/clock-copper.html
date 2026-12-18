@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Wall Clock — Copper | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"clock-copper","name":"Concrete Wall Clock — Copper","price":85.99,"image":"images/clock-copper.webp","size":"30cm Dia × 3cm D | 2.1kg","description":"Architectural 30cm wall clock cast in solid natural concrete with recessed hour markers and hand-cut brushed copper hands. Features a silent sweep quartz movement (no ticking). AA battery included."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

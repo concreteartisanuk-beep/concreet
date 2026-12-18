@@ -65,6 +65,13 @@ function addToCart(id) {
   }
   basket[id] = Math.min((basket[id] || 0) + 1, 99)
   save()
+  if (window.trackEvent) {
+    window.trackEvent('add_to_cart', {
+      currency: 'GBP',
+      value: CATALOGUE[id].price,
+      items: [{ item_id: id, item_name: CATALOGUE[id].name, price: CATALOGUE[id].price, quantity: 1 }],
+    })
+  }
   renderCart()
   openCart()
 }
@@ -309,6 +316,18 @@ function toggleMenu() {
 async function goToStripe() {
   const items = Object.entries(basket).map(([id, quantity]) => ({ id, quantity }))
   if (items.length === 0) return
+  if (window.trackEvent) {
+    window.trackEvent('begin_checkout', {
+      currency: 'GBP',
+      value: items.reduce((sum, i) => sum + (CATALOGUE[i.id] ? CATALOGUE[i.id].price * i.quantity : 0), 0),
+      items: items.map((i) => ({
+        item_id: i.id,
+        item_name: CATALOGUE[i.id] ? CATALOGUE[i.id].name : i.id,
+        price: CATALOGUE[i.id] ? CATALOGUE[i.id].price : 0,
+        quantity: i.quantity,
+      })),
+    })
+  }
 
   const btn = document.getElementById('btn-stripe')
   const original = btn ? btn.textContent : ''
@@ -347,6 +366,14 @@ async function buyNowInNewWindow(id, quantity = 1) {
   if (!CATALOGUE[id]) {
     console.warn('[checkout] unknown product id:', id)
     return
+  }
+
+  if (window.trackEvent) {
+    window.trackEvent('begin_checkout', {
+      currency: 'GBP',
+      value: CATALOGUE[id].price * quantity,
+      items: [{ item_id: id, item_name: CATALOGUE[id].name, price: CATALOGUE[id].price, quantity }],
+    })
   }
 
   // Pre-open new tab synchronously within user gesture to bypass browser popup blockers

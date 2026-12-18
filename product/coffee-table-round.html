@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Round Concrete Coffee Table | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"coffee-table-round","name":"Round Concrete Coffee Table","price":299,"image":"images/coffee-table-round.jpg","size":"70cm Dia × 40cm H | ~24kg","description":"Polished 70cm circular concrete top resting on a sturdy tripod black steel base. Compact modern design ideal for snugs, apartments, and sitting rooms."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Jewellery Tray | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"jewellery-tray","name":"Concrete Jewellery Tray","price":24.99,"image":"images/jewellery-tray.avif","size":"20cm L × 11cm W × 2cm H | 420g","description":"Minimalist oval concrete tray with raised perimeter rim. Perfect for organizing rings, watches, keys, and daily jewelry. Cork padded underside prevents scratches on surfaces."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

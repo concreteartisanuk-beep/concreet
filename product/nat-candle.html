@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Handmade Natural Concrete Candle | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"nat-candle","name":"Handmade Natural Concrete Candle","price":19.99,"image":"images/concrete-candle-natural.webp","size":"8.5cm Dia × 9.5cm H | 500g","description":"Signature natural pale concrete candle with subtle botanical notes of Eucalyptus & Wild Bergamot. Hand-cast with crushed aggregates for a subtle marble finish. Includes felt furniture protection pad."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

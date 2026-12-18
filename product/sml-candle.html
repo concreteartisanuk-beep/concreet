@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Small Volcanic Concrete Candle | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"sml-candle","name":"Small Volcanic Concrete Candle","price":13.99,"image":"images/concrete-candle-artisan.webp","size":"7.5cm Dia × 8cm H | 320g","description":"Hand-poured plant-based wax housed in a raw, reusable volcanic basalt concrete vessel. The porous volcanic stone texture creates mesmerizing light flickers. Clean burning and non-toxic."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

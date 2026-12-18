@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nordic Zen Luxury Gift Box (Volcanic Diffuser + Concrete Candle) | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bundle-nordic-zen","name":"Nordic Zen Luxury Gift Box (Volcanic Diffuser + Concrete Candle)","price":59,"image":"images/bonsai-crimson-diffuser.webp","size":"Natural Basalt Aromatherapy Stone Diffuser + 45h Soy Candle + 10ml Organic Essential Oil","description":"Our most popular holiday gift set. Combines a raw, hand-carved volcanic basalt stone diffuser that naturally disperses botanical aroma with our signature large concrete soy candle (45+ hour burn time). Includes a 10ml dropper bottle of pure botanical essential oil and furniture-protection felt pads."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Round Drum Coffee Table | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"coffee-drum-round","name":"The Round Drum Coffee Table","price":895,"image":"images/round-concrete-drum-coffee-table-living-room.jpg","size":"90cm Dia × 35cm H | ~55kg","description":"Seamless cylindrical concrete coffee table with zero sharp edges—ideal for high-traffic rooms and family homes. Smooth hand-waxed finish."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

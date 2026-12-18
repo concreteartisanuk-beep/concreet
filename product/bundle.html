@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Complete Concreet Gift Set | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bundle","name":"The Complete Concreet Gift Set","price":54.99,"image":"images/gift-set.webp","size":"Luxury Rigid Concrete Gift Box | 2.4kg","description":"The ultimate concrete luxury experience. Contains our four signature items: Concrete Soy Candle (300g), Botanical Soap Bar, Reed Diffuser (150ml), and Botanical Lip Balm elegantly packaged in a rigid gift box with ribbon and personalized card."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

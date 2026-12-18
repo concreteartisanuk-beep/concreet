@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Floating Block — Warm Sand Beige | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"coffee-block-beige","name":"The Floating Block — Warm Sand Beige","price":895,"image":"images/floating-block-warm-beige.jpg","size":"120cm L × 80cm W × 38cm H | ~48kg","description":"Monolithic architectural floating block coffee table finished in warm sand beige Italian microcement. Supported by a deeply recessed shadow-gap pedestal plinth, creating the optical illusion of solid stone hovering an inch above your floor. Sealed with triple-coat stain-proof polyurethane against red wine, espresso, and heat."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {
