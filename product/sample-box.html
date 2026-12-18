@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Artisan Microcement &amp; Concrete Sample Box | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"sample-box","name":"Artisan Microcement & Concrete Sample Box","price":19,"image":"images/concrete-coffee-table-candle-styling.webp","size":"4× Hand-Trowelled Tiles (10×10cm) + Chiseled Edge Sample","description":"Experience the tactile luxury of our hand-trowelled Italian microcement in your own home lighting before commissioning furniture or worktops. Includes 4 tactile tiles: Warm Mineral Grey, Soft Bone White, Desert Sand Beige, and Deep Storm Charcoal, plus an authentic hand-chiseled rock edge sample. 100% credited back against any future furniture commission or surface installation."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

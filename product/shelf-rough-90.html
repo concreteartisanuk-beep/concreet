@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Microcement Floating Shelf — Rough Chiseled Edge (90cm) | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"shelf-rough-90","name":"Microcement Floating Shelf — Rough Chiseled Edge (90cm)","price":99,"image":"images/floating-shelf-rough-chiseled.webp","size":"90cm L × 18cm D × 5cm H | ~6.1kg","description":"90cm statement organic floating shelf featuring a hand-chiseled fractured slate-look front edge. Perfectly level top shelf for decor, candles, and ceramics. Completely hidden wall fixings included."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

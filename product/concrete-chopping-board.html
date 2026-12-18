@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Chopping Board | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"concrete-chopping-board","name":"Concrete Chopping Board","price":21.99,"image":"images/concrete-chopping-board.webp","size":"30cm L × 20cm W × 1.8cm Thickness | 1.8kg","description":"Handmade ultra-smooth food-safe concrete serving platter and charcuterie board. Sealed with natural beeswax and mineral oil. Features integrated solid brass hanging ring."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

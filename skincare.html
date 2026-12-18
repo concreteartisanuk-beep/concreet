@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concreet Skincare — The Gentler Side of Concrete | Soap Bars Coming Soon</title>
@@ -228,6 +229,7 @@ document.getElementById('skincare-list-form').addEventListener('submit', functio
   })
     .then(function(response) {
       if (!response.ok) { failed(); return; }
+      if (window.trackEvent) window.trackEvent('generate_lead', { form_name: 'skincare-list' });
       document.getElementById('list-success').style.display = 'block';
       btn.style.display = 'none';
       form.querySelectorAll('input').forEach(function(el){

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shopping Basket &amp; Checkout | Concreet Handcrafted Homeware</title>
@@ -264,6 +265,18 @@ window.updateQty = function(id, newQty) {
 window.proceedToCheckout = async function() {
   const items = Object.entries(basket).map(([id, quantity]) => ({ id, quantity }))
   if (items.length === 0) return
+  if (window.trackEvent) {
+    window.trackEvent('begin_checkout', {
+      currency: 'GBP',
+      value: items.reduce((sum, i) => sum + (CATALOGUE[i.id] ? CATALOGUE[i.id].price * i.quantity : 0), 0),
+      items: items.map((i) => ({
+        item_id: i.id,
+        item_name: CATALOGUE[i.id] ? CATALOGUE[i.id].name : i.id,
+        price: CATALOGUE[i.id] ? CATALOGUE[i.id].price : 0,
+        quantity: i.quantity,
+      })),
+    })
+  }
 
   const btn = document.getElementById('btn-proceed')
   if (btn) {
@@ -299,6 +312,19 @@ window.proceedToCheckout = async function() {
 loadBasket()
 processUrlParams()
 renderBasket()
+if (window.trackEvent) {
+  const cartItems = Object.entries(basket).map(([id, quantity]) => ({ id, quantity }))
+  window.trackEvent('view_cart', {
+    currency: 'GBP',
+    value: cartItems.reduce((sum, i) => sum + (CATALOGUE[i.id] ? CATALOGUE[i.id].price * i.quantity : 0), 0),
+    items: cartItems.map((i) => ({
+      item_id: i.id,
+      item_name: CATALOGUE[i.id] ? CATALOGUE[i.id].name : i.id,
+      price: CATALOGUE[i.id] ? CATALOGUE[i.id].price : 0,
+      quantity: i.quantity,
+    })),
+  })
+}
 </script>
 
 </body>

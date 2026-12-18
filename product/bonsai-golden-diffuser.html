@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Golden Zen Bonsai Volcanic Diffuser | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bonsai-golden-diffuser","name":"Golden Zen Bonsai Volcanic Diffuser","price":58.99,"image":"images/bonsai-golden-diffuser.jpg","size":"14cm Dia × 20cm H | 920g","description":"A calming flame-free desktop oasis. Sculpted evergreen chartreuse bonsai rooted in natural porous volcanic lava stone, seated in a minimalist hand-cast round concrete vessel. The volcanic basalt stones naturally diffuse your favourite organic essential oils without heat or cables. Includes 10ml aromatherapy oil dropper."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

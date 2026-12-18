@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Microcement Floating Shelf — Smooth Minimal (60cm) | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"shelf-smooth-60","name":"Microcement Floating Shelf — Smooth Minimal (60cm)","price":69,"image":"images/floating-shelf-smooth-minimal.webp","size":"60cm L × 18cm D × 5cm H | ~4.1kg","description":"Handcrafted architectural microcement floating shelf with clean geometric edges and a silky smooth concrete texture. Concealed heavy-duty mounting fixings included. Heat, stain, and moisture resistant."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Microcement Floating Shelf — Rough Chiseled Edge (120cm) | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"shelf-rough-120","name":"Microcement Floating Shelf — Rough Chiseled Edge (120cm)","price":139,"image":"images/floating-shelf-rough-chiseled.webp","size":"120cm L × 18cm D × 5cm H | ~8.0kg","description":"Grand 1.2m architectural floating shelf and fireplace mantel with an authentic chiseled quarry-stone front edge. Velvety smooth level top deck. Heavy-duty concealed floating support brackets included."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

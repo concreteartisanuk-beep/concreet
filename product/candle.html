@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Concrete Candle | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"candle","name":"The Concrete Candle","price":39.99,"image":"images/concrete-candle-original.webp","size":"10cm Dia × 11cm H | 750g","description":"Hand-poured 100% natural soy wax encased in a heavy, hand-cast raw concrete vessel. Infused with calming lavender, sage and amber. Long 45+ hour burn time. Once burnt down, the weighted concrete pot converts into a permanent planter or desk organizer."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

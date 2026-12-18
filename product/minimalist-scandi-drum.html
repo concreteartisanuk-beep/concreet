@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Minimalist Scandinavian Concrete Drum | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"minimalist-scandi-drum","name":"Minimalist Scandinavian Concrete Drum","price":795,"image":"images/concrete-round-coffee-table-minimalist.jpg","size":"85cm Dia × 38cm H | ~48kg","description":"A seamless circular drum coffee table finished in smooth, low-texture concrete with soft chalky undertones for airy, modern rooms."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete plant pot/ candle holder | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"plant-pot-holder","name":"Concrete plant pot/ candle holder","price":19.99,"image":"images/concrete-plant-pot-holder.webp","size":"11cm Dia × 10cm H (Internal 9cm) | 700g","description":"Versatile hand-cast vessel designed to fit standard 9cm nursery plant pots or large pillar candles. Sealed interior resists moisture."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

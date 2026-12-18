@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Dining Table — Steel Base | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"dining-table","name":"Concrete Dining Table — Steel Base","price":1195,"image":"images/dining-table-steel.webp","size":"180cm L × 90cm W × 76cm H (Seats 6) | ~110kg","description":"Industrial luxury dining table with a 40mm thick hand-trowelled micro-concrete top supported by a heavy-gauge powder-coated black steel frame. Super-sealed surface for daily dining."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

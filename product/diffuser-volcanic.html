@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Diffuser with Volcanic Rocks | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"diffuser-volcanic","name":"Concrete Diffuser with Volcanic Rocks","price":29.99,"image":"images/diffuser-volcanic.webp","size":"12cm Dia × 8cm H | 900g","description":"A passive flame-free diffuser. Raw concrete bowl filled with porous volcanic rocks that absorb and slowly release essential oils. Add 5–10 drops of the included aromatic oil to refresh your room."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

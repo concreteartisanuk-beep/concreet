@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Essential Oil Diffuser | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"diffuser-essential","name":"Concrete Essential Oil Diffuser","price":36.5,"image":"images/concrete-essential-diffuser.webp","size":"10cm Dia × 6cm H","description":"A minimalist pedestal bowl filled with porous lava rocks and clay spheres. Add a few drops of essential oil to the natural stones — passive diffusion, no heat, no fuss."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

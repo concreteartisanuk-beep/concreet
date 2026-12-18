@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Order Confirmed — Concreet</title>
@@ -90,6 +91,9 @@
      returns to the shop with the items they have just bought still in it. -->
 <script>
   try { localStorage.removeItem('concreet_basket_v1') } catch (e) {}
+  // No order details reach this page, so this is a clearly-named proxy
+  // event (one per completed checkout landing), not a valued purchase.
+  if (window.trackEvent) window.trackEvent('purchase_proxy', {});
 </script>
 
 </body>

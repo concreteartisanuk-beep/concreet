@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Autumn Crimson Bonsai Volcanic Diffuser | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"bonsai-crimson-diffuser","name":"Autumn Crimson Bonsai Volcanic Diffuser","price":58.99,"image":"images/bonsai-crimson-diffuser.jpg","size":"14cm Dia × 22cm H | 950g","description":"Passive flame-free aromatherapy meets artisan sculpture. Features a vibrant autumn crimson Japanese maple bonsai nestled in porous black volcanic basalt rocks inside a hand-cast geometric faceted concrete bowl. Simply add 5–8 drops of essential oil onto the lava stones for a continuous, gentle scent throw. No electricity, no water, no flame."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

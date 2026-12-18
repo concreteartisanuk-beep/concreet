@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Architectural Monolith Coffee Table | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"architectural-monolith","name":"The Architectural Monolith Coffee Table","price":945,"image":"images/concrete-table-industrial-living-room.jpg","size":"130cm L × 90cm W × 36cm H | ~48kg","description":"A deep, low-profile concrete block coffee table featuring soft radius corners and a warm natural grey trowelled microcement finish. Engineered around a rigid structural timber core to appear like a solid block of quarried stone hovering 1 inch off the floor, without excessive floor weight (~48kg). Multi-layer satin polyurethane nano-seal makes it highly resistant to red wine, coffee, oils and heat."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

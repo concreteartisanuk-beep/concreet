@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concertina Bowl | Concreet Handcrafted UK</title>
@@ -341,6 +342,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"concertina-bowl","name":"Concertina Bowl","price":29.99,"image":"images/concertina-bowl.avif","size":"18cm Dia × 7cm H | 850g","description":"Handcrafted architectural grey concrete bowl featuring fluted accordion-inspired pleated ridges. Sealed with food-safe wax. A bold sculptural centerpiece for dining tables and living rooms."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {

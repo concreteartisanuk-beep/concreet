@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/assets/analytics.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Concrete Coffee Table — Wood Base | Concreet Handcrafted UK</title>
@@ -400,6 +401,7 @@
 <script type="module" src="/assets/cart.js"></script>
 <script>
   const currentProduct = {"id":"coffee-table-wood","name":"Concrete Coffee Table — Wood Base","price":495.99,"image":"images/coffee-table-wood.webp","size":"90cm L × 50cm W × 42cm H | ~32kg","description":"Hand-cast polished pale concrete slab mounted on solid turned English oak legs. Perfect warm-meets-cool aesthetic."};
+  if (window.trackEvent) window.trackEvent('view_item', { currency: 'GBP', value: currentProduct.price, items: [{ item_id: currentProduct.id, item_name: currentProduct.name, price: currentProduct.price }] });
   let currentQty = 1;
 
   function updateQty(delta) {
