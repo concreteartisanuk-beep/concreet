@@ -13,6 +13,17 @@ var SITE_DATA = {
     },
     products: [
       {
+        id: "diffuser-essential",
+        name: "Concrete Essential Oil Diffuser",
+        price: 36.50,
+        category: "candles",
+        badge: "Handmade",
+        badgeType: "new",
+        image: "images/concrete-essential-diffuser.webp",
+        size: "10cm Dia × 6cm H",
+        description: "A minimalist pedestal bowl filled with porous lava rocks and clay spheres. Add a few drops of essential oil to the natural stones — passive diffusion, no heat, no fuss."
+      },
+      {
         id: "bespoke-floating-shelves",
         name: "Bespoke Floating Shelves (Set) — Made to Your Sizes",
         price: 290.00,
@@ -242,17 +253,6 @@ var SITE_DATA = {
         image: "images/diffuser-volcanic.webp",
         size: "12cm Dia × 8cm H | 900g",
         description: "A passive flame-free diffuser. Raw concrete bowl filled with porous volcanic rocks that absorb and slowly release essential oils. Includes 15ml essential oil dropper bottle."
-      },
-      {
-        id: "diffuser-essential",
-        name: "Concrete Essential Oil Diffuser",
-        price: 36.50,
-        category: "candles",
-        badge: "Handmade",
-        badgeType: "new",
-        image: "images/concrete-essential-diffuser.webp",
-        size: "10cm Dia × 6cm H",
-        description: "A minimalist pedestal bowl filled with porous lava rocks and clay spheres. Add a few drops of essential oil to the natural stones — passive diffusion, no heat, no fuss."
       },
       {
         id: "bonsai-crimson-diffuser",
