@@ -474,7 +474,7 @@ export const CATALOGUE = {
   },
   'coffee-rock-edge': {
     name: 'The Chiseled Rock-Face Coffee Table',
-    price: 895.00,
+    price: 595.00,
     category: 'furniture',
     badge: 'Live Rock Edge',
     badgeType: 'new',
@@ -484,7 +484,7 @@ export const CATALOGUE = {
   },
   'large-concrete-vase': {
     name: 'The Monumental Concrete Floor Vase',
-    price: 495.00,
+    price: 249.00,
     category: 'furniture',
     badge: 'Architectural Sculpture',
     badgeType: 'new',
