@@ -668,7 +668,7 @@ export const CATALOGUE = {
     badgeType: 'sale',
     image: 'images/bonsai-crimson-diffuser.webp',
     size: 'Natural Basalt Aromatherapy Stone Diffuser + 45h Soy Candle + 10ml Organic Essential Oil',
-    description: 'Our most popular holiday gift set. Combines a raw, hand-carved volcanic basalt stone diffuser that naturally disperses botanical aroma with our signature large concrete soy candle (45+ hour burn time). Includes a 10ml dropper bottle of pure botanical essential oil and furniture-protection felt pads.',
+    description: 'Our most popular gift set. Combines a raw, hand-carved volcanic basalt stone diffuser that naturally disperses botanical aroma with our signature large concrete soy candle (45+ hour burn time). Includes a 10ml dropper bottle of pure botanical essential oil and furniture-protection felt pads.',
     includes: '1× Volcanic stone diffuser + 1× 10ml essential oil dropper + 1× concrete soy candle + gift box',
   },
   'bundle-shelf-duo': {
