@@ -95,7 +95,7 @@ for (const [id, item] of allProductMap.entries()) {
       <g:sale_price>${price} GBP</g:sale_price>`;
   }
 
-  // Enhanced Holiday Shopping Titles for High Search Intent
+  // Enhanced Shopping Titles for High Search Intent
   let enhancedTitle = name;
   if (!enhancedTitle.toLowerCase().includes('concreet')) {
     enhancedTitle += ' | Concreet UK';
@@ -114,9 +114,8 @@ for (const [id, item] of allProductMap.entries()) {
       <g:identifier_exists>no</g:identifier_exists>
       <g:google_product_category>${gCategory}</g:google_product_category>
       <g:product_type>${pType}</g:product_type>
-      <g:promotion_id>CYBER_WEEKEND_2026</g:promotion_id>
-      <g:custom_label_0>Holiday Gift Set 2026</g:custom_label_0>
-      <g:custom_label_1>Guaranteed Christmas Delivery</g:custom_label_1>
+      <g:custom_label_0>Handmade Gift</g:custom_label_0>
+      <g:custom_label_1>Tracked UK Courier</g:custom_label_1>
       <g:custom_label_2>Handmade in Gateshead, Tyne and Wear</g:custom_label_2>
       <g:shipping>
         <g:country>GB</g:country>
