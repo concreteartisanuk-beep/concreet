@@ -599,7 +599,7 @@ var SITE_DATA = {
       {
         id: "coffee-rock-edge",
         name: "The Chiseled Rock-Face Coffee Table",
-        price: 895.00,
+        price: 595.00,
         category: "furniture",
         badge: "Live Rock Edge",
         badgeType: "new",
@@ -610,7 +610,7 @@ var SITE_DATA = {
       {
         id: "large-concrete-vase",
         name: "The Monumental Concrete Floor Vase",
-        price: 495.00,
+        price: 249.00,
         category: "furniture",
         badge: "Architectural Sculpture",
         badgeType: "new",
@@ -846,7 +846,7 @@ var SITE_DATA = {
       {
         id: "coffee-rock-edge",
         name: "The Chiseled Rock-Face Coffee Table",
-        price: 895.00,
+        price: 595.00,
         badge: "Live Rock Edge",
         badgeType: "new",
         image: "images/chiseled-edge-coffee-table-living-room.jpg",
@@ -855,7 +855,7 @@ var SITE_DATA = {
       {
         id: "large-concrete-vase",
         name: "The Monumental Concrete Floor Vase",
-        price: 495.00,
+        price: 249.00,
         badge: "Architectural Sculpture",
         badgeType: "new",
         image: "images/monumental-concrete-urn-living-room.jpg",
