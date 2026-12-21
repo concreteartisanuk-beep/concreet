@@ -76,7 +76,17 @@ function getProductType(category, name) {
 
 const itemsXml = [];
 
+// Excluded from the UK Google feed: merged duplicates (pedestal-rock-round,
+// monolith-block-coffee) and bespoke-floating-shelves (priced incl. US shipping,
+// duty on buyer — would mislead UK buyers).
+const FEED_EXCLUDED_IDS = new Set([
+  'pedestal-rock-round',
+  'monolith-block-coffee',
+  'bespoke-floating-shelves',
+]);
+
 for (const [id, item] of allProductMap.entries()) {
+  if (FEED_EXCLUDED_IDS.has(id)) continue;
   const name = item.name || 'Handcrafted Concrete Piece';
   const price = Number(item.price || 0).toFixed(2);
   const desc = item.description || 'Architectural handcrafted concrete homeware from Concreet UK.';
