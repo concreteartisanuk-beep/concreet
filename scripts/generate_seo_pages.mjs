@@ -49,7 +49,7 @@ function furnitureSections(name, price, size) {
   <section style="${box}">
     <h2 style="${h2}">Three ways to move forward</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem">
-      <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Ready to order</strong><p style="${p};font-size:0.85rem">Order at the size shown. Pay in full or a 50% deposit at checkout, with the balance due when you've approved photos of your finished table.</p><button class="btn-buy-now" onclick="triggerAddBasket()" style="padding:0.8rem">Order — £${price}</button></div>
+      <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Ready to order</strong><p style="${p};font-size:0.85rem">Order at the size shown. Pay in full at checkout. We'll send photos of your finished table for approval before delivery.</p><button class="btn-buy-now" onclick="triggerAddBasket()" style="padding:0.8rem">Order — £${price}</button></div>
       <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Need advice first?</strong><p style="${p};font-size:0.85rem">Ask the maker anything before spending a penny. Ian usually replies the same evening.</p><a class="btn-add-basket" href="${wa('Hi Ian, I have a question about the ' + name + ' before I order.')}" target="_blank" rel="noopener" style="padding:0.8rem;text-decoration:none">Ask a question</a></div>
       <div style="border:1px solid var(--border);border-radius:6px;padding:1.25rem"><strong style="color:#fff">Design my table</strong><p style="${p};font-size:0.85rem">A different size, height or colour. Free quote, no obligation.</p><a class="btn-add-basket" href="/contact?subject=${encodeURIComponent('Custom ' + name)}" style="padding:0.8rem;text-decoration:none">Get a free quote</a></div>
     </div>
@@ -462,7 +462,7 @@ ${JSON.stringify(schemaJson, null, 2)}
         </button>
 
         <button class="btn-add-basket" id="btn-add-basket" onclick="triggerAddBasket()">
-          ${isFurniture ? 'Add to Basket (pay in full or 50% deposit)' : 'Add to Basket'}
+          ${isFurniture ? 'Add to Basket (pay in full)' : 'Add to Basket'}
         </button>
         ${isFurniture ? '<p style="font-size:0.78rem;color:var(--muted);text-align:center;margin:-0.25rem 0 0">Made to order · 4–6 weeks · Free UK delivery · Photos of your finished table before delivery · Secure Stripe checkout</p>' : ''}
 
