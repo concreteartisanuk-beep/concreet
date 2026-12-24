@@ -342,7 +342,7 @@ async function goToStripe() {
     const res = await fetch('/.netlify/functions/create-checkout', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ items, isDeposit: isDepositMode }),
+      body: JSON.stringify({ items, isDeposit: false }),
     })
     const data = await res.json().catch(() => ({}))
 
