@@ -1330,38 +1330,6 @@ footer a{color:var(--accent)}
 <!-- Shared basket: persists across pages, prices resolved from assets/catalogue.mjs -->
 <script type="module" src="assets/cart.js"></script>
 
-<!-- Mobile In-App Browser & Microphone Permission Fix -->
-<script src="vapi-mobile-fix.js"></script>
-
-<!-- Nancy — Concreet AI Assistant powered by Vapi -->
-<script>
-  (function (d, t) {
-    var g = document.createElement(t), s = d.getElementsByTagName(t)[0];
-    g.src = "https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js";
-    g.defer = true; g.async = true;
-    s.parentNode.insertBefore(g, s);
-    g.onload = function () {
-      const vapi = window.vapiSDK.run({
-        apiKey: "0ebf67d6-4eca-4d1a-ab96-b7158677fc9a",
-        assistant: "656b3c0c-e7da-4b55-8274-c833fa5da545",
-        config: {
-          position: "bottom-right",
-          offset: "30px",
-          button: {
-            color: "#c5a975",
-            label: "Chat with Nancy",
-            icon: "https://unpkg.com/lucide-static@0.321.0/icons/mic.svg"
-          }
-        }
-      });
-      
-      if (window.handleVapiInstance) {
-        window.handleVapiInstance(vapi);
-      }
-    };
-  })(document, "script");
-</script>
-
 <!-- Floating WhatsApp Chat Button -->
 <div class="floating-whatsapp-bar" style="position:fixed;bottom:1.5rem;left:1.5rem;z-index:997;display:flex;align-items:center;background:rgba(18,18,18,0.92);border:1px solid rgba(74,222,128,0.45);padding:0.6rem 1.1rem;border-radius:99px;box-shadow:0 8px 30px rgba(0,0,0,0.8),0 0 16px rgba(74,222,128,0.2);backdrop-filter:blur(12px);transition:transform 0.25s ease;">
   <a href="https://wa.me/447494867646?text=Hi%20Ian,%20I%20have%20a%20question%20about%20a%20piece%20on%20concreet.co.uk" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:0.6rem;color:#4ade80;text-decoration:none;font-size:0.82rem;font-weight:700;font-family:'Inter',sans-serif;letter-spacing:0.3px">
