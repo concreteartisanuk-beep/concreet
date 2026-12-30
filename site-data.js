@@ -41,7 +41,7 @@ var SITE_DATA = {
         category: "bundles",
         badge: "Gift Set · Save £21",
         badgeType: "sale",
-        image: "images/bonsai-crimson-diffuser.webp",
+        image: "images/bonsai-crimson-diffuser.jpg",
         size: "Natural Basalt Diffuser + 45h Soy Candle + 10ml Essential Oil",
         description: "Our signature luxury gift set. Raw volcanic basalt stone aromatherapy diffuser with pure organic botanical essential oil, paired with a 45+ hour burn hand-cast concrete soy candle. Handcrafted in Gateshead, Tyne and Wear."
       },
