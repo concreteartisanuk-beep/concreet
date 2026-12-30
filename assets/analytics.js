@@ -47,6 +47,12 @@
     }
   });
 
+  // Nancy AI assistant (voice + chat), loaded on every public page.
+  var nancy = document.createElement('script');
+  nancy.src = '/assets/nancy.js';
+  nancy.defer = true;
+  document.head.appendChild(nancy);
+
   if (choice === 'accepted' || choice === 'declined') return;
 
   function showBanner() {
